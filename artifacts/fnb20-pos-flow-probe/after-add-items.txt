@@ -1,0 +1,28 @@
+F&B POS
+POS
+Bàn
+Đơn hàng
+Bếp
+Khách hàng
+Đặt bàn
+Báo cáo
+Cài đặt
+Tải lại trang
+Thông báo
+Đăng xuất
+Mang đi
+Giao hàng
+Tất cả
+Bán thành phẩm
+Nguyên liệu
+Món ăn
+Đồ uống có cồn
+
+Không có dữ liệu
+
+Đơn hàng hiện tại
+
+Chưa có món nào
+
+Khách hàng
+Lưu vào đơn

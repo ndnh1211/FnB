@@ -1,0 +1,73 @@
+[
+  {
+    "sourceOrderCode": "MO-049",
+    "orderId": "6ba37eff-b956-48d2-a801-3075efe54060",
+    "orderCode": "SOO00000217",
+    "receiptNumber": "INV-ORD-20260607-A3DAC8A9",
+    "status": "PENDING",
+    "paymentStatus": "PAID",
+    "expectedSubtotal": 329000,
+    "expectedVAT": 27100,
+    "expectedTotal": 356100,
+    "actualSubtotal": "329000.0",
+    "actualVAT": "27100.0",
+    "actualTotal": "356100.0",
+    "discount": 0,
+    "items": [
+      {
+        "productName": "Cơm Chiên Mắm Ruốc",
+        "qty": 2,
+        "unitPrice": 145000,
+        "vatRate": 0.08,
+        "lineTotal": 313200
+      },
+      {
+        "productName": "Heineken",
+        "qty": 1,
+        "unitPrice": 39000,
+        "vatRate": 0.1,
+        "lineTotal": 42900
+      }
+    ],
+    "cartBody": "F&B POS\nPOS\nBàn\nĐơn hàng\nBếp\nKhách hàng\nĐặt bàn\nBáo cáo\nCài đặt\nTải lại trang\nThông báo\nĐăng xuất\nMang đi\nGiao hàng\nTất cả\nMón ăn\nĐồ uống có cồn\nM\nMá heo nướng Nam Chim Cheo\n199.000 đ\nC\nChả giò Hải sản - Sầu riêng\n159.000 đ\nC\nChả Cá Chiên\n179.000 đ\nH\nHủ Tiếu Hải Sản (Pad Thái Hải Sản)\n165.000 đ\nC\nCơm Chiên Mắm Ruốc\n145.000 đ\nL\nLẩu Tomyum Hải Sản\n219.000 đ\nT\nTiger bạc\n35.000 đ\nH\nHeineken\n39.000 đ\nS\nStrongbow\n45.000 đ\nS\nSoju Jinro\n95.000 đ\nĐơn hàng hiện tại\nCơm Chiên Mắm Ruốc\n\n145.000 đ\n\n156.600 đ\nVAT 8% · 11.600 đ\nThêm ghi chú\n1\nCơm Chiên Mắm Ruốc\n\n145.000 đ\n\n156.600 đ\nVAT 8% · 11.600 đ\nThêm ghi chú\n1\nHeineken\n\n39.000 đ\n\n42.900 đ\nVAT 10% · 3.900 đ\nThêm ghi chú\n1\nTạm tính\n356.100 đ\nThêm giảm đơn hàng\nTổng cộng\n356.100 đ\nKhách hàng\nLưu vào đơn"
+  },
+  {
+    "sourceOrderCode": "MO-050",
+    "orderId": "196f10a2-51a7-46d0-9374-d02a30ab456e",
+    "orderCode": "SOO00000218",
+    "receiptNumber": "INV-ORD-20260607-EE9B8232",
+    "status": "PENDING",
+    "paymentStatus": "PAID",
+    "expectedSubtotal": 574000,
+    "expectedVAT": 43154,
+    "expectedTotal": 541354,
+    "actualSubtotal": "574000.0",
+    "actualVAT": "43154.19",
+    "actualTotal": "541354.19",
+    "discount": 75800,
+    "items": [
+      {
+        "productName": "Hủ Tiếu Hải Sản (Pad Thái Hải Sản)",
+        "qty": 1,
+        "unitPrice": 165000,
+        "vatRate": 0.08,
+        "lineTotal": 154668
+      },
+      {
+        "productName": "Lẩu Tomyum Hải Sản",
+        "qty": 1,
+        "unitPrice": 219000,
+        "vatRate": 0.08,
+        "lineTotal": 205286
+      },
+      {
+        "productName": "Soju Jinro",
+        "qty": 2,
+        "unitPrice": 95000,
+        "vatRate": 0.1,
+        "lineTotal": 181400
+      }
+    ],
+    "cartBody": "F&B POS\nPOS\nBàn\nĐơn hàng\nBếp\nKhách hàng\nĐặt bàn\nBáo cáo\nCài đặt\nTải lại trang\nThông báo\nĐăng xuất\nMang đi\nGiao hàng\nTất cả\nMón ăn\nĐồ uống có cồn\nM\nMá heo nướng Nam Chim Cheo\n199.000 đ\nC\nChả giò Hải sản - Sầu riêng\n159.000 đ\nC\nChả Cá Chiên\n179.000 đ\nH\nHủ Tiếu Hải Sản (Pad Thái Hải Sản)\n165.000 đ\nC\nCơm Chiên Mắm Ruốc\n145.000 đ\nL\nLẩu Tomyum Hải Sản\n219.000 đ\nT\nTiger bạc\n35.000 đ\nH\nHeineken\n39.000 đ\nS\nStrongbow\n45.000 đ\nS\nSoju Jinro\n95.000 đ\nĐơn hàng hiện tại\nHủ Tiếu Hải Sản (Pad Thái Hải Sản)\n\n165.000 đ\n\n154.668 đ\nVAT 8% · 11.457 đ\nThêm ghi chú\n1\nLẩu Tomyum Hải Sản\n\n219.000 đ\n\n205.286 đ\nVAT 8% · 15.206 đ\nThêm ghi chú\n1\nSoju Jinro\n\n95.000 đ\n\n90.700 đ\nVAT 10% · 8.245 đ\nThêm ghi chú\n1\nSoju Jinro\n\n95.000 đ\n\n90.700 đ\nVAT 10% · 8.245 đ\nThêm ghi chú\n1\nTạm tính\n623.720 đ\nGiảm đơn hàng: -75.800 đ\n13%\nTổng cộng\n541.354 đ\nKhách hàng\nLưu vào đơn"
+  }
+]

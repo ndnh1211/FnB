@@ -1,0 +1,48 @@
+F&B POS
+POS
+Bàn
+Đơn hàng
+Bếp
+Khách hàng
+Đặt bàn
+Báo cáo
+Cài đặt
+Tải lại trang
+Thông báo
+Đăng xuất
+Lịch sử đơn
+#SOO00000013
+Mang đi
+
+34m
+
+Chờ xử lý
+Chưa thanh toán
+Danh sách món
+1.0×
+Hủ Tiếu Hải Sản (Pad Thái Hải Sản)
+165.000 đ
+VAT 8% · 12.365 đ
+166.922 đ
+1.0×
+Strongbow
+45.000 đ
+VAT 10% · 4.215 đ
+46.367 đ
+1.0×
+Strongbow
+45.000 đ
+VAT 10% · 4.215 đ
+46.367 đ
+1.0×
+Lẩu Tomyum Hải Sản - Product
+219.000 đ
+VAT 8% · 16.411 đ
+221.550 đ
+Giảm đơn hàng
+-30.000 đ
+Tổng cộng
+481.206 đ
+Gửi bếp
+4
+Đã xác nhận đơn

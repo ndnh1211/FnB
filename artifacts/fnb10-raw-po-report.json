@@ -1,0 +1,253 @@
+{
+  "unresolved": [
+    {
+      "code": "BTP00098",
+      "quantity": 43.48
+    }
+  ],
+  "skipped": [],
+  "poId": "f18c5e35-08f1-44c5-94b9-fec4d2585b75",
+  "poNumber": "POO00000002",
+  "poStatus": "COMPLETED",
+  "lineCount": 34,
+  "inventoryCheck": [
+    {
+      "code": "NL010002",
+      "requested": 180,
+      "on_hand": 0,
+      "available": 0,
+      "cost": 0
+    },
+    {
+      "code": "NL010004",
+      "requested": 42.36,
+      "on_hand": 0,
+      "available": 0,
+      "cost": 0
+    },
+    {
+      "code": "NL010007",
+      "requested": 42.36,
+      "on_hand": 0,
+      "available": 0,
+      "cost": 0
+    },
+    {
+      "code": "NL010025",
+      "requested": 90.36,
+      "on_hand": 0,
+      "available": 0,
+      "cost": 0
+    },
+    {
+      "code": "NL010026",
+      "requested": 12,
+      "on_hand": 0,
+      "available": 0,
+      "cost": 0
+    },
+    {
+      "code": "NL010064",
+      "requested": 240,
+      "on_hand": 0,
+      "available": 0,
+      "cost": 0
+    },
+    {
+      "code": "NL010069",
+      "requested": 60,
+      "on_hand": 0,
+      "available": 0,
+      "cost": 0
+    },
+    {
+      "code": "NL010070",
+      "requested": 36,
+      "on_hand": 0,
+      "available": 0,
+      "cost": 0
+    },
+    {
+      "code": "NL010073",
+      "requested": 12,
+      "on_hand": 0,
+      "available": 0,
+      "cost": 0
+    },
+    {
+      "code": "NL010080",
+      "requested": 60,
+      "on_hand": 0,
+      "available": 0,
+      "cost": 0
+    },
+    {
+      "code": "NL010091",
+      "requested": 60,
+      "on_hand": 0,
+      "available": 0,
+      "cost": 0
+    },
+    {
+      "code": "NL010094",
+      "requested": 12,
+      "on_hand": 0,
+      "available": 0,
+      "cost": 0
+    },
+    {
+      "code": "NL040001",
+      "requested": 1500,
+      "on_hand": 1,
+      "available": 1,
+      "cost": 0
+    },
+    {
+      "code": "NL050011",
+      "requested": 178.56,
+      "on_hand": 0,
+      "available": 0,
+      "cost": 0
+    },
+    {
+      "code": "NL060001",
+      "requested": 45.16,
+      "on_hand": 0,
+      "available": 0,
+      "cost": 0
+    },
+    {
+      "code": "NL070002",
+      "requested": 84.72,
+      "on_hand": 0,
+      "available": 0,
+      "cost": 0
+    },
+    {
+      "code": "NL070005",
+      "requested": 84.72,
+      "on_hand": 0,
+      "available": 0,
+      "cost": 0
+    },
+    {
+      "code": "NL070010",
+      "requested": 178.56,
+      "on_hand": 0,
+      "available": 0,
+      "cost": 0
+    },
+    {
+      "code": "NL070011",
+      "requested": 357.15,
+      "on_hand": 0,
+      "available": 0,
+      "cost": 0
+    },
+    {
+      "code": "NL070019",
+      "requested": 12,
+      "on_hand": 0,
+      "available": 0,
+      "cost": 0
+    },
+    {
+      "code": "NL080025",
+      "requested": 2.67,
+      "on_hand": 0,
+      "available": 0,
+      "cost": 0
+    },
+    {
+      "code": "NL080026",
+      "requested": 69.56,
+      "on_hand": 0,
+      "available": 0,
+      "cost": 0
+    },
+    {
+      "code": "NL080030",
+      "requested": 17.4,
+      "on_hand": 0,
+      "available": 0,
+      "cost": 0
+    },
+    {
+      "code": "NL080031",
+      "requested": 8.68,
+      "on_hand": 0,
+      "available": 0,
+      "cost": 0
+    },
+    {
+      "code": "NL080035",
+      "requested": 2.67,
+      "on_hand": 0,
+      "available": 0,
+      "cost": 0
+    },
+    {
+      "code": "NL080038",
+      "requested": 12,
+      "on_hand": 0,
+      "available": 0,
+      "cost": 0
+    },
+    {
+      "code": "NL080046",
+      "requested": 0.84,
+      "on_hand": 0,
+      "available": 0,
+      "cost": 0
+    },
+    {
+      "code": "NL080053",
+      "requested": 184.5,
+      "on_hand": 0,
+      "available": 0,
+      "cost": 0
+    },
+    {
+      "code": "NL080063",
+      "requested": 118.6,
+      "on_hand": 0,
+      "available": 0,
+      "cost": 0
+    },
+    {
+      "code": "NL080074",
+      "requested": 24,
+      "on_hand": 0,
+      "available": 0,
+      "cost": 0
+    },
+    {
+      "code": "NL080078",
+      "requested": 20.88,
+      "on_hand": 0,
+      "available": 0,
+      "cost": 0
+    },
+    {
+      "code": "NL080087",
+      "requested": 17.85,
+      "on_hand": 0,
+      "available": 0,
+      "cost": 0
+    },
+    {
+      "code": "NL080098",
+      "requested": 12.51,
+      "on_hand": 0,
+      "available": 0,
+      "cost": 0
+    },
+    {
+      "code": "NL080125",
+      "requested": 900,
+      "on_hand": 0,
+      "available": 0,
+      "cost": 0
+    }
+  ]
+}

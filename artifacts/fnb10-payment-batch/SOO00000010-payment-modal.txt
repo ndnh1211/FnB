@@ -1,0 +1,41 @@
+F&B POS
+POS
+Bàn
+Đơn hàng
+Bếp
+Khách hàng
+Đặt bàn
+Báo cáo
+Cài đặt
+Tải lại trang
+Thông báo
+Đăng xuất
+Quay lại
+#SOO00000010
+
+SỐ TIỀN CẦN THANH TOÁN
+
+313.988 đ
+
+Đã xuất hóa đơn
+
+Đã xuất
+
+Số hóa đơn INV-ORD-20260604-1DCE3C83
+
+Chia bill theo món
+
+Phương thức
+
+Tiền mặt
+Thẻ / Chuyển khoản
+
+Khách đưa
+
+đ
+100.000 đ
+200.000 đ
+300.000 đ
+500.000 đ
+Đúng · 313.988 đ
+Hoàn tất thanh toán · 313.988 đ

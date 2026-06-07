@@ -1,0 +1,93 @@
+[
+  {
+    "key": "dashboard",
+    "route": "/erp-dashboard",
+    "url": "https://app.onexeos.com/erp-dashboard",
+    "screenshotPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\Fnb\\artifacts\\fnb10-app-audit\\dashboard.png",
+    "bodySnippet": "All branches\nCRM\nProduct\nOrder\nPurchase Order\nF&B\nPOS\nInventory\nManufactory\nCustomers\nFinancial\nApproval\nToggle Sidebar\nDashboard\nERP\nF\n01/01/2026 - 31/12/2026\nLocation\nCategory\nView by\nBy month\nTotal Earnings\n$0.00\nOrders\n0\nCustomers\n0\nRevenue\nBy location\nBy source\n\nThere is no revenue data for the selected period\n\nBest selling\n\nNo products have been sold during this period\n\nRevenue vs Target\n\nThere is no revenue data for the selected period\n\nRevenue by Category\n\nThere is no revenue data for the selected period\n\nRecent Orders\n\nNo recent orders\n\nThere are no orders to display at this time\n\nSearch employee...\n\nSelect employees to view their KPI tracking"
+  },
+  {
+    "key": "products",
+    "route": "/products?page=0&limit=20&publish=true",
+    "url": "https://app.onexeos.com/products?page=0&limit=20&publish=true",
+    "screenshotPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\Fnb\\artifacts\\fnb10-app-audit\\products.png",
+    "bodySnippet": "All branches\nCRM\nProduct\nOrder\nPurchase Order\nF&B\nPOS\nInventory\nManufactory\nCustomers\nFinancial\nApproval\nToggle Sidebar\nProduct\nProduct List\nF\nProduct\nAdd\nRefresh\nCategory\nBrand\n1\nClear\nAll\nFinished Good\nSemi-Finished\nRaw Material\n\t\nProduct information\n\t\nCategory\n\t\nProduct Type\n\t\nBrand\n\t\nStatus\n\t\nUpdated at\n\t\n\n\n\nNo data\n\nNo data found.\n\nRows per page\n20\nPrevious\n1\nNext"
+  },
+  {
+    "key": "categories",
+    "route": "/categories",
+    "url": "https://app.onexeos.com/categories",
+    "screenshotPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\Fnb\\artifacts\\fnb10-app-audit\\categories.png",
+    "bodySnippet": "All branches\nCRM\nProduct\nOrder\nPurchase Order\nF&B\nPOS\nInventory\nManufactory\nCustomers\nFinancial\nApproval\nToggle Sidebar\nProduct\nCategory List\nF\nCategory List\nAdd Category\nNo categories yet\n\nGet started by creating your first product category."
+  },
+  {
+    "key": "suppliers",
+    "route": "/suppliers",
+    "url": "https://app.onexeos.com/suppliers",
+    "screenshotPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\Fnb\\artifacts\\fnb10-app-audit\\suppliers.png",
+    "bodySnippet": "All branches\nCRM\nProduct\nOrder\nPurchase Order\nF&B\nPOS\nInventory\nManufactory\nCustomers\nFinancial\nApproval\nToggle Sidebar\nPurchase Order\nSupplier List\nF\nSuppliers\nAdd\nRefresh\nCreated At\nUpdated At\nClear\nAll\nSupplier\n\t\nCompany Name\n\t\nEmail\n\t\nPhone\n\t\nCreated At\n\t\nUpdated At\n\t\n\n\n\nNo data\n\nNo data found.\n\nRows per page\n20\nPrevious\n1\nNext"
+  },
+  {
+    "key": "locations",
+    "route": "/locations",
+    "url": "https://app.onexeos.com/locations",
+    "screenshotPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\Fnb\\artifacts\\fnb10-app-audit\\locations.png",
+    "bodySnippet": "All branches\nCRM\nProduct\nOrder\nPurchase Order\nF&B\nPOS\nInventory\nManufactory\nCustomers\nFinancial\nApproval\nToggle Sidebar\nInventory\nLocation\nF\nLocation\nAdd Location\nDefault\nOpen menu"
+  },
+  {
+    "key": "inventoryItems",
+    "route": "/inventory-items",
+    "url": "https://app.onexeos.com/inventory-items",
+    "screenshotPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\Fnb\\artifacts\\fnb10-app-audit\\inventoryItems.png",
+    "bodySnippet": "All branches\nCRM\nProduct\nOrder\nPurchase Order\nF&B\nPOS\nInventory\nManufactory\nCustomers\nFinancial\nApproval\nToggle Sidebar\nInventory\nInventory\nF\nInventory\nStock Movements\nRefresh\nLocation\nCreated At\nClear\nAll\n\t\nLocation\n\t\nProducts\n\t\nOn Hand\n\t\nAvailable\n\t\nPacking\n\t\nShipping\n\t\nIncoming\n\t\nMin Value\n\t\nMax Value\n\t\nUpdated At\n\t\n\n\n\nNo data\n\nNo data found.\n\nRows per page\n20\nPrevious\n1\nNext"
+  },
+  {
+    "key": "bom",
+    "route": "/manufactory/bom",
+    "url": "https://app.onexeos.com/manufactory/bom",
+    "screenshotPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\Fnb\\artifacts\\fnb10-app-audit\\bom.png",
+    "bodySnippet": "CRM\nProduct\nOrder\nPurchase Order\nF&B\nPOS\nInventory\nManufactory\nCustomers\nFinancial\nApproval\nToggle Sidebar\nManufactory\nBoM\nF\nBoM\nAdd\nType\nStatus\nClear\nAll\n\t\n\t\n\t\n\t\n\t\n\t\n\t\n\n\n\t\n\t\n\t\n\t\n\t\n\t\n\t\n\n\n\t\n\t\n\t\n\t\n\t\n\t\n\t\n\n\n\t\n\t\n\t\n\t\n\t\n\t\n\t\n\n\n\t\n\t\n\t\n\t\n\t\n\t\n\t\n\n\n\t\n\t\n\t\n\t\n\t\n\t\n\t\n\n\n\t\n\t\n\t\n\t\n\t\n\t\n\t\n\n\n\t\n\t\n\t\n\t\n\t\n\t\n\t\n\n\n\t\n\t\n\t\n\t\n\t\n\t\n\t\n\n\n\t\n\t\n\t\n\t\n\t\n\t\n\t\n\n\n\t\n\t\n\t\n\t\n\t\n\t\n\t\n\n\n\t\n\t\n\t\n\t\n\t\n\t\n\t\n\n\n\t\n\t\n\t\n\t\n\t\n\t\n\t\n\n\n\t\n\t\n\t\n\t\n\t\n\t\n\t\n\n\n\t\n\t\n\t\n\t\n\t\n\t\n\t\n\n\n\t\n\t\n\t\n\t\n\t\n\t\n\t\n\n\n\t\n\t\n\t\n\t\n\t\n\t\n\t\n\n\n\t\n\t\n\t\n\t\n\t\n\t\n\t\n\n\n\t\n\t\n\t\n\t\n\t\n\t\n\t\n\n\n\t\n\t\n\t\n\t\n\t\n\t\n\t\nRows per page\n20\nPrevious\n1\nNext"
+  },
+  {
+    "key": "manufacturingOrders",
+    "route": "/manufactory/manufacturing-order",
+    "url": "https://app.onexeos.com/manufactory/manufacturing-order",
+    "screenshotPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\Fnb\\artifacts\\fnb10-app-audit\\manufacturingOrders.png",
+    "bodySnippet": "All branches\nCRM\nProduct\nOrder\nPurchase Order\nF&B\nPOS\nInventory\nManufactory\nCustomers\nFinancial\nApproval\nToggle Sidebar\nManufactory\nManufacturing Order\nF\nStandard\nCustom\nAdd\nRefresh\nStatus\nClear\nAll\nMO Code\n\t\nOrder Name\n\t\nReference\n\t\nProduct Name\n\t\nQuantity\n\t\nPlanned Date\n\t\nStatus\n\t\nUpdated At\n\t\n\n\n\nNo data\n\nNo data found.\n\nRows per page\n20\nPrevious\n1\nNext"
+  },
+  {
+    "key": "purchaseOrders",
+    "route": "/purchase-orders",
+    "url": "https://app.onexeos.com/purchase-orders",
+    "screenshotPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\Fnb\\artifacts\\fnb10-app-audit\\purchaseOrders.png",
+    "bodySnippet": "All branches\nCRM\nProduct\nOrder\nPurchase Order\nF&B\nPOS\nInventory\nManufactory\nCustomers\nFinancial\nApproval\nToggle Sidebar\nPurchase Order\nPurchase Order List\nF\nPurchase Orders\npages.purchaseOrders.import.button\nAdd\nRefresh\nLocation\nOrder status\nClear\nAll\nNumber\n\t\nSupplier\n\t\nLast Updated\n\t\nStatus\n\t\nPayment Status\n\t\n\n\n\nNo data\n\nNo data found.\n\nRows per page\n20\nPrevious\n1\nNext"
+  },
+  {
+    "key": "floorPlans",
+    "route": "/fnb/floor-plans",
+    "url": "https://app.onexeos.com/fnb/floor-plans",
+    "screenshotPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\Fnb\\artifacts\\fnb10-app-audit\\floorPlans.png",
+    "bodySnippet": "All branches\nCRM\nProduct\nOrder\nPurchase Order\nF&B\nPOS\nInventory\nManufactory\nCustomers\nFinancial\nApproval\nToggle Sidebar\nF&B Management\nFloor Plans\nF\nFloor Plans\nManage your restaurant layout — floors, areas, and sections\nAdd Floor Plan\nRefresh\nStatus\nLocation\nClear\n\t\nName\n\t\nLocation\n\t\nStatus\n\t\nCreated At\n\t\nUpdated At\n\t\n\n\n\nNo data\n\nNo data found.\n\nRows per page\n20\nPrevious\n1\nNext"
+  },
+  {
+    "key": "tables",
+    "route": "/fnb/tables",
+    "url": "https://app.onexeos.com/fnb/tables",
+    "screenshotPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\Fnb\\artifacts\\fnb10-app-audit\\tables.png",
+    "bodySnippet": "All branches\nCRM\nProduct\nOrder\nPurchase Order\nF&B\nPOS\nInventory\nManufactory\nCustomers\nFinancial\nApproval\nToggle Sidebar\nF&B Management\nTables\nF\nTables\nManage restaurant tables — position, capacity, shape, and QR codes\nAdd Table\nRefresh\nLocation\nStatus\nCreated At\nClear\n\t\nName\n\t\nFloor Plan\n\t\nCapacity\n\t\nShape\n\t\nStatus\n\t\nQR Code\n\t\nCreated At\n\t\nUpdated At\n\t\n\n\n\nNo data\n\nNo data found.\n\nRows per page\n20\nPrevious\n1\nNext"
+  },
+  {
+    "key": "shifts",
+    "route": "/pos/shifts",
+    "url": "https://app.onexeos.com/pos/shifts",
+    "screenshotPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\Fnb\\artifacts\\fnb10-app-audit\\shifts.png",
+    "bodySnippet": "All branches\nCRM\nProduct\nOrder\nPurchase Order\nF&B\nPOS\nInventory\nManufactory\nCustomers\nFinancial\nApproval\nToggle Sidebar\nSales POS\nShift List\nF\nPOS Shifts\nTrack open and closed cashier shifts, cash counts, and reconciliation\nOpen shift\nRefresh\nStatus\nTerminal\nClear\n\t\nOpened at\n\t\nTerminal\n\t\nStaff\n\t\nStarting cash\n\t\nExpected cash\n\t\nActual cash\n\t\nDifference\n\t\nStatus\n\t\nClosed at\n\t\n\n\n\nNo data\n\nNo data found.\n\nRows per page\n20\nPrevious\n1\nNext"
+  },
+  {
+    "key": "terminals",
+    "route": "/pos/terminals",
+    "url": "https://app.onexeos.com/pos/terminals",
+    "screenshotPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\Fnb\\artifacts\\fnb10-app-audit\\terminals.png",
+    "bodySnippet": "All branches\nCRM\nProduct\nOrder\nPurchase Order\nF&B\nPOS\nInventory\nManufactory\nCustomers\nFinancial\nApproval\nToggle Sidebar\nSales POS\nTerminal list\nF\nPOS Terminals\nManage POS devices, registers, and their availability\nAdd Terminal\nRefresh\nStatus\nLocation\nClear\n\t\nName\n\t\nCode\n\t\nLocation\n\t\nStatus\n\t\nCreated At\n\t\nUpdated At\n\t\n\n\n\t\nPOS\n\t\n—\n\t\nDefault\n\tIn use\t32 minute ago\t32 minute ago\t\nOpen menu\nRows per page\n20\n1 to 1 row(s) of a total of 1\nPrevious\n1\nNext"
+  }
+]

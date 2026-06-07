@@ -1,0 +1,751 @@
+{
+  "generated_at": "2026-06-04T04:58:41.761Z",
+  "created_products": [
+    {
+      "sku": "BTP00116",
+      "status": "created",
+      "detail": "BTP_B� H�i S�n, Rau N�m Pv K�m L�u Tomyum HS"
+    },
+    {
+      "sku": "BTP00070",
+      "status": "created",
+      "detail": "BTP_X�t Suki Th�i"
+    }
+  ],
+  "cost_conflicts": [
+    {
+      "sku": "NL080046",
+      "kept_unit_cost": 10.416667,
+      "conflicting_unit_cost": 9.52381,
+      "context": "SP02001 -> BTP00026"
+    },
+    {
+      "sku": "NL080035",
+      "kept_unit_cost": 142.857143,
+      "conflicting_unit_cost": 213.483146,
+      "context": "SP02003 -> BTP00111"
+    },
+    {
+      "sku": "NL080025",
+      "kept_unit_cost": 32.71028,
+      "conflicting_unit_cost": 224.719101,
+      "context": "SP02003 -> BTP00111"
+    },
+    {
+      "sku": "NL080053",
+      "kept_unit_cost": 25.545171,
+      "conflicting_unit_cost": 10.883469,
+      "context": "SP08004 -> BTP00069"
+    },
+    {
+      "sku": "NL010094",
+      "kept_unit_cost": 40.824261,
+      "conflicting_unit_cost": 41.75,
+      "context": "SP09006 -> BTP00112"
+    },
+    {
+      "sku": "NL080038",
+      "kept_unit_cost": 275,
+      "conflicting_unit_cost": 281,
+      "context": "SP11001 -> BTP00121"
+    },
+    {
+      "sku": "NL010070",
+      "kept_unit_cost": 66.640747,
+      "conflicting_unit_cost": 111.166667,
+      "context": "SP11001 -> BTP00121"
+    }
+  ],
+  "cost_corrections": [
+    {
+      "sku": "BTP00015",
+      "step": "issue",
+      "status": "posted",
+      "detail": "1215ce53-4228-48bb-95ea-e7f1a17577c5"
+    },
+    {
+      "sku": "BTP00015",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "10 @ 0.236644"
+    },
+    {
+      "sku": "BTP00026",
+      "step": "issue",
+      "status": "failed",
+      "detail": "400 {\"request_id\": \"7e1d087c-85fd-410c-b09c-4b76ba5e42d3\", \"error\": \"Bad request\", \"message\": \"Insufficient inventory for 'BTP00026' at location 'c8764951-3bad-4772-abe6-58612c34b03a'. Available: 10.0, Required: 730.0\"}"
+    },
+    {
+      "sku": "BTP00026",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "20 @ 6.061311"
+    },
+    {
+      "sku": "BTP00069",
+      "step": "issue",
+      "status": "failed",
+      "detail": "400 {\"request_id\": \"da70fee3-7c5c-4b97-a645-2d875f3174aa\", \"error\": \"Bad request\", \"message\": \"Insufficient inventory for 'BTP00069' at location 'c8764951-3bad-4772-abe6-58612c34b03a'. Available: 10.0, Required: 210.0\"}"
+    },
+    {
+      "sku": "BTP00069",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "20 @ 41.4348"
+    },
+    {
+      "sku": "BTP00070",
+      "status": "failed",
+      "detail": "Product missing for cost correction"
+    },
+    {
+      "sku": "BTP00074",
+      "step": "issue",
+      "status": "failed",
+      "detail": "400 {\"request_id\": \"86b72745-1710-4683-9772-afed26b0d90d\", \"error\": \"Bad request\", \"message\": \"Insufficient inventory for 'BTP00074' at location 'c8764951-3bad-4772-abe6-58612c34b03a'. Available: 10.0, Required: 280.0\"}"
+    },
+    {
+      "sku": "BTP00074",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "20 @ 37.743589"
+    },
+    {
+      "sku": "BTP00098",
+      "step": "issue",
+      "status": "posted",
+      "detail": "b1ce9a9f-c9ce-4ac2-85f8-fe91a3fee8e7"
+    },
+    {
+      "sku": "BTP00098",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "10 @ 65.225391"
+    },
+    {
+      "sku": "BTP00111",
+      "step": "issue",
+      "status": "failed",
+      "detail": "400 {\"request_id\": \"8b604c95-d7e0-4ee0-b881-70ddbf968c58\", \"error\": \"Bad request\", \"message\": \"Insufficient inventory for 'BTP00111' at location 'c8764951-3bad-4772-abe6-58612c34b03a'. Available: 10.0, Required: 760.0\"}"
+    },
+    {
+      "sku": "BTP00111",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "20 @ 4.5048"
+    },
+    {
+      "sku": "BTP00112",
+      "step": "issue",
+      "status": "posted",
+      "detail": "ef57fc16-0f3c-444d-b2c3-f4166fe5d112"
+    },
+    {
+      "sku": "BTP00112",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "10 @ 20.915"
+    },
+    {
+      "sku": "BTP00116",
+      "status": "failed",
+      "detail": "Product missing for cost correction"
+    },
+    {
+      "sku": "BTP00121",
+      "step": "issue",
+      "status": "posted",
+      "detail": "54dd74e7-d816-4f20-a0ce-840698940d90"
+    },
+    {
+      "sku": "BTP00121",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "10 @ 3.204249"
+    },
+    {
+      "sku": "NL010002",
+      "step": "issue",
+      "status": "posted",
+      "detail": "7c8e1437-0bd9-45ac-80e2-2c9583ff6626"
+    },
+    {
+      "sku": "NL010002",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "10 @ 29.166667"
+    },
+    {
+      "sku": "NL010004",
+      "step": "issue",
+      "status": "posted",
+      "detail": "7b499aea-574a-4e8f-88b8-bb371c6d2a79"
+    },
+    {
+      "sku": "NL010004",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "10 @ 17.752597"
+    },
+    {
+      "sku": "NL010007",
+      "step": "issue",
+      "status": "posted",
+      "detail": "9986ea53-96f6-46dd-9b77-9e3628dbc85c"
+    },
+    {
+      "sku": "NL010007",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "10 @ 41.170916"
+    },
+    {
+      "sku": "NL010025",
+      "step": "issue",
+      "status": "posted",
+      "detail": "f88fe76b-6b7d-4177-ab76-44c02b8870b6"
+    },
+    {
+      "sku": "NL010025",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "10 @ 19.964586"
+    },
+    {
+      "sku": "NL010026",
+      "step": "issue",
+      "status": "posted",
+      "detail": "6cb7fbf4-6f85-4443-b02b-50b467082d01"
+    },
+    {
+      "sku": "NL010026",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "10 @ 61.75"
+    },
+    {
+      "sku": "NL010064",
+      "step": "issue",
+      "status": "posted",
+      "detail": "6e7a416f-1f52-4558-a799-4fe443545a45"
+    },
+    {
+      "sku": "NL010064",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "10 @ 0.15225"
+    },
+    {
+      "sku": "NL010069",
+      "step": "issue",
+      "status": "posted",
+      "detail": "9cd33099-2ddf-4e6e-b417-9a92efcc56a8"
+    },
+    {
+      "sku": "NL010069",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "10 @ 40.7"
+    },
+    {
+      "sku": "NL010070",
+      "step": "issue",
+      "status": "posted",
+      "detail": "d601be7d-2b9f-473d-8f58-4af9bc170f43"
+    },
+    {
+      "sku": "NL010070",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "10 @ 66.640747"
+    },
+    {
+      "sku": "NL010073",
+      "step": "issue",
+      "status": "posted",
+      "detail": "c178ec07-7f3d-44be-8833-e0cf46292578"
+    },
+    {
+      "sku": "NL010073",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "10 @ 47"
+    },
+    {
+      "sku": "NL010074",
+      "step": "issue",
+      "status": "failed",
+      "detail": "400 {\"request_id\": \"15c0c7e3-e0fb-41da-8374-830db2d7d969\", \"error\": \"Bad request\", \"message\": \"Insufficient inventory for 'NL010074' at location 'c8764951-3bad-4772-abe6-58612c34b03a'. Available: 10.0, Required: 11.0\"}"
+    },
+    {
+      "sku": "NL010074",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "20 @ 43.75"
+    },
+    {
+      "sku": "NL010080",
+      "step": "issue",
+      "status": "posted",
+      "detail": "733e995d-6ddd-41c5-b7ac-ba255ac14e20"
+    },
+    {
+      "sku": "NL010080",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "10 @ 27.7"
+    },
+    {
+      "sku": "NL010090",
+      "step": "issue",
+      "status": "failed",
+      "detail": "400 {\"request_id\": \"f63c99d3-0468-4801-a428-ebc9bfa0fe34\", \"error\": \"Bad request\", \"message\": \"Insufficient inventory for 'NL010090' at location 'c8764951-3bad-4772-abe6-58612c34b03a'. Available: 10.0, Required: 30.0\"}"
+    },
+    {
+      "sku": "NL010090",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "20 @ 15.241058"
+    },
+    {
+      "sku": "NL010091",
+      "step": "issue",
+      "status": "posted",
+      "detail": "70f0f8af-7f2b-46f1-bae2-327a372c4722"
+    },
+    {
+      "sku": "NL010091",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "10 @ 14.6"
+    },
+    {
+      "sku": "NL010094",
+      "step": "issue",
+      "status": "posted",
+      "detail": "fae69067-a043-4430-a14f-c10f1e8d8f36"
+    },
+    {
+      "sku": "NL010094",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "10 @ 40.824261"
+    },
+    {
+      "sku": "NL040001",
+      "step": "issue",
+      "status": "posted",
+      "detail": "1995f3e9-376e-4b52-85b9-d3165e3593b1"
+    },
+    {
+      "sku": "NL040001",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "10 @ 0.260308"
+    },
+    {
+      "sku": "NL050011",
+      "step": "issue",
+      "status": "posted",
+      "detail": "92a60a97-04dd-4839-80fe-a99835e17b6e"
+    },
+    {
+      "sku": "NL050011",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "10 @ 0.142809"
+    },
+    {
+      "sku": "NL060001",
+      "step": "issue",
+      "status": "posted",
+      "detail": "a7e4c050-b4fc-42e3-b2cf-165112de9f64"
+    },
+    {
+      "sku": "NL060001",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "10 @ 0.333038"
+    },
+    {
+      "sku": "NL070002",
+      "step": "issue",
+      "status": "posted",
+      "detail": "2f551d03-4010-419a-b616-7eb183093e7b"
+    },
+    {
+      "sku": "NL070002",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "10 @ 0.214023"
+    },
+    {
+      "sku": "NL070005",
+      "step": "issue",
+      "status": "posted",
+      "detail": "d7a03c64-d613-463c-ae96-b27f375b9893"
+    },
+    {
+      "sku": "NL070005",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "10 @ 0.149811"
+    },
+    {
+      "sku": "NL070010",
+      "step": "issue",
+      "status": "posted",
+      "detail": "751c5b7f-b46f-40e0-bbb2-d81a4d70c338"
+    },
+    {
+      "sku": "NL070010",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "10 @ 0.109207"
+    },
+    {
+      "sku": "NL070011",
+      "step": "issue",
+      "status": "posted",
+      "detail": "e301a30c-0a77-41c2-b114-bbefc7a57b13"
+    },
+    {
+      "sku": "NL070011",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "10 @ 0.167997"
+    },
+    {
+      "sku": "NL070019",
+      "step": "issue",
+      "status": "posted",
+      "detail": "2c809780-ce2c-486d-a2f3-16c094c484bd"
+    },
+    {
+      "sku": "NL070019",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "10 @ 0.625"
+    },
+    {
+      "sku": "NL080012",
+      "step": "issue",
+      "status": "failed",
+      "detail": "400 {\"request_id\": \"a5639286-58d4-4bc3-ab77-97ec02bf8b15\", \"error\": \"Bad request\", \"message\": \"Insufficient inventory for 'NL080012' at location 'c8764951-3bad-4772-abe6-58612c34b03a'. Available: 10.0, Required: 20.0\"}"
+    },
+    {
+      "sku": "NL080012",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "20 @ 66.35514"
+    },
+    {
+      "sku": "NL080020",
+      "step": "issue",
+      "status": "failed",
+      "detail": "400 {\"request_id\": \"aeadb175-685c-458d-826e-4c6a0292e6e7\", \"error\": \"Bad request\", \"message\": \"Insufficient inventory for 'NL080020' at location 'c8764951-3bad-4772-abe6-58612c34b03a'. Available: 10.0, Required: 68.0\"}"
+    },
+    {
+      "sku": "NL080020",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "20 @ 0.067185"
+    },
+    {
+      "sku": "NL080025",
+      "step": "issue",
+      "status": "posted",
+      "detail": "57e73fdb-823f-496e-a7bb-6cec5ad03a76"
+    },
+    {
+      "sku": "NL080025",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "10 @ 32.71028"
+    },
+    {
+      "sku": "NL080026",
+      "step": "issue",
+      "status": "posted",
+      "detail": "cf1b799a-023a-429c-b250-5fe72009a020"
+    },
+    {
+      "sku": "NL080026",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "10 @ 0.100058"
+    },
+    {
+      "sku": "NL080030",
+      "step": "issue",
+      "status": "posted",
+      "detail": "9894fcbe-8dae-4df5-a577-b15d552e5338"
+    },
+    {
+      "sku": "NL080030",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "10 @ 57.011494"
+    },
+    {
+      "sku": "NL080031",
+      "step": "issue",
+      "status": "posted",
+      "detail": "156308f8-c1ed-4f3e-ae2d-b42c8fba8cda"
+    },
+    {
+      "sku": "NL080031",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "10 @ 166.820276"
+    },
+    {
+      "sku": "NL080035",
+      "step": "issue",
+      "status": "posted",
+      "detail": "e0a45f90-fc96-47eb-b22d-6112bc614453"
+    },
+    {
+      "sku": "NL080035",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "10 @ 142.857143"
+    },
+    {
+      "sku": "NL080038",
+      "step": "issue",
+      "status": "posted",
+      "detail": "2c0f6271-803d-46fd-ac71-6bc3116e964e"
+    },
+    {
+      "sku": "NL080038",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "10 @ 275"
+    },
+    {
+      "sku": "NL080041",
+      "step": "issue",
+      "status": "failed",
+      "detail": "400 {\"request_id\": \"255b45d6-576a-4bfc-82cb-c2f70985a0f0\", \"error\": \"Bad request\", \"message\": \"Insufficient inventory for 'NL080041' at location 'c8764951-3bad-4772-abe6-58612c34b03a'. Available: 10.0, Required: 20.0\"}"
+    },
+    {
+      "sku": "NL080041",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "20 @ 162.305296"
+    },
+    {
+      "sku": "NL080046",
+      "step": "issue",
+      "status": "posted",
+      "detail": "60ce1b28-6914-4532-a9c4-be046f0e3871"
+    },
+    {
+      "sku": "NL080046",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "10 @ 10.416667"
+    },
+    {
+      "sku": "NL080053",
+      "step": "issue",
+      "status": "posted",
+      "detail": "be2cb79b-4b2b-4769-9f5c-881d822a5908"
+    },
+    {
+      "sku": "NL080053",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "10 @ 25.545171"
+    },
+    {
+      "sku": "NL080057",
+      "step": "issue",
+      "status": "failed",
+      "detail": "400 {\"request_id\": \"fb8b0385-dfe1-478e-9434-2a7761092d99\", \"error\": \"Bad request\", \"message\": \"Insufficient inventory for 'NL080057' at location 'c8764951-3bad-4772-abe6-58612c34b03a'. Available: 10.0, Required: 49.0\"}"
+    },
+    {
+      "sku": "NL080057",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "20 @ 42.301711"
+    },
+    {
+      "sku": "NL080063",
+      "step": "issue",
+      "status": "posted",
+      "detail": "791051f0-d068-4f19-b083-75fea98d98e6"
+    },
+    {
+      "sku": "NL080063",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "10 @ 0.086678"
+    },
+    {
+      "sku": "NL080064",
+      "step": "issue",
+      "status": "failed",
+      "detail": "400 {\"request_id\": \"6d1a13ef-410d-4c0f-9ecc-d073a7198957\", \"error\": \"Bad request\", \"message\": \"Insufficient inventory for 'NL080064' at location 'c8764951-3bad-4772-abe6-58612c34b03a'. Available: 10.0, Required: 30.0\"}"
+    },
+    {
+      "sku": "NL080064",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "20 @ 0.253033"
+    },
+    {
+      "sku": "NL080071",
+      "step": "issue",
+      "status": "failed",
+      "detail": "400 {\"request_id\": \"8cd64213-8007-4f50-84f7-fc5922bfbc50\", \"error\": \"Bad request\", \"message\": \"Insufficient inventory for 'NL080071' at location 'c8764951-3bad-4772-abe6-58612c34b03a'. Available: 10.0, Required: 12.0\"}"
+    },
+    {
+      "sku": "NL080071",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "20 @ 167.1875"
+    },
+    {
+      "sku": "NL080074",
+      "step": "issue",
+      "status": "posted",
+      "detail": "626a6305-1b41-4eb1-88c7-8deff613ac10"
+    },
+    {
+      "sku": "NL080074",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "10 @ 0.225"
+    },
+    {
+      "sku": "NL080078",
+      "step": "issue",
+      "status": "posted",
+      "detail": "7d5284b1-50d2-45bb-8f55-3e50f8fe32b5"
+    },
+    {
+      "sku": "NL080078",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "10 @ 47.701149"
+    },
+    {
+      "sku": "NL080087",
+      "step": "issue",
+      "status": "posted",
+      "detail": "feac838e-4fba-4998-8f45-1bb1ac3eb58d"
+    },
+    {
+      "sku": "NL080087",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "10 @ 117.647059"
+    },
+    {
+      "sku": "NL080098",
+      "step": "issue",
+      "status": "posted",
+      "detail": "9ef66d04-ca81-457e-9b31-351d3647afff"
+    },
+    {
+      "sku": "NL080098",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "10 @ 0.28777"
+    },
+    {
+      "sku": "NL080125",
+      "step": "issue",
+      "status": "posted",
+      "detail": "cad28048-f567-4dfe-b7d6-29ce560ad557"
+    },
+    {
+      "sku": "NL080125",
+      "step": "receipt",
+      "status": "posted",
+      "detail": "10 @ 0.06208"
+    }
+  ],
+  "bom_corrections": [
+    {
+      "sku": "BTP00015",
+      "step": "activate",
+      "status": "posted",
+      "detail": "1d61335b-eeac-4bac-8c4f-995a9707941e"
+    },
+    {
+      "sku": "BTP00026",
+      "step": "activate",
+      "status": "posted",
+      "detail": "e82e6f3f-d92e-427b-9938-b691fbfcc3ba"
+    },
+    {
+      "sku": "BTP00069",
+      "step": "activate",
+      "status": "posted",
+      "detail": "05f40744-f1b3-48a8-8df2-1405e7cbf4e3"
+    },
+    {
+      "sku": "BTP00074",
+      "step": "activate",
+      "status": "posted",
+      "detail": "48f6be75-2ad6-4263-868a-c05d9c6646d3"
+    },
+    {
+      "sku": "BTP00111",
+      "step": "activate",
+      "status": "posted",
+      "detail": "7bf3a8a0-ede8-42ae-9ab0-5ab1172610d7"
+    },
+    {
+      "sku": "BTP00112",
+      "step": "activate",
+      "status": "posted",
+      "detail": "af398e7b-1830-409c-9e57-9dfb453f91e8"
+    },
+    {
+      "sku": "BTP00121",
+      "step": "activate",
+      "status": "posted",
+      "detail": "dbe38047-f364-4134-81fb-bd966ba5bf8c"
+    },
+    {
+      "sku": "SP01001",
+      "step": "activate",
+      "status": "posted",
+      "detail": "50dd3054-58f1-410e-b545-31ed297c65ca"
+    },
+    {
+      "sku": "SP02001",
+      "step": "activate",
+      "status": "posted",
+      "detail": "465d5e37-d65d-476c-89ef-3902e96c1705"
+    },
+    {
+      "sku": "SP02003",
+      "step": "activate",
+      "status": "posted",
+      "detail": "6f3f6162-0df2-4bad-9119-066c8f56eeed"
+    },
+    {
+      "sku": "SP08004",
+      "step": "activate",
+      "status": "posted",
+      "detail": "35948975-24d9-4e7d-b855-b959a0ab0b80"
+    },
+    {
+      "sku": "SP09006",
+      "step": "activate",
+      "status": "posted",
+      "detail": "d33d87d4-7d60-4566-b440-ecadc4882aff"
+    },
+    {
+      "sku": "SP11001",
+      "step": "activate",
+      "status": "posted",
+      "detail": "5964557a-cc05-4a58-bc23-345a5b67e93a"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+F&B POS
+POS
+Bàn
+Đơn hàng
+Bếp
+Khách hàng
+Đặt bàn
+Báo cáo
+Cài đặt
+Tải lại trang
+Thông báo
+Đăng xuất
+Lịch sử đơn
+#SOO00000010
+Mang đi
+
+47m
+
+Chờ xử lý
+Chưa thanh toán
+
+Đơn đã sẵn sàng giao khách
+
+Bếp đã chuẩn bị xong đơn mang đi này. Hãy giao cho khách.
+
+Danh sách món
+1.0×
+Má heo nướng Nam Chim Cheo
+Đã gửi
+Đã phục vụ
+199.000 đ
+VAT 8% · 15.649 đ
+211.265 đ
+1.0×
+Soju Jinro
+Đã gửi
+Đã phục vụ
+95.000 đ
+VAT 10% · 9.338 đ
+102.723 đ
+Giảm đơn hàng
+-5.000 đ
+Tổng cộng
+313.988 đ
+Thanh toán · 313.988 đ

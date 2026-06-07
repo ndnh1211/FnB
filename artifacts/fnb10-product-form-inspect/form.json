@@ -1,0 +1,488 @@
+{
+  "buttons": [
+    {
+      "text": "All branches",
+      "role": null,
+      "aria": null,
+      "type": null
+    },
+    {
+      "text": "",
+      "role": null,
+      "aria": "Toggle Sidebar",
+      "type": null
+    },
+    {
+      "text": "Toggle Sidebar",
+      "role": null,
+      "aria": null,
+      "type": "button"
+    },
+    {
+      "text": "",
+      "role": null,
+      "aria": null,
+      "type": "button"
+    },
+    {
+      "text": "",
+      "role": null,
+      "aria": "Start tour guide",
+      "type": "button"
+    },
+    {
+      "text": "",
+      "role": null,
+      "aria": null,
+      "type": "button"
+    },
+    {
+      "text": "F",
+      "role": null,
+      "aria": null,
+      "type": "button"
+    },
+    {
+      "text": "Vietnamese",
+      "role": "tab",
+      "aria": null,
+      "type": "button"
+    },
+    {
+      "text": "English",
+      "role": "tab",
+      "aria": null,
+      "type": "button"
+    },
+    {
+      "text": "",
+      "role": null,
+      "aria": null,
+      "type": "button"
+    },
+    {
+      "text": "",
+      "role": null,
+      "aria": null,
+      "type": "button"
+    },
+    {
+      "text": "",
+      "role": null,
+      "aria": null,
+      "type": "button"
+    },
+    {
+      "text": "",
+      "role": null,
+      "aria": null,
+      "type": "button"
+    },
+    {
+      "text": "",
+      "role": null,
+      "aria": null,
+      "type": "button"
+    },
+    {
+      "text": "",
+      "role": null,
+      "aria": null,
+      "type": "button"
+    },
+    {
+      "text": "Select brand",
+      "role": "combobox",
+      "aria": null,
+      "type": "button"
+    },
+    {
+      "text": "Select category",
+      "role": "combobox",
+      "aria": null,
+      "type": "button"
+    },
+    {
+      "text": "",
+      "role": "radio",
+      "aria": null,
+      "type": "button"
+    },
+    {
+      "text": "",
+      "role": "radio",
+      "aria": null,
+      "type": "button"
+    },
+    {
+      "text": "",
+      "role": "radio",
+      "aria": null,
+      "type": "button"
+    },
+    {
+      "text": "",
+      "role": "radio",
+      "aria": null,
+      "type": "button"
+    },
+    {
+      "text": "",
+      "role": "radio",
+      "aria": null,
+      "type": "button"
+    },
+    {
+      "text": "",
+      "role": "radio",
+      "aria": null,
+      "type": "button"
+    },
+    {
+      "text": "",
+      "role": "radio",
+      "aria": null,
+      "type": "button"
+    },
+    {
+      "text": "WAC",
+      "role": "combobox",
+      "aria": null,
+      "type": "button"
+    },
+    {
+      "text": "Tự động theo loại sản phẩm",
+      "role": "combobox",
+      "aria": null,
+      "type": "button"
+    },
+    {
+      "text": "",
+      "role": "radio",
+      "aria": null,
+      "type": "button"
+    },
+    {
+      "text": "",
+      "role": "radio",
+      "aria": null,
+      "type": "button"
+    },
+    {
+      "text": "",
+      "role": "radio",
+      "aria": null,
+      "type": "button"
+    },
+    {
+      "text": "",
+      "role": "radio",
+      "aria": null,
+      "type": "button"
+    },
+    {
+      "text": "Product options (0/3)",
+      "role": null,
+      "aria": null,
+      "type": "button"
+    },
+    {
+      "text": "Apply",
+      "role": null,
+      "aria": null,
+      "type": "button"
+    },
+    {
+      "text": "Retail price",
+      "role": "tab",
+      "aria": null,
+      "type": "button"
+    },
+    {
+      "text": "Wholesale price",
+      "role": "tab",
+      "aria": null,
+      "type": "button"
+    },
+    {
+      "text": "Cost price",
+      "role": "tab",
+      "aria": null,
+      "type": "button"
+    },
+    {
+      "text": "",
+      "role": null,
+      "aria": null,
+      "type": "button"
+    },
+    {
+      "text": "",
+      "role": null,
+      "aria": null,
+      "type": "button"
+    },
+    {
+      "text": "Apply",
+      "role": null,
+      "aria": null,
+      "type": "button"
+    },
+    {
+      "text": "g",
+      "role": "combobox",
+      "aria": null,
+      "type": "button"
+    },
+    {
+      "text": "cm",
+      "role": "combobox",
+      "aria": null,
+      "type": "button"
+    },
+    {
+      "text": "cm",
+      "role": "combobox",
+      "aria": null,
+      "type": "button"
+    },
+    {
+      "text": "cm",
+      "role": "combobox",
+      "aria": null,
+      "type": "button"
+    },
+    {
+      "text": "Apply",
+      "role": null,
+      "aria": null,
+      "type": "button"
+    },
+    {
+      "text": "Basic information",
+      "role": null,
+      "aria": null,
+      "type": null
+    },
+    {
+      "text": "Product options",
+      "role": null,
+      "aria": null,
+      "type": null
+    },
+    {
+      "text": "Manufacturing",
+      "role": null,
+      "aria": null,
+      "type": null
+    },
+    {
+      "text": "Product prices",
+      "role": null,
+      "aria": null,
+      "type": null
+    },
+    {
+      "text": "Packing units",
+      "role": null,
+      "aria": null,
+      "type": null
+    },
+    {
+      "text": "Measurements",
+      "role": null,
+      "aria": null,
+      "type": null
+    },
+    {
+      "text": "Specifications",
+      "role": null,
+      "aria": null,
+      "type": null
+    },
+    {
+      "text": "Order information",
+      "role": null,
+      "aria": null,
+      "type": null
+    },
+    {
+      "text": "SEO Metadata",
+      "role": null,
+      "aria": null,
+      "type": null
+    },
+    {
+      "text": "Cancel",
+      "role": null,
+      "aria": null,
+      "type": "button"
+    },
+    {
+      "text": "Add",
+      "role": null,
+      "aria": null,
+      "type": "button"
+    }
+  ],
+  "inputs": [
+    {
+      "name": null,
+      "placeholder": "Search…",
+      "type": null,
+      "value": null,
+      "aria": null
+    },
+    {
+      "name": null,
+      "placeholder": null,
+      "type": "file",
+      "value": null,
+      "aria": null
+    },
+    {
+      "name": "name",
+      "placeholder": "Name",
+      "type": null,
+      "value": "",
+      "aria": null
+    },
+    {
+      "name": "sku",
+      "placeholder": "SKU",
+      "type": null,
+      "value": "",
+      "aria": null
+    },
+    {
+      "name": null,
+      "placeholder": "Enter tags",
+      "type": "text",
+      "value": "",
+      "aria": null
+    },
+    {
+      "name": null,
+      "placeholder": null,
+      "type": "radio",
+      "value": "SKU_ONLY",
+      "aria": null
+    },
+    {
+      "name": null,
+      "placeholder": null,
+      "type": "radio",
+      "value": "LOT",
+      "aria": null
+    },
+    {
+      "name": null,
+      "placeholder": null,
+      "type": "radio",
+      "value": "SERIAL",
+      "aria": null
+    },
+    {
+      "name": null,
+      "placeholder": null,
+      "type": "radio",
+      "value": "LOT_SERIAL",
+      "aria": null
+    },
+    {
+      "name": null,
+      "placeholder": null,
+      "type": "radio",
+      "value": "RAW_MATERIAL",
+      "aria": null
+    },
+    {
+      "name": null,
+      "placeholder": null,
+      "type": "radio",
+      "value": "FINISHED_GOOD",
+      "aria": null
+    },
+    {
+      "name": null,
+      "placeholder": null,
+      "type": "radio",
+      "value": "SEMI_FINISHED",
+      "aria": null
+    },
+    {
+      "name": null,
+      "placeholder": "Enter scrap rate",
+      "type": "number",
+      "value": "",
+      "aria": null
+    },
+    {
+      "name": null,
+      "placeholder": "Enter price",
+      "type": "text",
+      "value": "0",
+      "aria": null
+    },
+    {
+      "name": null,
+      "placeholder": "Enter weight",
+      "type": "text",
+      "value": "",
+      "aria": null
+    },
+    {
+      "name": null,
+      "placeholder": "Enter height",
+      "type": "text",
+      "value": "",
+      "aria": null
+    },
+    {
+      "name": null,
+      "placeholder": "Enter width",
+      "type": "text",
+      "value": "",
+      "aria": null
+    },
+    {
+      "name": null,
+      "placeholder": "Enter length",
+      "type": "text",
+      "value": "",
+      "aria": null
+    },
+    {
+      "name": null,
+      "placeholder": "Enter meta title for SEO",
+      "type": null,
+      "value": "",
+      "aria": null
+    },
+    {
+      "name": null,
+      "placeholder": "Add keyword and press Enter",
+      "type": "text",
+      "value": "",
+      "aria": null
+    },
+    {
+      "name": null,
+      "placeholder": null,
+      "type": "file",
+      "value": null,
+      "aria": null
+    }
+  ],
+  "textareas": [
+    {
+      "name": "shortDescription",
+      "placeholder": "Short Description"
+    },
+    {
+      "name": null,
+      "placeholder": "Enter meta description for SEO"
+    }
+  ],
+  "body": "All branches\nCRM\nProduct\nOrder\nPurchase Order\nF&B\nPOS\nInventory\nManufactory\nCustomers\nFinancial\nApproval\nToggle Sidebar\nProduct\nProduct List\nAdd product\nF\nVietnamese\nEnglish\nBasic information\nImages\nDrag and drop an image or\nUpload\nTotal Size: 0.00MB / 2MB\nName\n*\n\n0/250\n\nDescription\n\n\n\n\nShort Description\nBrand\nSelect brand\nCategory\n*\nSelect category\nSKU\n*\nTags\n\n0/10\n\nLot/Serial Tracking\nSKU only tracking\n\nTrack total quantity by SKU (default)\n\nBest for: One-time products or consumables\n\nLOT tracking\n\nTrack by production or import number (batch production or same characteristics)\n\nBest for: Food, pharmaceutical, chemical substances (requires expiration date management)\n\nSerial tracking\n\nTrack by individual product unit (unique serial number)\n\nBest for: Electronic devices, cars, real estate (requires warranty and history management)\n\nLot + Serial\n\nEach unit has a serial number belonging to a production lot. Most complete traceability\n\nBest for: Pharmaceuticals, auto parts, medical devices (lot recall + individual serial tracking)\n\nProduct Type\nRaw Material\nFinished Good\nSemi-Finished\nPhương pháp tính giá\nWAC\nWAC\nFIFO\nSPECIFIC\nTài khoản kho (GL)\nTự động theo loại sản phẩm\nTự động theo loại sản phẩm\n152\n153\n154\n155\n156\nOrder information\nPurchase quantity\nNo\nYes\nPre-Order\nNo\nYes\n\nI will ship the order within 2 - 3 days (excluding public holidays, Tet holidays, and days when the shipping carrier is not operating).\n\nProduct options\nCreate variants when there is more than one option, such as different sizes or colors.0/3 option\nProduct options (0/3)\nManufacturing\nVariants\n%\nApply\nAdd product options to get started\nProduct prices\nRetail price\nWholesale price\nCost price\nColor\tSKU\t\n$\nApply\nPacking units\nSet up base units and conversions for each variant\nMeasurements\ng\ncm\ncm\ncm\nApply\nColor\tSKU\tWeight\tHeight\tWidth\tLength\nSpecifications\nSEO Metadata\nMeta Title\nMeta Description\nMeta Keywords\nSEO Image\nDrag and drop an image or\nUpload\nTotal Size: 0.00MB / 2MB\nOn this page\nBasic information\nProduct options\nManufacturing\nProduct prices\nPacking units\nMeasurements\nSpecifications\nOrder information\nSEO Metadata\nCancel\nAdd"
+}

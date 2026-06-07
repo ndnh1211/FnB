@@ -1,0 +1,60 @@
+F&B POS
+POS
+Bàn
+Đơn hàng
+Bếp
+Khách hàng
+Đặt bàn
+Báo cáo
+Cài đặt
+Tải lại trang
+Thông báo
+Đăng xuất
+Lịch sử đơn
+#SOO00000016
+Mang đi
+
+33m
+
+Nháp
+Chưa thanh toán
+Hủy đơn
+
+Xác nhận đơn trước khi gửi bếp
+
+Danh sách món
+Thêm món
+Sửa
+1.0×
+Chả giò Hải sản - Sầu riêng
+159.000 đ
+VAT 8% · 12.392 đ
+167.294 đ
+1.0×
+Heineken
+39.000 đ
+VAT 10% · 3.799 đ
+41.794 đ
+1.0×
+Cơm Chiên Mắm Ruốc
+145.000 đ
+VAT 8% · 11.301 đ
+152.564 đ
+1.0×
+Strongbow
+45.000 đ
+VAT 10% · 4.384 đ
+48.224 đ
+Giảm đơn hàng
+-10.000 đ
+Tổng cộng
+409.877 đ
+Xác nhận đơn
+Xác nhận đơn thất bại
+Xác nhận đơn hàng?
+
+Sau khi xác nhận, đơn sẽ chuyển sang trạng thái 'Chờ xử lý' và không thể sửa món. Bạn có thể gửi bếp ngay sau đó.
+
+Hủy
+Xác nhận
+Close

@@ -1,0 +1,49 @@
+{
+  "generatedAt": "2026-06-06T13:05:04.498Z",
+  "finalUrl": "https://fnb-pos.onexeos.com/pos",
+  "visibleProducts": [
+    {
+      "sku": "SP01001",
+      "name": "Má heo nướng Nam Chim Cheo",
+      "foundBySku": false,
+      "foundByName": true,
+      "visible": true
+    },
+    {
+      "sku": "SP02001",
+      "name": "Chả giò Hải sản - Sầu riêng",
+      "foundBySku": false,
+      "foundByName": true,
+      "visible": true
+    },
+    {
+      "sku": "SP02003",
+      "name": "Chả Cá Chiên",
+      "foundBySku": false,
+      "foundByName": true,
+      "visible": true
+    },
+    {
+      "sku": "SP08004",
+      "name": "Hủ Tiếu Hải Sản (Pad Thái Hải Sản)",
+      "foundBySku": false,
+      "foundByName": true,
+      "visible": true
+    },
+    {
+      "sku": "SP09006",
+      "name": "Cơm Chiên Mắm Ruốc",
+      "foundBySku": false,
+      "foundByName": true,
+      "visible": true
+    },
+    {
+      "sku": "SP11001",
+      "name": "Lẩu Tomyum Hải Sản",
+      "foundBySku": false,
+      "foundByName": true,
+      "visible": true
+    }
+  ],
+  "missingProducts": []
+}

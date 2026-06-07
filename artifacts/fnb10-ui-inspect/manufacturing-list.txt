@@ -1,0 +1,51 @@
+All branches
+CRM
+Product
+Order
+Purchase Order
+F&B
+POS
+Inventory
+Manufactory
+Customers
+Financial
+Approval
+Toggle Sidebar
+Manufactory
+Manufacturing Order
+F
+Standard
+Custom
+Add
+Refresh
+Status
+Clear
+All
+MO Code
+	
+Order Name
+	
+Reference
+	
+Product Name
+	
+Quantity
+	
+Planned Date
+	
+Status
+	
+Updated At
+	
+
+
+
+No data
+
+No data found.
+
+Rows per page
+20
+Previous
+1
+Next

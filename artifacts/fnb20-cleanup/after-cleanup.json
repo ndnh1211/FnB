@@ -1,0 +1,106 @@
+{
+  "generated_at": "2026-06-07T04:32:08.205Z",
+  "total_orders": 1,
+  "bad_orders": [
+    {
+      "id": "47a15b6a-35bb-4e96-a896-5cd993f1cfdb",
+      "number": "SOO00000001",
+      "status": "CANCELLED",
+      "payment_status": "UNPAID",
+      "sub_total": 875000,
+      "tax": 70000,
+      "total": 945000,
+      "created_at": "2026-06-06T18:59:19.568361+00:00",
+      "updated_at": "2026-06-07T04:04:09.219236+00:00",
+      "invoice_id": "471fa73b-5005-4fec-b577-924eb97e8d76",
+      "order_line_items": [
+        {
+          "sku": "SP01001",
+          "qty": 1,
+          "unit_price": 199000,
+          "tax_rate": 8,
+          "name": "Má heo nướng Nam Chim Cheo"
+        },
+        {
+          "sku": "SP01001",
+          "qty": 1,
+          "unit_price": 199000,
+          "tax_rate": 8,
+          "name": "Má heo nướng Nam Chim Cheo"
+        },
+        {
+          "sku": "SP02001",
+          "qty": 1,
+          "unit_price": 159000,
+          "tax_rate": 8,
+          "name": "Chả giò Hải sản - Sầu riêng"
+        },
+        {
+          "sku": "SP02001",
+          "qty": 1,
+          "unit_price": 159000,
+          "tax_rate": 8,
+          "name": "Chả giò Hải sản - Sầu riêng"
+        },
+        {
+          "sku": "SP02001",
+          "qty": 1,
+          "unit_price": 159000,
+          "tax_rate": 8,
+          "name": "Chả giò Hải sản - Sầu riêng"
+        }
+      ]
+    }
+  ],
+  "all_orders": [
+    {
+      "id": "47a15b6a-35bb-4e96-a896-5cd993f1cfdb",
+      "number": "SOO00000001",
+      "status": "CANCELLED",
+      "payment_status": "UNPAID",
+      "sub_total": 875000,
+      "tax": 70000,
+      "total": 945000,
+      "created_at": "2026-06-06T18:59:19.568361+00:00",
+      "updated_at": "2026-06-07T04:04:09.219236+00:00",
+      "invoice_id": "471fa73b-5005-4fec-b577-924eb97e8d76",
+      "order_line_items": [
+        {
+          "sku": "SP01001",
+          "qty": 1,
+          "unit_price": 199000,
+          "tax_rate": 8,
+          "name": "Má heo nướng Nam Chim Cheo"
+        },
+        {
+          "sku": "SP01001",
+          "qty": 1,
+          "unit_price": 199000,
+          "tax_rate": 8,
+          "name": "Má heo nướng Nam Chim Cheo"
+        },
+        {
+          "sku": "SP02001",
+          "qty": 1,
+          "unit_price": 159000,
+          "tax_rate": 8,
+          "name": "Chả giò Hải sản - Sầu riêng"
+        },
+        {
+          "sku": "SP02001",
+          "qty": 1,
+          "unit_price": 159000,
+          "tax_rate": 8,
+          "name": "Chả giò Hải sản - Sầu riêng"
+        },
+        {
+          "sku": "SP02001",
+          "qty": 1,
+          "unit_price": 159000,
+          "tax_rate": 8,
+          "name": "Chả giò Hải sản - Sầu riêng"
+        }
+      ]
+    }
+  ]
+}

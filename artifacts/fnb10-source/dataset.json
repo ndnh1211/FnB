@@ -1,0 +1,1648 @@
+{
+  "workbook": "C:\\Users\\Admin\\Downloads\\PnL FnB (1).xlsx",
+  "sheet_names": [
+    "Trang tính1",
+    "Trang tính2",
+    "Trang tính4",
+    "Chi tiết Order (10 Đơn)",
+    "Chi tiết Order (30 Đơn)",
+    "Chi tiết Order (50 Đơn)"
+  ],
+  "products": [
+    {
+      "code": "AL001",
+      "name": "Tiger bạc",
+      "btp_code": "-",
+      "selling_price": 35000.0,
+      "vat_rate": 0.1,
+      "target_cost": 18000.0,
+      "kind": "alcohol"
+    },
+    {
+      "code": "AL002",
+      "name": "Heineken",
+      "btp_code": "-",
+      "selling_price": 39000.0,
+      "vat_rate": 0.1,
+      "target_cost": 20000.0,
+      "kind": "alcohol"
+    },
+    {
+      "code": "AL003",
+      "name": "Strongbow",
+      "btp_code": "-",
+      "selling_price": 45000.0,
+      "vat_rate": 0.1,
+      "target_cost": 24000.0,
+      "kind": "alcohol"
+    },
+    {
+      "code": "AL004",
+      "name": "Soju Jinro",
+      "btp_code": "-",
+      "selling_price": 95000.0,
+      "vat_rate": 0.1,
+      "target_cost": 55000.0,
+      "kind": "alcohol"
+    },
+    {
+      "code": "SP01001",
+      "name": "Má heo nướng Nam Chim Cheo",
+      "btp_code": "BTP00015",
+      "selling_price": 199000.0,
+      "vat_rate": 0.08,
+      "target_cost": 137155.0,
+      "kind": "food"
+    },
+    {
+      "code": "SP02001",
+      "name": "Chả giò Hải sản - Sầu riêng",
+      "btp_code": "BTP00026",
+      "selling_price": 159000.0,
+      "vat_rate": 0.08,
+      "target_cost": 30613.0,
+      "kind": "food"
+    },
+    {
+      "code": "SP02003",
+      "name": "Chả Cá Chiên",
+      "btp_code": "BTP00111",
+      "selling_price": 179000.0,
+      "vat_rate": 0.08,
+      "target_cost": 27290.0,
+      "kind": "food"
+    },
+    {
+      "code": "SP08004",
+      "name": "Hủ Tiếu Hải Sản (Pad Thái Hải Sản)",
+      "btp_code": "BTP00069",
+      "selling_price": 165000.0,
+      "vat_rate": 0.08,
+      "target_cost": 90625.0,
+      "kind": "food"
+    },
+    {
+      "code": "SP09006",
+      "name": "Cơm Chiên Mắm Ruốc",
+      "btp_code": "BTP00112",
+      "selling_price": 145000.0,
+      "vat_rate": 0.08,
+      "target_cost": 42000.0,
+      "kind": "food"
+    },
+    {
+      "code": "SP11001",
+      "name": "Lẩu Tomyum Hải Sản",
+      "btp_code": "BTP00121",
+      "selling_price": 219000.0,
+      "vat_rate": 0.08,
+      "target_cost": 47800.0,
+      "kind": "food"
+    }
+  ],
+  "nl_items": [
+    {
+      "code": "NL010002",
+      "name": "Cà Chua Bi",
+      "uom": "Gram",
+      "purchase_cost": 29167.0,
+      "component_cost": 875000.0
+    },
+    {
+      "code": "NL010004",
+      "name": "Cà Rốt",
+      "uom": "Gram",
+      "purchase_cost": 17753.0,
+      "component_cost": 188000.0
+    },
+    {
+      "code": "NL010007",
+      "name": "Cần Tây",
+      "uom": "Gram",
+      "purchase_cost": 41171.0,
+      "component_cost": 436000.0
+    },
+    {
+      "code": "NL010025",
+      "name": "Hành Tây",
+      "uom": "Gram",
+      "purchase_cost": 19965.0,
+      "component_cost": 451000.0
+    },
+    {
+      "code": "NL010026",
+      "name": "Hành Tím",
+      "uom": "Gram",
+      "purchase_cost": 61750.0,
+      "component_cost": 247000.0
+    },
+    {
+      "code": "NL010064",
+      "name": "Nấm Rơm",
+      "uom": "Gram",
+      "purchase_cost": 152250.0,
+      "component_cost": 6090.0
+    },
+    {
+      "code": "NL010069",
+      "name": "Ngò Gai",
+      "uom": "Gram",
+      "purchase_cost": 40700.0,
+      "component_cost": 407000.0
+    },
+    {
+      "code": "NL010070",
+      "name": "Ngò Rí",
+      "uom": "Gram",
+      "purchase_cost": 66641.0,
+      "component_cost": 857000.0
+    },
+    {
+      "code": "NL010073",
+      "name": "Ớt Hiểm Đỏ",
+      "uom": "Gram",
+      "purchase_cost": 47000.0,
+      "component_cost": 94000.0
+    },
+    {
+      "code": "NL010074",
+      "name": "Ớt Hiểm Đỏ Xay",
+      "uom": "Gram",
+      "purchase_cost": 43750.0,
+      "component_cost": 14000.0
+    },
+    {
+      "code": "NL010080",
+      "name": "Củ Riềng",
+      "uom": "Gram",
+      "purchase_cost": 27700.0,
+      "component_cost": 277000.0
+    },
+    {
+      "code": "NL010090",
+      "name": "Sả Bằm",
+      "uom": "Gram",
+      "purchase_cost": 15241.0,
+      "component_cost": 98000.0
+    },
+    {
+      "code": "NL010091",
+      "name": "Sả Cây",
+      "uom": "Gram",
+      "purchase_cost": 14600.0,
+      "component_cost": 146000.0
+    },
+    {
+      "code": "NL010094",
+      "name": "Tỏi Xay",
+      "uom": "Gram",
+      "purchase_cost": 40824.0,
+      "component_cost": 525000.0
+    },
+    {
+      "code": "NL040001",
+      "name": "Nọng Heo/Má Heo",
+      "uom": "Gram",
+      "purchase_cost": 260308.0,
+      "component_cost": 130154.0
+    },
+    {
+      "code": "NL050011",
+      "name": "Giò Sống",
+      "uom": "Gram",
+      "purchase_cost": 142809.0,
+      "component_cost": 8500.0
+    },
+    {
+      "code": "NL060001",
+      "name": "Cơm Sầu Riêng",
+      "uom": "Gram",
+      "purchase_cost": 332949.0,
+      "component_cost": 3760.0
+    },
+    {
+      "code": "NL070002",
+      "name": "Tôm Sú",
+      "uom": "Gram",
+      "purchase_cost": 214023.0,
+      "component_cost": 4533.0
+    },
+    {
+      "code": "NL070005",
+      "name": "Mực Ống",
+      "uom": "Gram",
+      "purchase_cost": 149811.0,
+      "component_cost": 3173.0
+    },
+    {
+      "code": "NL070010",
+      "name": "Chả Cá Ba Sa",
+      "uom": "Gram",
+      "purchase_cost": 109207.0,
+      "component_cost": 6500.0
+    },
+    {
+      "code": "NL070011",
+      "name": "Chả Cá Thác Lác",
+      "uom": "Gram",
+      "purchase_cost": 168000.0,
+      "component_cost": 20000.0
+    },
+    {
+      "code": "NL070019",
+      "name": "Hải Sản Khô",
+      "uom": "Gram",
+      "purchase_cost": 625000.0,
+      "component_cost": 2500.0
+    },
+    {
+      "code": "NL080012",
+      "name": "Bột Ngọt",
+      "uom": "Gram",
+      "purchase_cost": 66355.0,
+      "component_cost": 213000.0
+    },
+    {
+      "code": "NL080020",
+      "name": "Dầu Hào Maggi",
+      "uom": "Gram",
+      "purchase_cost": 67185.0,
+      "component_cost": 1296.0
+    },
+    {
+      "code": "NL080025",
+      "name": "Đường Cát Trắng",
+      "uom": "Gram",
+      "purchase_cost": 32710.0,
+      "component_cost": 105000.0
+    },
+    {
+      "code": "NL080026",
+      "name": "Đường Thốt Nốt",
+      "uom": "Gram",
+      "purchase_cost": 100058.0,
+      "component_cost": 1740.0
+    },
+    {
+      "code": "NL080030",
+      "name": "Giấm Gạo",
+      "uom": "Gram",
+      "purchase_cost": 57011.0,
+      "component_cost": 248000.0
+    },
+    {
+      "code": "NL080031",
+      "name": "Hắc Xì Dầu",
+      "uom": "Gram",
+      "purchase_cost": 166820.0,
+      "component_cost": 362000.0
+    },
+    {
+      "code": "NL080035",
+      "name": "Hạt Nêm Knorr Gà",
+      "uom": "Gram",
+      "purchase_cost": 142857.0,
+      "component_cost": 230000.0
+    },
+    {
+      "code": "NL080038",
+      "name": "Lá Chanh Thái",
+      "uom": "Gram",
+      "purchase_cost": 275000.0,
+      "component_cost": 88000.0
+    },
+    {
+      "code": "NL080041",
+      "name": "Dầu Màu Điều",
+      "uom": "Gram",
+      "purchase_cost": 162305.0,
+      "component_cost": 521000.0
+    },
+    {
+      "code": "NL080046",
+      "name": "Muối Sấy",
+      "uom": "Gram",
+      "purchase_cost": 10417.0,
+      "component_cost": 10000.0
+    },
+    {
+      "code": "NL080053",
+      "name": "Nước Mắm Liên Thành",
+      "uom": "Gram",
+      "purchase_cost": 25545.0,
+      "component_cost": 82000.0
+    },
+    {
+      "code": "NL080057",
+      "name": "Nước Tương Maggi",
+      "uom": "Gram",
+      "purchase_cost": 42302.0,
+      "component_cost": 544000.0
+    },
+    {
+      "code": "NL080063",
+      "name": "Mayonnaise",
+      "uom": "Gram",
+      "purchase_cost": 86678.0,
+      "component_cost": 2570.0
+    },
+    {
+      "code": "NL080064",
+      "name": "Xốt Nướng Lee Kum Kee",
+      "uom": "Gram",
+      "purchase_cost": 253033.0,
+      "component_cost": 1627.0
+    },
+    {
+      "code": "NL080071",
+      "name": "Tiêu Trắng Xay",
+      "uom": "Gram",
+      "purchase_cost": 167188.0,
+      "component_cost": 107000.0
+    },
+    {
+      "code": "NL080074",
+      "name": "Mắm Ruốc",
+      "uom": "Gram",
+      "purchase_cost": 225000.0,
+      "component_cost": 1800.0
+    },
+    {
+      "code": "NL080078",
+      "name": "Tương Cà",
+      "uom": "Gram",
+      "purchase_cost": 47701.0,
+      "component_cost": 249000.0
+    },
+    {
+      "code": "NL080087",
+      "name": "Dầu Tỏi",
+      "uom": "Gram",
+      "purchase_cost": 117647.0,
+      "component_cost": 700000.0
+    },
+    {
+      "code": "NL080098",
+      "name": "Cà Ri Đỏ",
+      "uom": "Gram",
+      "purchase_cost": 287770.0,
+      "component_cost": 1200.0
+    },
+    {
+      "code": "NL080125",
+      "name": "Sữa Hoa Hồng",
+      "uom": "Gram",
+      "purchase_cost": 62080.0,
+      "component_cost": 9312.0
+    }
+  ],
+  "btp_items": [
+    {
+      "code": "BTP00015",
+      "name": "BTP_Má heo nướng",
+      "uom": "Gram",
+      "yield_qty": 550.0,
+      "target_cost": 137155.0,
+      "sp_codes": [
+        "SP01001"
+      ]
+    },
+    {
+      "code": "BTP00026",
+      "name": "Nhân Chả Giò Hải",
+      "uom": "Gram",
+      "yield_qty": 180.0,
+      "target_cost": 30613.0,
+      "sp_codes": [
+        "SP02001"
+      ]
+    },
+    {
+      "code": "BTP00069",
+      "name": "Xốt Pad Thái",
+      "uom": "Gram",
+      "yield_qty": 50.0,
+      "target_cost": 90625.0,
+      "sp_codes": [
+        "SP08004"
+      ]
+    },
+    {
+      "code": "BTP00074",
+      "name": "Xốt ướp thịt nướng",
+      "uom": "Gram",
+      "yield_qty": 90.0,
+      "target_cost": 137155.0,
+      "sp_codes": [
+        "SP01001"
+      ]
+    },
+    {
+      "code": "BTP00098",
+      "name": "Nước Me",
+      "uom": "Gram",
+      "yield_qty": null,
+      "target_cost": 709000.0,
+      "sp_codes": []
+    },
+    {
+      "code": "BTP00111",
+      "name": "Nhân Chả Cá Thái",
+      "uom": "Gram",
+      "yield_qty": 250.0,
+      "target_cost": 27290.0,
+      "sp_codes": [
+        "SP02003"
+      ]
+    },
+    {
+      "code": "BTP00112",
+      "name": "Xốt XO",
+      "uom": "Gram",
+      "yield_qty": 20.0,
+      "target_cost": 42000.0,
+      "sp_codes": [
+        "SP09006"
+      ]
+    },
+    {
+      "code": "BTP00121",
+      "name": "Nước Lẩu Tomyum",
+      "uom": "Gram",
+      "yield_qty": 1000.0,
+      "target_cost": 47800.0,
+      "sp_codes": [
+        "SP11001"
+      ]
+    }
+  ],
+  "btp_boms": {
+    "BTP00015": [
+      {
+        "component_code": "NL040001",
+        "component_name": "Nọng Heo/Má Heo",
+        "quantity": 500.0,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 130154.0
+      }
+    ],
+    "BTP00026": [
+      {
+        "component_code": "NL070002",
+        "component_name": "Tôm Sú",
+        "quantity": 21.18,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 4533.0
+      },
+      {
+        "component_code": "NL070005",
+        "component_name": "Mực Ống",
+        "quantity": 21.18,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 3173.0
+      },
+      {
+        "component_code": "NL080063",
+        "component_name": "Mayonnaise",
+        "quantity": 29.65,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 2570.0
+      },
+      {
+        "component_code": "NL010025",
+        "component_name": "Hành Tây",
+        "quantity": 22.59,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 451000.0
+      },
+      {
+        "component_code": "NL010007",
+        "component_name": "Cần Tây",
+        "quantity": 10.59,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 436000.0
+      },
+      {
+        "component_code": "NL010004",
+        "component_name": "Cà Rốt",
+        "quantity": 10.59,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 188000.0
+      },
+      {
+        "component_code": "NL080046",
+        "component_name": "Muối Sấy",
+        "quantity": 0.21,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 2000.0
+      },
+      {
+        "component_code": "NL060001",
+        "component_name": "Cơm Sầu Riêng",
+        "quantity": 11.29,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 3760.0
+      }
+    ],
+    "BTP00069": [
+      {
+        "component_code": "BTP00098",
+        "component_name": "Nước Me",
+        "quantity": 10.87,
+        "uom": "Gram",
+        "component_type": "btp",
+        "component_cost": 709000.0
+      },
+      {
+        "component_code": "NL080030",
+        "component_name": "Giấm Gạo",
+        "quantity": 4.35,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 248000.0
+      },
+      {
+        "component_code": "NL080053",
+        "component_name": "Nước Mắm",
+        "quantity": 46.125,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 502000.0
+      },
+      {
+        "component_code": "NL080078",
+        "component_name": "Tương Cà",
+        "quantity": 5.22,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 249000.0
+      },
+      {
+        "component_code": "NL080026",
+        "component_name": "Đường Thốt Nốt",
+        "quantity": 17.39,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 1740.0
+      },
+      {
+        "component_code": "NL080031",
+        "component_name": "Hắc Xì Dầu",
+        "quantity": 2.17,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 362000.0
+      }
+    ],
+    "BTP00074": [
+      {
+        "component_code": "NL010094",
+        "component_name": "Tỏi Xay",
+        "quantity": 12.86,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 525000.0
+      },
+      {
+        "component_code": "NL010070",
+        "component_name": "Ngò Rí",
+        "quantity": 12.86,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 857000.0
+      },
+      {
+        "component_code": "NL080038",
+        "component_name": "Lá Chanh Thái",
+        "quantity": 0.32,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 88000.0
+      },
+      {
+        "component_code": "NL010074",
+        "component_name": "Ớt Hiểm Đỏ Xay",
+        "quantity": 0.32,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 14000.0
+      },
+      {
+        "component_code": "NL010090",
+        "component_name": "Sả Bằm",
+        "quantity": 6.43,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 98000.0
+      },
+      {
+        "component_code": "NL080053",
+        "component_name": "Nước Mắm Liên Thành",
+        "quantity": 3.21,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 82000.0
+      },
+      {
+        "component_code": "NL080046",
+        "component_name": "Muối Sấy",
+        "quantity": 0.96,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 10000.0
+      },
+      {
+        "component_code": "NL080071",
+        "component_name": "Tiêu Trắng Xay",
+        "quantity": 0.64,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 107000.0
+      },
+      {
+        "component_code": "NL080064",
+        "component_name": "Xốt Nướng Lee Kum Kee",
+        "quantity": 6.43,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 1627.0
+      },
+      {
+        "component_code": "NL080057",
+        "component_name": "Nước Tương Maggi",
+        "quantity": 12.86,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 544000.0
+      },
+      {
+        "component_code": "NL080020",
+        "component_name": "Dầu Hào Maggi",
+        "quantity": 19.29,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 1296.0
+      },
+      {
+        "component_code": "NL080025",
+        "component_name": "Đường Cát Trắng",
+        "quantity": 3.21,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 105000.0
+      },
+      {
+        "component_code": "NL080012",
+        "component_name": "Bột Ngọt",
+        "quantity": 3.21,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 213000.0
+      },
+      {
+        "component_code": "NL080035",
+        "component_name": "Hạt Nêm Knorr Gà",
+        "quantity": 1.61,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 230000.0
+      },
+      {
+        "component_code": "NL080041",
+        "component_name": "Dầu Màu Điều",
+        "quantity": 3.21,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 521000.0
+      }
+    ],
+    "BTP00111": [
+      {
+        "component_code": "NL070011",
+        "component_name": "Chả Cá Thác Lác",
+        "quantity": 119.05,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 20000.0
+      },
+      {
+        "component_code": "NL070010",
+        "component_name": "Chả Cá Ba Sa",
+        "quantity": 59.52,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 6500.0
+      },
+      {
+        "component_code": "NL050011",
+        "component_name": "Giò Sống",
+        "quantity": 59.52,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 8500.0
+      },
+      {
+        "component_code": "NL080098",
+        "component_name": "Cà Ri Đỏ",
+        "quantity": 4.17,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 1200.0
+      },
+      {
+        "component_code": "NL080087",
+        "component_name": "Dầu Tỏi",
+        "quantity": 5.95,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 700000.0
+      },
+      {
+        "component_code": "NL080035",
+        "component_name": "Hạt Nêm",
+        "quantity": 0.89,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 190000.0
+      },
+      {
+        "component_code": "NL080025",
+        "component_name": "Đường",
+        "quantity": 0.89,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 200000.0
+      }
+    ],
+    "BTP00112": [
+      {
+        "component_code": "NL080074",
+        "component_name": "Mắm Ruốc",
+        "quantity": 8.0,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 1800.0
+      },
+      {
+        "component_code": "NL070019",
+        "component_name": "Hải Sản Khô",
+        "quantity": 4.0,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 2500.0
+      },
+      {
+        "component_code": "NL010094",
+        "component_name": "Tỏi Xay",
+        "quantity": 4.0,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 167000.0
+      },
+      {
+        "component_code": "NL010026",
+        "component_name": "Hành Tím",
+        "quantity": 4.0,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 247000.0
+      }
+    ],
+    "BTP00121": [
+      {
+        "component_code": "NL010091",
+        "component_name": "Sả Cây",
+        "quantity": 10.0,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 146000.0
+      },
+      {
+        "component_code": "NL010080",
+        "component_name": "Củ Riềng",
+        "quantity": 10.0,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 277000.0
+      },
+      {
+        "component_code": "NL010073",
+        "component_name": "Ớt Hiểm Đỏ",
+        "quantity": 2.0,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 94000.0
+      },
+      {
+        "component_code": "NL080038",
+        "component_name": "Lá Chanh Thái",
+        "quantity": 2.0,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 562000.0
+      },
+      {
+        "component_code": "NL010069",
+        "component_name": "Ngò Gai",
+        "quantity": 10.0,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 407000.0
+      },
+      {
+        "component_code": "NL010070",
+        "component_name": "Ngò Rí",
+        "quantity": 6.0,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 667000.0
+      },
+      {
+        "component_code": "NL010002",
+        "component_name": "Cà Chua Bi",
+        "quantity": 30.0,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 875000.0
+      },
+      {
+        "component_code": "NL010064",
+        "component_name": "Nấm Rơm",
+        "quantity": 40.0,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 6090.0
+      },
+      {
+        "component_code": "NL080125",
+        "component_name": "Sữa Hoa Hồng",
+        "quantity": 150.0,
+        "uom": "Gram",
+        "component_type": "nl",
+        "component_cost": 9312.0
+      }
+    ]
+  },
+  "product_boms": {
+    "SP01001": [
+      {
+        "component_code": "BTP00015",
+        "component_name": "BTP_Má heo nướng",
+        "quantity": 550.0,
+        "uom": "Gram"
+      },
+      {
+        "component_code": "BTP00074",
+        "component_name": "Xốt ướp thịt nướng",
+        "quantity": 90.0,
+        "uom": "Gram"
+      }
+    ],
+    "SP02001": [
+      {
+        "component_code": "BTP00026",
+        "component_name": "Nhân Chả Giò Hải",
+        "quantity": 180.0,
+        "uom": "Gram"
+      }
+    ],
+    "SP02003": [
+      {
+        "component_code": "BTP00111",
+        "component_name": "Nhân Chả Cá Thái",
+        "quantity": 250.0,
+        "uom": "Gram"
+      }
+    ],
+    "SP08004": [
+      {
+        "component_code": "BTP00069",
+        "component_name": "Xốt Pad Thái",
+        "quantity": 50.0,
+        "uom": "Gram"
+      }
+    ],
+    "SP09006": [
+      {
+        "component_code": "BTP00112",
+        "component_name": "Xốt XO",
+        "quantity": 20.0,
+        "uom": "Gram"
+      }
+    ],
+    "SP11001": [
+      {
+        "component_code": "BTP00121",
+        "component_name": "Nước Lẩu Tomyum",
+        "quantity": 1000.0,
+        "uom": "Gram"
+      }
+    ]
+  },
+  "orders": {
+    "MO-001": [
+      {
+        "order_code": "MO-001",
+        "product_code": "SP01001",
+        "product_name": "Má heo nướng Nam Chim Cheo",
+        "quantity": 1.0,
+        "unit_price": 199000.0,
+        "vat_rate": 0.08,
+        "bill_discount": 0.0,
+        "gross_order_total": 199000.0,
+        "discount_ratio": 1.0,
+        "allocated_discount": 0.0,
+        "net_before_vat": 199000.0,
+        "vat_amount": 15920.0,
+        "total": 214920.0
+      }
+    ],
+    "MO-002": [
+      {
+        "order_code": "MO-002",
+        "product_code": "SP02001",
+        "product_name": "Chả giò Hải sản - Sầu riêng",
+        "quantity": 1.0,
+        "unit_price": 159000.0,
+        "vat_rate": 0.08,
+        "bill_discount": 10000.0,
+        "gross_order_total": 229000.0,
+        "discount_ratio": 0.6943231441,
+        "allocated_discount": 6943.0,
+        "net_before_vat": 152057.0,
+        "vat_amount": 12164.56,
+        "total": 164221.56
+      },
+      {
+        "order_code": "MO-002",
+        "product_code": "AL001",
+        "product_name": "Tiger bạc",
+        "quantity": 1.0,
+        "unit_price": 35000.0,
+        "vat_rate": 0.1,
+        "bill_discount": 10000.0,
+        "gross_order_total": 229000.0,
+        "discount_ratio": 0.1528384279,
+        "allocated_discount": 1528.0,
+        "net_before_vat": 33472.0,
+        "vat_amount": 3347.2,
+        "total": 36819.2
+      },
+      {
+        "order_code": "MO-002",
+        "product_code": "AL001",
+        "product_name": "Tiger bạc",
+        "quantity": 1.0,
+        "unit_price": 35000.0,
+        "vat_rate": 0.1,
+        "bill_discount": 10000.0,
+        "gross_order_total": 229000.0,
+        "discount_ratio": 0.1528384279,
+        "allocated_discount": 1528.0,
+        "net_before_vat": 33472.0,
+        "vat_amount": 3347.2,
+        "total": 36819.2
+      }
+    ],
+    "MO-003": [
+      {
+        "order_code": "MO-003",
+        "product_code": "SP02003",
+        "product_name": "Chả Cá Chiên",
+        "quantity": 1.0,
+        "unit_price": 179000.0,
+        "vat_rate": 0.08,
+        "bill_discount": 5000.0,
+        "gross_order_total": 461000.0,
+        "discount_ratio": 0.3882863341,
+        "allocated_discount": 1941.0,
+        "net_before_vat": 177059.0,
+        "vat_amount": 14164.72,
+        "total": 191223.72
+      },
+      {
+        "order_code": "MO-003",
+        "product_code": "SP08004",
+        "product_name": "Hủ Tiếu Hải Sản (Pad Thái Hải Sản)",
+        "quantity": 1.0,
+        "unit_price": 165000.0,
+        "vat_rate": 0.08,
+        "bill_discount": 5000.0,
+        "gross_order_total": 461000.0,
+        "discount_ratio": 0.3579175705,
+        "allocated_discount": 1790.0,
+        "net_before_vat": 163210.0,
+        "vat_amount": 13056.8,
+        "total": 176266.8
+      },
+      {
+        "order_code": "MO-003",
+        "product_code": "AL002",
+        "product_name": "Heineken",
+        "quantity": 1.0,
+        "unit_price": 39000.0,
+        "vat_rate": 0.1,
+        "bill_discount": 5000.0,
+        "gross_order_total": 461000.0,
+        "discount_ratio": 0.08459869848,
+        "allocated_discount": 423.0,
+        "net_before_vat": 38577.0,
+        "vat_amount": 3857.7,
+        "total": 42434.7
+      },
+      {
+        "order_code": "MO-003",
+        "product_code": "AL002",
+        "product_name": "Heineken",
+        "quantity": 1.0,
+        "unit_price": 39000.0,
+        "vat_rate": 0.1,
+        "bill_discount": 5000.0,
+        "gross_order_total": 461000.0,
+        "discount_ratio": 0.08459869848,
+        "allocated_discount": 423.0,
+        "net_before_vat": 38577.0,
+        "vat_amount": 3857.7,
+        "total": 42434.7
+      },
+      {
+        "order_code": "MO-003",
+        "product_code": "AL002",
+        "product_name": "Heineken",
+        "quantity": 1.0,
+        "unit_price": 39000.0,
+        "vat_rate": 0.1,
+        "bill_discount": 5000.0,
+        "gross_order_total": 461000.0,
+        "discount_ratio": 0.08459869848,
+        "allocated_discount": 423.0,
+        "net_before_vat": 38577.0,
+        "vat_amount": 3857.7,
+        "total": 42434.7
+      }
+    ],
+    "MO-004": [
+      {
+        "order_code": "MO-004",
+        "product_code": "SP09006",
+        "product_name": "Cơm Chiên Mắm Ruốc",
+        "quantity": 1.0,
+        "unit_price": 145000.0,
+        "vat_rate": 0.08,
+        "bill_discount": 50400.0,
+        "gross_order_total": 504000.0,
+        "discount_ratio": 0.2876984127,
+        "allocated_discount": 14500.0,
+        "net_before_vat": 130500.0,
+        "vat_amount": 10440.0,
+        "total": 140940.0
+      },
+      {
+        "order_code": "MO-004",
+        "product_code": "SP11001",
+        "product_name": "Lẩu Tomyum Hải Sản",
+        "quantity": 1.0,
+        "unit_price": 219000.0,
+        "vat_rate": 0.08,
+        "bill_discount": 50400.0,
+        "gross_order_total": 504000.0,
+        "discount_ratio": 0.4345238095,
+        "allocated_discount": 21900.0,
+        "net_before_vat": 197100.0,
+        "vat_amount": 15768.0,
+        "total": 212868.0
+      },
+      {
+        "order_code": "MO-004",
+        "product_code": "AL003",
+        "product_name": "Strongbow",
+        "quantity": 1.0,
+        "unit_price": 45000.0,
+        "vat_rate": 0.1,
+        "bill_discount": 50400.0,
+        "gross_order_total": 504000.0,
+        "discount_ratio": 0.08928571429,
+        "allocated_discount": 4500.0,
+        "net_before_vat": 40500.0,
+        "vat_amount": 4050.0,
+        "total": 44550.0
+      },
+      {
+        "order_code": "MO-004",
+        "product_code": "AL004",
+        "product_name": "Soju Jinro",
+        "quantity": 1.0,
+        "unit_price": 95000.0,
+        "vat_rate": 0.1,
+        "bill_discount": 50400.0,
+        "gross_order_total": 504000.0,
+        "discount_ratio": 0.1884920635,
+        "allocated_discount": 9500.0,
+        "net_before_vat": 85500.0,
+        "vat_amount": 8550.0,
+        "total": 94050.0
+      }
+    ],
+    "MO-005": [
+      {
+        "order_code": "MO-005",
+        "product_code": "SP01001",
+        "product_name": "Má heo nướng Nam Chim Cheo",
+        "quantity": 1.0,
+        "unit_price": 199000.0,
+        "vat_rate": 0.08,
+        "bill_discount": 50000.0,
+        "gross_order_total": 611000.0,
+        "discount_ratio": 0.325695581,
+        "allocated_discount": 16285.0,
+        "net_before_vat": 182715.0,
+        "vat_amount": 14617.2,
+        "total": 197332.2
+      },
+      {
+        "order_code": "MO-005",
+        "product_code": "SP02001",
+        "product_name": "Chả giò Hải sản - Sầu riêng",
+        "quantity": 1.0,
+        "unit_price": 159000.0,
+        "vat_rate": 0.08,
+        "bill_discount": 50000.0,
+        "gross_order_total": 611000.0,
+        "discount_ratio": 0.2602291326,
+        "allocated_discount": 13011.0,
+        "net_before_vat": 145989.0,
+        "vat_amount": 11679.12,
+        "total": 157668.12
+      },
+      {
+        "order_code": "MO-005",
+        "product_code": "SP02003",
+        "product_name": "Chả Cá Chiên",
+        "quantity": 1.0,
+        "unit_price": 179000.0,
+        "vat_rate": 0.08,
+        "bill_discount": 50000.0,
+        "gross_order_total": 611000.0,
+        "discount_ratio": 0.2929623568,
+        "allocated_discount": 14648.0,
+        "net_before_vat": 164352.0,
+        "vat_amount": 13148.16,
+        "total": 177500.16
+      },
+      {
+        "order_code": "MO-005",
+        "product_code": "AL001",
+        "product_name": "Tiger bạc",
+        "quantity": 1.0,
+        "unit_price": 35000.0,
+        "vat_rate": 0.1,
+        "bill_discount": 50000.0,
+        "gross_order_total": 611000.0,
+        "discount_ratio": 0.05728314239,
+        "allocated_discount": 2864.0,
+        "net_before_vat": 32136.0,
+        "vat_amount": 3213.6,
+        "total": 35349.6
+      },
+      {
+        "order_code": "MO-005",
+        "product_code": "AL002",
+        "product_name": "Heineken",
+        "quantity": 1.0,
+        "unit_price": 39000.0,
+        "vat_rate": 0.1,
+        "bill_discount": 50000.0,
+        "gross_order_total": 611000.0,
+        "discount_ratio": 0.06382978723,
+        "allocated_discount": 3191.0,
+        "net_before_vat": 35809.0,
+        "vat_amount": 3580.9,
+        "total": 39389.9
+      }
+    ],
+    "MO-006": [
+      {
+        "order_code": "MO-006",
+        "product_code": "SP11001",
+        "product_name": "Lẩu Tomyum Hải Sản",
+        "quantity": 1.0,
+        "unit_price": 219000.0,
+        "vat_rate": 0.08,
+        "bill_discount": 30000.0,
+        "gross_order_total": 876000.0,
+        "discount_ratio": 0.25,
+        "allocated_discount": 7500.0,
+        "net_before_vat": 211500.0,
+        "vat_amount": 16920.0,
+        "total": 228420.0
+      },
+      {
+        "order_code": "MO-006",
+        "product_code": "SP11001",
+        "product_name": "Lẩu Tomyum Hải Sản",
+        "quantity": 1.0,
+        "unit_price": 219000.0,
+        "vat_rate": 0.08,
+        "bill_discount": 30000.0,
+        "gross_order_total": 876000.0,
+        "discount_ratio": 0.25,
+        "allocated_discount": 7500.0,
+        "net_before_vat": 211500.0,
+        "vat_amount": 16920.0,
+        "total": 228420.0
+      },
+      {
+        "order_code": "MO-006",
+        "product_code": "SP11001",
+        "product_name": "Lẩu Tomyum Hải Sản",
+        "quantity": 1.0,
+        "unit_price": 219000.0,
+        "vat_rate": 0.08,
+        "bill_discount": 30000.0,
+        "gross_order_total": 876000.0,
+        "discount_ratio": 0.25,
+        "allocated_discount": 7500.0,
+        "net_before_vat": 211500.0,
+        "vat_amount": 16920.0,
+        "total": 228420.0
+      },
+      {
+        "order_code": "MO-006",
+        "product_code": "SP11001",
+        "product_name": "Lẩu Tomyum Hải Sản",
+        "quantity": 1.0,
+        "unit_price": 219000.0,
+        "vat_rate": 0.08,
+        "bill_discount": 30000.0,
+        "gross_order_total": 876000.0,
+        "discount_ratio": 0.25,
+        "allocated_discount": 7500.0,
+        "net_before_vat": 211500.0,
+        "vat_amount": 16920.0,
+        "total": 228420.0
+      }
+    ],
+    "MO-007": [
+      {
+        "order_code": "MO-007",
+        "product_code": "SP08004",
+        "product_name": "Hủ Tiếu Hải Sản (Pad Thái Hải Sản)",
+        "quantity": 1.0,
+        "unit_price": 165000.0,
+        "vat_rate": 0.08,
+        "bill_discount": 15000.0,
+        "gross_order_total": 520000.0,
+        "discount_ratio": 0.3173076923,
+        "allocated_discount": 4760.0,
+        "net_before_vat": 160240.0,
+        "vat_amount": 12819.2,
+        "total": 173059.2
+      },
+      {
+        "order_code": "MO-007",
+        "product_code": "SP08004",
+        "product_name": "Hủ Tiếu Hải Sản (Pad Thái Hải Sản)",
+        "quantity": 1.0,
+        "unit_price": 165000.0,
+        "vat_rate": 0.08,
+        "bill_discount": 15000.0,
+        "gross_order_total": 520000.0,
+        "discount_ratio": 0.3173076923,
+        "allocated_discount": 4760.0,
+        "net_before_vat": 160240.0,
+        "vat_amount": 12819.2,
+        "total": 173059.2
+      },
+      {
+        "order_code": "MO-007",
+        "product_code": "AL004",
+        "product_name": "Soju Jinro",
+        "quantity": 1.0,
+        "unit_price": 95000.0,
+        "vat_rate": 0.1,
+        "bill_discount": 15000.0,
+        "gross_order_total": 520000.0,
+        "discount_ratio": 0.1826923077,
+        "allocated_discount": 2740.0,
+        "net_before_vat": 92260.0,
+        "vat_amount": 9226.0,
+        "total": 101486.0
+      },
+      {
+        "order_code": "MO-007",
+        "product_code": "AL004",
+        "product_name": "Soju Jinro",
+        "quantity": 1.0,
+        "unit_price": 95000.0,
+        "vat_rate": 0.1,
+        "bill_discount": 15000.0,
+        "gross_order_total": 520000.0,
+        "discount_ratio": 0.1826923077,
+        "allocated_discount": 2740.0,
+        "net_before_vat": 92260.0,
+        "vat_amount": 9226.0,
+        "total": 101486.0
+      }
+    ],
+    "MO-008": [
+      {
+        "order_code": "MO-008",
+        "product_code": "SP09006",
+        "product_name": "Cơm Chiên Mắm Ruốc",
+        "quantity": 1.0,
+        "unit_price": 145000.0,
+        "vat_rate": 0.08,
+        "bill_discount": 20000.0,
+        "gross_order_total": 328000.0,
+        "discount_ratio": 0.4420731707,
+        "allocated_discount": 8841.0,
+        "net_before_vat": 136159.0,
+        "vat_amount": 10892.72,
+        "total": 147051.72
+      },
+      {
+        "order_code": "MO-008",
+        "product_code": "AL001",
+        "product_name": "Tiger bạc",
+        "quantity": 1.0,
+        "unit_price": 35000.0,
+        "vat_rate": 0.1,
+        "bill_discount": 20000.0,
+        "gross_order_total": 328000.0,
+        "discount_ratio": 0.1067073171,
+        "allocated_discount": 2134.0,
+        "net_before_vat": 32866.0,
+        "vat_amount": 3286.6,
+        "total": 36152.6
+      },
+      {
+        "order_code": "MO-008",
+        "product_code": "AL001",
+        "product_name": "Tiger bạc",
+        "quantity": 1.0,
+        "unit_price": 35000.0,
+        "vat_rate": 0.1,
+        "bill_discount": 20000.0,
+        "gross_order_total": 328000.0,
+        "discount_ratio": 0.1067073171,
+        "allocated_discount": 2134.0,
+        "net_before_vat": 32866.0,
+        "vat_amount": 3286.6,
+        "total": 36152.6
+      },
+      {
+        "order_code": "MO-008",
+        "product_code": "AL001",
+        "product_name": "Tiger bạc",
+        "quantity": 1.0,
+        "unit_price": 35000.0,
+        "vat_rate": 0.1,
+        "bill_discount": 20000.0,
+        "gross_order_total": 328000.0,
+        "discount_ratio": 0.1067073171,
+        "allocated_discount": 2134.0,
+        "net_before_vat": 32866.0,
+        "vat_amount": 3286.6,
+        "total": 36152.6
+      },
+      {
+        "order_code": "MO-008",
+        "product_code": "AL002",
+        "product_name": "Heineken",
+        "quantity": 1.0,
+        "unit_price": 39000.0,
+        "vat_rate": 0.1,
+        "bill_discount": 20000.0,
+        "gross_order_total": 328000.0,
+        "discount_ratio": 0.118902439,
+        "allocated_discount": 2378.0,
+        "net_before_vat": 36622.0,
+        "vat_amount": 3662.2,
+        "total": 40284.2
+      },
+      {
+        "order_code": "MO-008",
+        "product_code": "AL002",
+        "product_name": "Heineken",
+        "quantity": 1.0,
+        "unit_price": 39000.0,
+        "vat_rate": 0.1,
+        "bill_discount": 20000.0,
+        "gross_order_total": 328000.0,
+        "discount_ratio": 0.118902439,
+        "allocated_discount": 2378.0,
+        "net_before_vat": 36622.0,
+        "vat_amount": 3662.2,
+        "total": 40284.2
+      }
+    ],
+    "MO-009": [
+      {
+        "order_code": "MO-009",
+        "product_code": "SP01001",
+        "product_name": "Má heo nướng Nam Chim Cheo",
+        "quantity": 1.0,
+        "unit_price": 199000.0,
+        "vat_rate": 0.08,
+        "bill_discount": 0.0,
+        "gross_order_total": 777000.0,
+        "discount_ratio": 0.2561132561,
+        "allocated_discount": 0.0,
+        "net_before_vat": 199000.0,
+        "vat_amount": 15920.0,
+        "total": 214920.0
+      },
+      {
+        "order_code": "MO-009",
+        "product_code": "SP02003",
+        "product_name": "Chả Cá Chiên",
+        "quantity": 1.0,
+        "unit_price": 179000.0,
+        "vat_rate": 0.08,
+        "bill_discount": 0.0,
+        "gross_order_total": 777000.0,
+        "discount_ratio": 0.2303732304,
+        "allocated_discount": 0.0,
+        "net_before_vat": 179000.0,
+        "vat_amount": 14320.0,
+        "total": 193320.0
+      },
+      {
+        "order_code": "MO-009",
+        "product_code": "SP11001",
+        "product_name": "Lẩu Tomyum Hải Sản",
+        "quantity": 1.0,
+        "unit_price": 219000.0,
+        "vat_rate": 0.08,
+        "bill_discount": 0.0,
+        "gross_order_total": 777000.0,
+        "discount_ratio": 0.2818532819,
+        "allocated_discount": 0.0,
+        "net_before_vat": 219000.0,
+        "vat_amount": 17520.0,
+        "total": 236520.0
+      },
+      {
+        "order_code": "MO-009",
+        "product_code": "AL003",
+        "product_name": "Strongbow",
+        "quantity": 1.0,
+        "unit_price": 45000.0,
+        "vat_rate": 0.1,
+        "bill_discount": 0.0,
+        "gross_order_total": 777000.0,
+        "discount_ratio": 0.05791505792,
+        "allocated_discount": 0.0,
+        "net_before_vat": 45000.0,
+        "vat_amount": 4500.0,
+        "total": 49500.0
+      },
+      {
+        "order_code": "MO-009",
+        "product_code": "AL003",
+        "product_name": "Strongbow",
+        "quantity": 1.0,
+        "unit_price": 45000.0,
+        "vat_rate": 0.1,
+        "bill_discount": 0.0,
+        "gross_order_total": 777000.0,
+        "discount_ratio": 0.05791505792,
+        "allocated_discount": 0.0,
+        "net_before_vat": 45000.0,
+        "vat_amount": 4500.0,
+        "total": 49500.0
+      },
+      {
+        "order_code": "MO-009",
+        "product_code": "AL003",
+        "product_name": "Strongbow",
+        "quantity": 1.0,
+        "unit_price": 45000.0,
+        "vat_rate": 0.1,
+        "bill_discount": 0.0,
+        "gross_order_total": 777000.0,
+        "discount_ratio": 0.05791505792,
+        "allocated_discount": 0.0,
+        "net_before_vat": 45000.0,
+        "vat_amount": 4500.0,
+        "total": 49500.0
+      },
+      {
+        "order_code": "MO-009",
+        "product_code": "AL003",
+        "product_name": "Strongbow",
+        "quantity": 1.0,
+        "unit_price": 45000.0,
+        "vat_rate": 0.1,
+        "bill_discount": 0.0,
+        "gross_order_total": 777000.0,
+        "discount_ratio": 0.05791505792,
+        "allocated_discount": 0.0,
+        "net_before_vat": 45000.0,
+        "vat_amount": 4500.0,
+        "total": 49500.0
+      }
+    ],
+    "MO-010": [
+      {
+        "order_code": "MO-010",
+        "product_code": "SP02001",
+        "product_name": "Chả giò Hải sản - Sầu riêng",
+        "quantity": 1.0,
+        "unit_price": 159000.0,
+        "vat_rate": 0.08,
+        "bill_discount": 75800.0,
+        "gross_order_total": 758000.0,
+        "discount_ratio": 0.209762533,
+        "allocated_discount": 15900.0,
+        "net_before_vat": 143100.0,
+        "vat_amount": 11448.0,
+        "total": 154548.0
+      },
+      {
+        "order_code": "MO-010",
+        "product_code": "SP02001",
+        "product_name": "Chả giò Hải sản - Sầu riêng",
+        "quantity": 1.0,
+        "unit_price": 159000.0,
+        "vat_rate": 0.08,
+        "bill_discount": 75800.0,
+        "gross_order_total": 758000.0,
+        "discount_ratio": 0.209762533,
+        "allocated_discount": 15900.0,
+        "net_before_vat": 143100.0,
+        "vat_amount": 11448.0,
+        "total": 154548.0
+      },
+      {
+        "order_code": "MO-010",
+        "product_code": "SP08004",
+        "product_name": "Hủ Tiếu Hải Sản (Pad Thái Hải Sản)",
+        "quantity": 1.0,
+        "unit_price": 165000.0,
+        "vat_rate": 0.08,
+        "bill_discount": 75800.0,
+        "gross_order_total": 758000.0,
+        "discount_ratio": 0.2176781003,
+        "allocated_discount": 16500.0,
+        "net_before_vat": 148500.0,
+        "vat_amount": 11880.0,
+        "total": 160380.0
+      },
+      {
+        "order_code": "MO-010",
+        "product_code": "SP09006",
+        "product_name": "Cơm Chiên Mắm Ruốc",
+        "quantity": 1.0,
+        "unit_price": 145000.0,
+        "vat_rate": 0.08,
+        "bill_discount": 75800.0,
+        "gross_order_total": 758000.0,
+        "discount_ratio": 0.191292876,
+        "allocated_discount": 14500.0,
+        "net_before_vat": 130500.0,
+        "vat_amount": 10440.0,
+        "total": 140940.0
+      },
+      {
+        "order_code": "MO-010",
+        "product_code": "AL001",
+        "product_name": "Tiger bạc",
+        "quantity": 1.0,
+        "unit_price": 35000.0,
+        "vat_rate": 0.1,
+        "bill_discount": 75800.0,
+        "gross_order_total": 758000.0,
+        "discount_ratio": 0.04617414248,
+        "allocated_discount": 3500.0,
+        "net_before_vat": 31500.0,
+        "vat_amount": 3150.0,
+        "total": 34650.0
+      },
+      {
+        "order_code": "MO-010",
+        "product_code": "AL004",
+        "product_name": "Soju Jinro",
+        "quantity": 1.0,
+        "unit_price": 95000.0,
+        "vat_rate": 0.1,
+        "bill_discount": 75800.0,
+        "gross_order_total": 758000.0,
+        "discount_ratio": 0.1253298153,
+        "allocated_discount": 9500.0,
+        "net_before_vat": 85500.0,
+        "vat_amount": 8550.0,
+        "total": 94050.0
+      }
+    ]
+  }
+}

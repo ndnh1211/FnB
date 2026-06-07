@@ -1,0 +1,45 @@
+F&B POS
+POS
+Bàn
+Đơn hàng
+Bếp
+Khách hàng
+Đặt bàn
+Báo cáo
+Cài đặt
+Tải lại trang
+Thông báo
+Đăng xuất
+Lịch sử đơn
+#SOO00000007
+Mang đi
+
+48m
+
+Chờ xử lý
+Chưa thanh toán
+
+Đơn đã sẵn sàng giao khách
+
+Bếp đã chuẩn bị xong đơn mang đi này. Hãy giao cho khách.
+
+Danh sách món
+1.0×
+Cơm Chiên Mắm Ruốc
+Đã gửi
+Đã phục vụ
+145.000 đ
+VAT 8% · 10.989 đ
+148.358 đ
+1.0×
+Strongbow
+Đã gửi
+Đã phục vụ
+45.000 đ
+VAT 10% · 4.263 đ
+46.895 đ
+Giảm đơn hàng
+-10.000 đ
+Tổng cộng
+195.253 đ
+Thanh toán · 195.253 đ

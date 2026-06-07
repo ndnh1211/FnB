@@ -1,0 +1,82 @@
+{
+  "workbook": "C:\\Users\\Admin\\Downloads\\PnL FnB (1).xlsx",
+  "auditedAt": "2026-06-03T19:20:09.021Z",
+  "summary": {
+    "totalExpectedBoms": 13,
+    "exactMatches": 13,
+    "mismatched": 0,
+    "corrected": 0,
+    "failedCorrections": 0,
+    "missingParents": 0,
+    "missingComponentRecords": 0
+  },
+  "mismatches": [],
+  "corrections": [],
+  "exactMatches": [
+    {
+      "code": "BTP00015",
+      "type": "BTP",
+      "bom_id": "6db23b3a-e49e-4d9f-a57b-9ea9653256db"
+    },
+    {
+      "code": "BTP00026",
+      "type": "BTP",
+      "bom_id": "cb2d10d7-c9a9-4afe-949c-88ef2fbaf467"
+    },
+    {
+      "code": "BTP00069",
+      "type": "BTP",
+      "bom_id": "4f08c163-82ea-41b2-8074-c1dd8cb68b3b"
+    },
+    {
+      "code": "BTP00074",
+      "type": "BTP",
+      "bom_id": "3ea106e6-88d5-4370-8eed-13ad73ee9adb"
+    },
+    {
+      "code": "BTP00111",
+      "type": "BTP",
+      "bom_id": "cbda47f4-9b2b-4fa4-8616-8866acc02566"
+    },
+    {
+      "code": "BTP00112",
+      "type": "BTP",
+      "bom_id": "75fdd4db-1c35-48f8-b84d-76827acf307e"
+    },
+    {
+      "code": "BTP00121",
+      "type": "BTP",
+      "bom_id": "7a0c7920-6ee5-4c41-940b-d5fdf4341538"
+    },
+    {
+      "code": "SP01001",
+      "type": "SP",
+      "bom_id": "3d5178ab-6931-4e75-b6a4-c8a3c55729e2"
+    },
+    {
+      "code": "SP02001",
+      "type": "SP",
+      "bom_id": "caa8b60c-b075-41c0-88a5-a6696571affa"
+    },
+    {
+      "code": "SP02003",
+      "type": "SP",
+      "bom_id": "4dc069c4-974f-4d52-a890-ca9d20577574"
+    },
+    {
+      "code": "SP08004",
+      "type": "SP",
+      "bom_id": "016393ee-87d7-4c9a-86dd-9858d43633fd"
+    },
+    {
+      "code": "SP09006",
+      "type": "SP",
+      "bom_id": "9974f7cb-d6bc-49fa-8439-e704842a158b"
+    },
+    {
+      "code": "SP11001",
+      "type": "SP",
+      "bom_id": "f0010ae2-94b1-4ff7-850b-b60d4a51a531"
+    }
+  ]
+}

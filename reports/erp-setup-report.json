@@ -1,0 +1,2793 @@
+{
+  "sourceFile": "C:\\Users\\Admin\\Downloads\\20 đơn.xlsx",
+  "summary": {
+    "spCount": 10,
+    "btpCount": 11,
+    "nlCount": 62,
+    "nestedBtpCount": 11,
+    "lineCount": 95,
+    "bomCount": 16
+  },
+  "dataset": {
+    "sourceFile": "C:\\Users\\Admin\\Downloads\\20 đơn.xlsx",
+    "bomSheetName": "BOM cost",
+    "orderSheetName": "Chi tiết Order (20 Đơn)",
+    "products": [
+      {
+        "code": "AL001",
+        "sku": "AL001",
+        "name": "Tiger bạc",
+        "kind": "FINISHED_GOOD",
+        "uom": "",
+        "categoryName": "Đồ uống có cồn",
+        "sellingPrice": 35,
+        "sourceSheet": "Chi tiết Order (20 Đơn)"
+      },
+      {
+        "code": "AL002",
+        "sku": "AL002",
+        "name": "Heineken",
+        "kind": "FINISHED_GOOD",
+        "uom": "",
+        "categoryName": "Đồ uống có cồn",
+        "sellingPrice": 39,
+        "sourceSheet": "Chi tiết Order (20 Đơn)"
+      },
+      {
+        "code": "AL003",
+        "sku": "AL003",
+        "name": "Strongbow",
+        "kind": "FINISHED_GOOD",
+        "uom": "",
+        "categoryName": "Đồ uống có cồn",
+        "sellingPrice": 45,
+        "sourceSheet": "Chi tiết Order (20 Đơn)"
+      },
+      {
+        "code": "AL004",
+        "sku": "AL004",
+        "name": "Soju Jinro",
+        "kind": "FINISHED_GOOD",
+        "uom": "",
+        "categoryName": "Đồ uống có cồn",
+        "sellingPrice": 95,
+        "sourceSheet": "Chi tiết Order (20 Đơn)"
+      },
+      {
+        "code": "BTP00015",
+        "sku": "BTP00015",
+        "name": "BTP_Má heo nướng",
+        "kind": "SEMI_FINISHED",
+        "uom": "gr",
+        "categoryName": "Bán thành phẩm",
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "BTP00026",
+        "sku": "BTP00026",
+        "name": "Nhân Chả Giò Hải",
+        "kind": "SEMI_FINISHED",
+        "uom": "gr",
+        "categoryName": "Bán thành phẩm",
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "BTP00069",
+        "sku": "BTP00069",
+        "name": "Sốt Pad Thái",
+        "kind": "SEMI_FINISHED",
+        "uom": "gr",
+        "categoryName": "Bán thành phẩm",
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "BTP00070",
+        "sku": "BTP00070",
+        "name": "BTP_Xốt Suki Thái",
+        "kind": "SEMI_FINISHED",
+        "uom": "gr",
+        "categoryName": "Bán thành phẩm",
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "BTP00074",
+        "sku": "BTP00074",
+        "name": "Sốt ướp thịt nướng",
+        "kind": "SEMI_FINISHED",
+        "uom": "gr",
+        "categoryName": "Bán thành phẩm",
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "BTP00098",
+        "sku": "BTP00098",
+        "name": "Nước Me",
+        "kind": "SEMI_FINISHED",
+        "uom": "gr",
+        "categoryName": "Bán thành phẩm",
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "BTP00108",
+        "sku": "BTP00108",
+        "name": "BTP_Miến Dong Ngâm",
+        "kind": "SEMI_FINISHED",
+        "uom": "gr",
+        "categoryName": "Bán thành phẩm",
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "BTP00111",
+        "sku": "BTP00111",
+        "name": "Nhân Chả Cá Thái",
+        "kind": "SEMI_FINISHED",
+        "uom": "gr",
+        "categoryName": "Bán thành phẩm",
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "BTP00112",
+        "sku": "BTP00112",
+        "name": "Sốt XO",
+        "kind": "SEMI_FINISHED",
+        "uom": "gr",
+        "categoryName": "Bán thành phẩm",
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "BTP00116",
+        "sku": "BTP00116",
+        "name": "BTP_Bộ Hải Sản, Rau Nấm Pv Kèm Lẩu Tomyum HS",
+        "kind": "SEMI_FINISHED",
+        "uom": "bộ",
+        "categoryName": "Bán thành phẩm",
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "BTP00121",
+        "sku": "BTP00121",
+        "name": "Nước Lẩu Tomyum",
+        "kind": "SEMI_FINISHED",
+        "uom": "ml",
+        "categoryName": "Bán thành phẩm",
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL010002",
+        "sku": "NL010002",
+        "name": "Cà Chua Bi",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 29167,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL010004",
+        "sku": "NL010004",
+        "name": "Cà Rốt",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 17753,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL010006",
+        "sku": "NL010006",
+        "name": "Cải Thảo",
+        "kind": "RAW_MATERIAL",
+        "uom": "Gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 22000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL010007",
+        "sku": "NL010007",
+        "name": "Cần Tây",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 41171,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL010012",
+        "sku": "NL010012",
+        "name": "Cải Bó Xôi",
+        "kind": "RAW_MATERIAL",
+        "uom": "Gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 24000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL010015",
+        "sku": "NL010015",
+        "name": "Cải Thìa",
+        "kind": "RAW_MATERIAL",
+        "uom": "Gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 23000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL010025",
+        "sku": "NL010025",
+        "name": "Hành Tây",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 19965,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL010026",
+        "sku": "NL010026",
+        "name": "Hành Tím",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 61750,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL010031",
+        "sku": "NL010031",
+        "name": "Bắp Cải Trắng",
+        "kind": "RAW_MATERIAL",
+        "uom": "Gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 32000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL010064",
+        "sku": "NL010064",
+        "name": "Nấm Rơm",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 152250,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL010065",
+        "sku": "NL010065",
+        "name": "Nấm Linh Chi Nâu",
+        "kind": "RAW_MATERIAL",
+        "uom": "Gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 33000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL010066",
+        "sku": "NL010066",
+        "name": "Nấm Kim Châm",
+        "kind": "RAW_MATERIAL",
+        "uom": "Gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 14000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL010067",
+        "sku": "NL010067",
+        "name": "Nấm Bào Ngư",
+        "kind": "RAW_MATERIAL",
+        "uom": "Gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 94000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL010068",
+        "sku": "NL010068",
+        "name": "Nấm Linh Chi trắng",
+        "kind": "RAW_MATERIAL",
+        "uom": "Gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 272000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL010069",
+        "sku": "NL010069",
+        "name": "Ngò Gai",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 40700,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL010070",
+        "sku": "NL010070",
+        "name": "Ngò Rí",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 66641,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL010073",
+        "sku": "NL010073",
+        "name": "Ớt Hiểm Đỏ",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 47000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL010074",
+        "sku": "NL010074",
+        "name": "Ớt Hiểm Đỏ Xay",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 43750,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL010080",
+        "sku": "NL010080",
+        "name": "Củ Riềng",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 27700,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL010083",
+        "sku": "NL010083",
+        "name": "Rau Muống Nước",
+        "kind": "RAW_MATERIAL",
+        "uom": "Gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 28000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL010090",
+        "sku": "NL010090",
+        "name": "Sả Bằm",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 15241,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL010091",
+        "sku": "NL010091",
+        "name": "Sả Cây",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 14600,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL010094",
+        "sku": "NL010094",
+        "name": "Tỏi Xay",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 40824,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL040001",
+        "sku": "NL040001",
+        "name": "Nọng Heo/Má Heo",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 260308,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL050011",
+        "sku": "NL050011",
+        "name": "Giò Sống",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 142809,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL050012",
+        "sku": "NL050012",
+        "name": "Thanh Cua",
+        "kind": "RAW_MATERIAL",
+        "uom": "Gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 278000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL060001",
+        "sku": "NL060001",
+        "name": "Cơm Sầu Riêng",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 332949,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL070001",
+        "sku": "NL070001",
+        "name": "Cá Basa Phi Le",
+        "kind": "RAW_MATERIAL",
+        "uom": "Gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 113000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL070002",
+        "sku": "NL070002",
+        "name": "Tôm Sú",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 214023,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL070005",
+        "sku": "NL070005",
+        "name": "Mực Ống",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 149811,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL070010",
+        "sku": "NL070010",
+        "name": "Chả Cá Ba Sa",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 109207,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL070011",
+        "sku": "NL070011",
+        "name": "Chả Cá Thác Lác",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 168000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL070015",
+        "sku": "NL070015",
+        "name": "Tôm Thẻ Sống 30-35 Con/kg",
+        "kind": "RAW_MATERIAL",
+        "uom": "Gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 273000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL070019",
+        "sku": "NL070019",
+        "name": "Hải Sản Khô",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 625000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL070021",
+        "sku": "NL070021",
+        "name": "Râu Mực Nang",
+        "kind": "RAW_MATERIAL",
+        "uom": "Gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 217000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL070022",
+        "sku": "NL070022",
+        "name": "Vẹm Xanh New Zealand 30-35con/kg",
+        "kind": "RAW_MATERIAL",
+        "uom": "Gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 295000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080005",
+        "sku": "NL080005",
+        "name": "Bắp Mỹ",
+        "kind": "RAW_MATERIAL",
+        "uom": "Gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 94000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080012",
+        "sku": "NL080012",
+        "name": "Bột Ngọt",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 66355,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080018",
+        "sku": "NL080018",
+        "name": "Dầu ăn",
+        "kind": "RAW_MATERIAL",
+        "uom": "Gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 40000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080020",
+        "sku": "NL080020",
+        "name": "Dầu Hào Maggi",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 67185,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080023",
+        "sku": "NL080023",
+        "name": "Dầu mè",
+        "kind": "RAW_MATERIAL",
+        "uom": "Gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 155000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080025",
+        "sku": "NL080025",
+        "name": "Đường Cát Trắng",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 32710,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080026",
+        "sku": "NL080026",
+        "name": "Đường Thốt Nốt",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 100058,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080030",
+        "sku": "NL080030",
+        "name": "Giấm Gạo",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 57011,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080031",
+        "sku": "NL080031",
+        "name": "Hắc Xì Dầu",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 166820,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080035",
+        "sku": "NL080035",
+        "name": "Hạt Nêm Knorr Gà",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 142857,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080038",
+        "sku": "NL080038",
+        "name": "Lá Chanh Thái",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 275000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080041",
+        "sku": "NL080041",
+        "name": "Dầu Màu Điều",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 162305,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080046",
+        "sku": "NL080046",
+        "name": "Muối Sấy",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 10417,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080053",
+        "sku": "NL080053",
+        "name": "Nước Mắm Liên Thành",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 25545,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080057",
+        "sku": "NL080057",
+        "name": "Nước Tương Maggi",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 42302,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080063",
+        "sku": "NL080063",
+        "name": "Mayonnaise",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 86678,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080064",
+        "sku": "NL080064",
+        "name": "Sốt Nướng Lee Kum Kee",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 253033,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080071",
+        "sku": "NL080071",
+        "name": "Tiêu Trắng Xay",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 167188,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080074",
+        "sku": "NL080074",
+        "name": "Mắm Ruốc",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 225000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080077",
+        "sku": "NL080077",
+        "name": "Tương Ớt Cholimex",
+        "kind": "RAW_MATERIAL",
+        "uom": "Gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 32000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080078",
+        "sku": "NL080078",
+        "name": "Tương Cà",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 47701,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080087",
+        "sku": "NL080087",
+        "name": "Dầu Tỏi",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 117647,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080098",
+        "sku": "NL080098",
+        "name": "Cà Ri Đỏ",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 287770,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080112",
+        "sku": "NL080112",
+        "name": "Miếng Dong VN",
+        "kind": "RAW_MATERIAL",
+        "uom": "Gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 117000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080125",
+        "sku": "NL080125",
+        "name": "Sữa Hoa Hồng",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 62080,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL090002",
+        "sku": "NL090002",
+        "name": "Nước lọc",
+        "kind": "RAW_MATERIAL",
+        "uom": "Gr",
+        "categoryName": "Nguyên liệu",
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "SP01001",
+        "sku": "SP01001",
+        "name": "Má heo nướng Nam Chim Cheo",
+        "kind": "FINISHED_GOOD",
+        "uom": "phần",
+        "categoryName": "Món ăn",
+        "sourceSheet": "BOM cost",
+        "sellingPrice": 199
+      },
+      {
+        "code": "SP02001",
+        "sku": "SP02001",
+        "name": "Chả giò Hải sản - Sầu riêng",
+        "kind": "FINISHED_GOOD",
+        "uom": "phần",
+        "categoryName": "Món ăn",
+        "sourceSheet": "BOM cost",
+        "sellingPrice": 159
+      },
+      {
+        "code": "SP02003",
+        "sku": "SP02003",
+        "name": "Chả Cá Chiên",
+        "kind": "FINISHED_GOOD",
+        "uom": "phần",
+        "categoryName": "Món ăn",
+        "sourceSheet": "BOM cost",
+        "sellingPrice": 179
+      },
+      {
+        "code": "SP08004",
+        "sku": "SP08004",
+        "name": "Hủ Tiếu Hải Sản (Pad Thái Hải Sản)",
+        "kind": "FINISHED_GOOD",
+        "uom": "phần",
+        "categoryName": "Món ăn",
+        "sourceSheet": "BOM cost",
+        "sellingPrice": 165
+      },
+      {
+        "code": "SP09006",
+        "sku": "SP09006",
+        "name": "Cơm Chiên Mắm Ruốc",
+        "kind": "FINISHED_GOOD",
+        "uom": "phần",
+        "categoryName": "Món ăn",
+        "sourceSheet": "BOM cost",
+        "sellingPrice": 145
+      },
+      {
+        "code": "SP11001",
+        "sku": "SP11001",
+        "name": "Lẩu Tomyum Hải Sản",
+        "kind": "FINISHED_GOOD",
+        "uom": "phần",
+        "categoryName": "Món ăn",
+        "sourceSheet": "BOM cost",
+        "sellingPrice": 219
+      }
+    ],
+    "spItems": [
+      {
+        "code": "AL001",
+        "sku": "AL001",
+        "name": "Tiger bạc",
+        "kind": "FINISHED_GOOD",
+        "uom": "",
+        "categoryName": "Đồ uống có cồn",
+        "sellingPrice": 35,
+        "sourceSheet": "Chi tiết Order (20 Đơn)"
+      },
+      {
+        "code": "AL002",
+        "sku": "AL002",
+        "name": "Heineken",
+        "kind": "FINISHED_GOOD",
+        "uom": "",
+        "categoryName": "Đồ uống có cồn",
+        "sellingPrice": 39,
+        "sourceSheet": "Chi tiết Order (20 Đơn)"
+      },
+      {
+        "code": "AL003",
+        "sku": "AL003",
+        "name": "Strongbow",
+        "kind": "FINISHED_GOOD",
+        "uom": "",
+        "categoryName": "Đồ uống có cồn",
+        "sellingPrice": 45,
+        "sourceSheet": "Chi tiết Order (20 Đơn)"
+      },
+      {
+        "code": "AL004",
+        "sku": "AL004",
+        "name": "Soju Jinro",
+        "kind": "FINISHED_GOOD",
+        "uom": "",
+        "categoryName": "Đồ uống có cồn",
+        "sellingPrice": 95,
+        "sourceSheet": "Chi tiết Order (20 Đơn)"
+      },
+      {
+        "code": "SP01001",
+        "sku": "SP01001",
+        "name": "Má heo nướng Nam Chim Cheo",
+        "kind": "FINISHED_GOOD",
+        "uom": "phần",
+        "categoryName": "Món ăn",
+        "sourceSheet": "BOM cost",
+        "sellingPrice": 199
+      },
+      {
+        "code": "SP02001",
+        "sku": "SP02001",
+        "name": "Chả giò Hải sản - Sầu riêng",
+        "kind": "FINISHED_GOOD",
+        "uom": "phần",
+        "categoryName": "Món ăn",
+        "sourceSheet": "BOM cost",
+        "sellingPrice": 159
+      },
+      {
+        "code": "SP02003",
+        "sku": "SP02003",
+        "name": "Chả Cá Chiên",
+        "kind": "FINISHED_GOOD",
+        "uom": "phần",
+        "categoryName": "Món ăn",
+        "sourceSheet": "BOM cost",
+        "sellingPrice": 179
+      },
+      {
+        "code": "SP08004",
+        "sku": "SP08004",
+        "name": "Hủ Tiếu Hải Sản (Pad Thái Hải Sản)",
+        "kind": "FINISHED_GOOD",
+        "uom": "phần",
+        "categoryName": "Món ăn",
+        "sourceSheet": "BOM cost",
+        "sellingPrice": 165
+      },
+      {
+        "code": "SP09006",
+        "sku": "SP09006",
+        "name": "Cơm Chiên Mắm Ruốc",
+        "kind": "FINISHED_GOOD",
+        "uom": "phần",
+        "categoryName": "Món ăn",
+        "sourceSheet": "BOM cost",
+        "sellingPrice": 145
+      },
+      {
+        "code": "SP11001",
+        "sku": "SP11001",
+        "name": "Lẩu Tomyum Hải Sản",
+        "kind": "FINISHED_GOOD",
+        "uom": "phần",
+        "categoryName": "Món ăn",
+        "sourceSheet": "BOM cost",
+        "sellingPrice": 219
+      }
+    ],
+    "btpItems": [
+      {
+        "code": "BTP00015",
+        "sku": "BTP00015",
+        "name": "BTP_Má heo nướng",
+        "kind": "SEMI_FINISHED",
+        "uom": "gr",
+        "categoryName": "Bán thành phẩm",
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "BTP00026",
+        "sku": "BTP00026",
+        "name": "Nhân Chả Giò Hải",
+        "kind": "SEMI_FINISHED",
+        "uom": "gr",
+        "categoryName": "Bán thành phẩm",
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "BTP00069",
+        "sku": "BTP00069",
+        "name": "Sốt Pad Thái",
+        "kind": "SEMI_FINISHED",
+        "uom": "gr",
+        "categoryName": "Bán thành phẩm",
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "BTP00070",
+        "sku": "BTP00070",
+        "name": "BTP_Xốt Suki Thái",
+        "kind": "SEMI_FINISHED",
+        "uom": "gr",
+        "categoryName": "Bán thành phẩm",
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "BTP00074",
+        "sku": "BTP00074",
+        "name": "Sốt ướp thịt nướng",
+        "kind": "SEMI_FINISHED",
+        "uom": "gr",
+        "categoryName": "Bán thành phẩm",
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "BTP00098",
+        "sku": "BTP00098",
+        "name": "Nước Me",
+        "kind": "SEMI_FINISHED",
+        "uom": "gr",
+        "categoryName": "Bán thành phẩm",
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "BTP00108",
+        "sku": "BTP00108",
+        "name": "BTP_Miến Dong Ngâm",
+        "kind": "SEMI_FINISHED",
+        "uom": "gr",
+        "categoryName": "Bán thành phẩm",
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "BTP00111",
+        "sku": "BTP00111",
+        "name": "Nhân Chả Cá Thái",
+        "kind": "SEMI_FINISHED",
+        "uom": "gr",
+        "categoryName": "Bán thành phẩm",
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "BTP00112",
+        "sku": "BTP00112",
+        "name": "Sốt XO",
+        "kind": "SEMI_FINISHED",
+        "uom": "gr",
+        "categoryName": "Bán thành phẩm",
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "BTP00116",
+        "sku": "BTP00116",
+        "name": "BTP_Bộ Hải Sản, Rau Nấm Pv Kèm Lẩu Tomyum HS",
+        "kind": "SEMI_FINISHED",
+        "uom": "bộ",
+        "categoryName": "Bán thành phẩm",
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "BTP00121",
+        "sku": "BTP00121",
+        "name": "Nước Lẩu Tomyum",
+        "kind": "SEMI_FINISHED",
+        "uom": "ml",
+        "categoryName": "Bán thành phẩm",
+        "sourceSheet": "BOM cost"
+      }
+    ],
+    "nlItems": [
+      {
+        "code": "NL010002",
+        "sku": "NL010002",
+        "name": "Cà Chua Bi",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 29167,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL010004",
+        "sku": "NL010004",
+        "name": "Cà Rốt",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 17753,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL010006",
+        "sku": "NL010006",
+        "name": "Cải Thảo",
+        "kind": "RAW_MATERIAL",
+        "uom": "Gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 22000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL010007",
+        "sku": "NL010007",
+        "name": "Cần Tây",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 41171,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL010012",
+        "sku": "NL010012",
+        "name": "Cải Bó Xôi",
+        "kind": "RAW_MATERIAL",
+        "uom": "Gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 24000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL010015",
+        "sku": "NL010015",
+        "name": "Cải Thìa",
+        "kind": "RAW_MATERIAL",
+        "uom": "Gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 23000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL010025",
+        "sku": "NL010025",
+        "name": "Hành Tây",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 19965,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL010026",
+        "sku": "NL010026",
+        "name": "Hành Tím",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 61750,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL010031",
+        "sku": "NL010031",
+        "name": "Bắp Cải Trắng",
+        "kind": "RAW_MATERIAL",
+        "uom": "Gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 32000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL010064",
+        "sku": "NL010064",
+        "name": "Nấm Rơm",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 152250,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL010065",
+        "sku": "NL010065",
+        "name": "Nấm Linh Chi Nâu",
+        "kind": "RAW_MATERIAL",
+        "uom": "Gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 33000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL010066",
+        "sku": "NL010066",
+        "name": "Nấm Kim Châm",
+        "kind": "RAW_MATERIAL",
+        "uom": "Gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 14000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL010067",
+        "sku": "NL010067",
+        "name": "Nấm Bào Ngư",
+        "kind": "RAW_MATERIAL",
+        "uom": "Gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 94000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL010068",
+        "sku": "NL010068",
+        "name": "Nấm Linh Chi trắng",
+        "kind": "RAW_MATERIAL",
+        "uom": "Gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 272000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL010069",
+        "sku": "NL010069",
+        "name": "Ngò Gai",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 40700,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL010070",
+        "sku": "NL010070",
+        "name": "Ngò Rí",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 66641,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL010073",
+        "sku": "NL010073",
+        "name": "Ớt Hiểm Đỏ",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 47000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL010074",
+        "sku": "NL010074",
+        "name": "Ớt Hiểm Đỏ Xay",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 43750,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL010080",
+        "sku": "NL010080",
+        "name": "Củ Riềng",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 27700,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL010083",
+        "sku": "NL010083",
+        "name": "Rau Muống Nước",
+        "kind": "RAW_MATERIAL",
+        "uom": "Gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 28000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL010090",
+        "sku": "NL010090",
+        "name": "Sả Bằm",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 15241,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL010091",
+        "sku": "NL010091",
+        "name": "Sả Cây",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 14600,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL010094",
+        "sku": "NL010094",
+        "name": "Tỏi Xay",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 40824,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL040001",
+        "sku": "NL040001",
+        "name": "Nọng Heo/Má Heo",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 260308,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL050011",
+        "sku": "NL050011",
+        "name": "Giò Sống",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 142809,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL050012",
+        "sku": "NL050012",
+        "name": "Thanh Cua",
+        "kind": "RAW_MATERIAL",
+        "uom": "Gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 278000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL060001",
+        "sku": "NL060001",
+        "name": "Cơm Sầu Riêng",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 332949,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL070001",
+        "sku": "NL070001",
+        "name": "Cá Basa Phi Le",
+        "kind": "RAW_MATERIAL",
+        "uom": "Gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 113000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL070002",
+        "sku": "NL070002",
+        "name": "Tôm Sú",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 214023,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL070005",
+        "sku": "NL070005",
+        "name": "Mực Ống",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 149811,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL070010",
+        "sku": "NL070010",
+        "name": "Chả Cá Ba Sa",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 109207,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL070011",
+        "sku": "NL070011",
+        "name": "Chả Cá Thác Lác",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 168000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL070015",
+        "sku": "NL070015",
+        "name": "Tôm Thẻ Sống 30-35 Con/kg",
+        "kind": "RAW_MATERIAL",
+        "uom": "Gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 273000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL070019",
+        "sku": "NL070019",
+        "name": "Hải Sản Khô",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 625000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL070021",
+        "sku": "NL070021",
+        "name": "Râu Mực Nang",
+        "kind": "RAW_MATERIAL",
+        "uom": "Gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 217000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL070022",
+        "sku": "NL070022",
+        "name": "Vẹm Xanh New Zealand 30-35con/kg",
+        "kind": "RAW_MATERIAL",
+        "uom": "Gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 295000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080005",
+        "sku": "NL080005",
+        "name": "Bắp Mỹ",
+        "kind": "RAW_MATERIAL",
+        "uom": "Gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 94000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080012",
+        "sku": "NL080012",
+        "name": "Bột Ngọt",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 66355,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080018",
+        "sku": "NL080018",
+        "name": "Dầu ăn",
+        "kind": "RAW_MATERIAL",
+        "uom": "Gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 40000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080020",
+        "sku": "NL080020",
+        "name": "Dầu Hào Maggi",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 67185,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080023",
+        "sku": "NL080023",
+        "name": "Dầu mè",
+        "kind": "RAW_MATERIAL",
+        "uom": "Gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 155000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080025",
+        "sku": "NL080025",
+        "name": "Đường Cát Trắng",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 32710,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080026",
+        "sku": "NL080026",
+        "name": "Đường Thốt Nốt",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 100058,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080030",
+        "sku": "NL080030",
+        "name": "Giấm Gạo",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 57011,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080031",
+        "sku": "NL080031",
+        "name": "Hắc Xì Dầu",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 166820,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080035",
+        "sku": "NL080035",
+        "name": "Hạt Nêm Knorr Gà",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 142857,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080038",
+        "sku": "NL080038",
+        "name": "Lá Chanh Thái",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 275000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080041",
+        "sku": "NL080041",
+        "name": "Dầu Màu Điều",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 162305,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080046",
+        "sku": "NL080046",
+        "name": "Muối Sấy",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 10417,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080053",
+        "sku": "NL080053",
+        "name": "Nước Mắm Liên Thành",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 25545,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080057",
+        "sku": "NL080057",
+        "name": "Nước Tương Maggi",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 42302,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080063",
+        "sku": "NL080063",
+        "name": "Mayonnaise",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 86678,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080064",
+        "sku": "NL080064",
+        "name": "Sốt Nướng Lee Kum Kee",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 253033,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080071",
+        "sku": "NL080071",
+        "name": "Tiêu Trắng Xay",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 167188,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080074",
+        "sku": "NL080074",
+        "name": "Mắm Ruốc",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 225000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080077",
+        "sku": "NL080077",
+        "name": "Tương Ớt Cholimex",
+        "kind": "RAW_MATERIAL",
+        "uom": "Gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 32000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080078",
+        "sku": "NL080078",
+        "name": "Tương Cà",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 47701,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080087",
+        "sku": "NL080087",
+        "name": "Dầu Tỏi",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 117647,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080098",
+        "sku": "NL080098",
+        "name": "Cà Ri Đỏ",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 287770,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080112",
+        "sku": "NL080112",
+        "name": "Miếng Dong VN",
+        "kind": "RAW_MATERIAL",
+        "uom": "Gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 117000,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL080125",
+        "sku": "NL080125",
+        "name": "Sữa Hoa Hồng",
+        "kind": "RAW_MATERIAL",
+        "uom": "gr",
+        "categoryName": "Nguyên liệu",
+        "purchaseCost": 62080,
+        "sourceSheet": "BOM cost"
+      },
+      {
+        "code": "NL090002",
+        "sku": "NL090002",
+        "name": "Nước lọc",
+        "kind": "RAW_MATERIAL",
+        "uom": "Gr",
+        "categoryName": "Nguyên liệu",
+        "sourceSheet": "BOM cost"
+      }
+    ],
+    "boms": [
+      {
+        "parentCode": "BTP00015",
+        "parentName": "BTP_Má heo nướng",
+        "parentKind": "SEMI_FINISHED",
+        "headerUom": "gr",
+        "totalCost": 260.308,
+        "components": [
+          {
+            "componentCode": "NL040001",
+            "componentName": "Nọng Heo/Má Heo",
+            "componentKind": "NL",
+            "quantity": 500,
+            "uom": "gr",
+            "wasteRate": 0.02,
+            "purchaseCost": 260308,
+            "componentCost": 260.308
+          }
+        ]
+      },
+      {
+        "parentCode": "BTP00026",
+        "parentName": "Nhân Chả Giò Hải",
+        "parentKind": "SEMI_FINISHED",
+        "headerUom": "gr",
+        "totalCost": 214.023,
+        "components": [
+          {
+            "componentCode": "NL070002",
+            "componentName": "Tôm Sú",
+            "componentKind": "NL",
+            "quantity": 21.18,
+            "uom": "gr",
+            "wasteRate": 0.02,
+            "purchaseCost": 214023,
+            "componentCost": 214.023
+          },
+          {
+            "componentCode": "NL070005",
+            "componentName": "Mực Ống",
+            "componentKind": "NL",
+            "quantity": 21.18,
+            "uom": "gr",
+            "wasteRate": 0.1,
+            "purchaseCost": 149811,
+            "componentCost": 149.811
+          },
+          {
+            "componentCode": "NL080063",
+            "componentName": "Mayonnaise",
+            "componentKind": "NL",
+            "quantity": 29.65,
+            "uom": "gr",
+            "wasteRate": 0.02,
+            "purchaseCost": 86678,
+            "componentCost": 86.678
+          },
+          {
+            "componentCode": "NL010025",
+            "componentName": "Hành Tây",
+            "componentKind": "NL",
+            "quantity": 22.59,
+            "uom": "gr",
+            "wasteRate": 0.1,
+            "purchaseCost": 19965,
+            "componentCost": 19.965
+          },
+          {
+            "componentCode": "NL010007",
+            "componentName": "Cần Tây",
+            "componentKind": "NL",
+            "quantity": 10.59,
+            "uom": "gr",
+            "wasteRate": 0.2,
+            "purchaseCost": 41171,
+            "componentCost": 41.171
+          },
+          {
+            "componentCode": "NL010004",
+            "componentName": "Cà Rốt",
+            "componentKind": "NL",
+            "quantity": 10.59,
+            "uom": "gr",
+            "wasteRate": 0.1,
+            "purchaseCost": 17753,
+            "componentCost": 17.753
+          },
+          {
+            "componentCode": "NL080046",
+            "componentName": "Muối Sấy",
+            "componentKind": "NL",
+            "quantity": 0.21,
+            "uom": "gr",
+            "wasteRate": 0.02,
+            "purchaseCost": 9524,
+            "componentCost": 9.524
+          },
+          {
+            "componentCode": "NL060001",
+            "componentName": "Cơm Sầu Riêng",
+            "componentKind": "NL",
+            "quantity": 11.29,
+            "uom": "gr",
+            "wasteRate": 0.55,
+            "purchaseCost": 332949,
+            "componentCost": 332.949
+          }
+        ]
+      },
+      {
+        "parentCode": "BTP00069",
+        "parentName": "Sốt Pad Thái",
+        "parentKind": "SEMI_FINISHED",
+        "headerUom": "gr",
+        "totalCost": 57.011,
+        "components": [
+          {
+            "componentCode": "BTP00098",
+            "componentName": "Nước Me",
+            "componentKind": "BTP",
+            "quantity": 10.87,
+            "uom": "gr",
+            "wasteRate": 0
+          },
+          {
+            "componentCode": "NL080030",
+            "componentName": "Giấm Gạo",
+            "componentKind": "NL",
+            "quantity": 4.35,
+            "uom": "gr",
+            "wasteRate": 0.02,
+            "purchaseCost": 57011,
+            "componentCost": 57.011
+          },
+          {
+            "componentCode": "NL080053",
+            "componentName": "Nước Mắm",
+            "componentKind": "NL",
+            "quantity": 46.125,
+            "uom": "gr",
+            "wasteRate": 0.02,
+            "purchaseCost": 10885,
+            "componentCost": 10.885
+          },
+          {
+            "componentCode": "NL080078",
+            "componentName": "Tương Cà",
+            "componentKind": "NL",
+            "quantity": 5.22,
+            "uom": "gr",
+            "wasteRate": 0.02,
+            "purchaseCost": 47701,
+            "componentCost": 47.701
+          },
+          {
+            "componentCode": "NL080026",
+            "componentName": "Đường Thốt Nốt",
+            "componentKind": "NL",
+            "quantity": 17.39,
+            "uom": "gr",
+            "wasteRate": 0.02,
+            "purchaseCost": 100058,
+            "componentCost": 100.058
+          },
+          {
+            "componentCode": "NL080031",
+            "componentName": "Hắc Xì Dầu",
+            "componentKind": "NL",
+            "quantity": 2.17,
+            "uom": "gr",
+            "wasteRate": 0.02,
+            "purchaseCost": 166820,
+            "componentCost": 166.82
+          }
+        ]
+      },
+      {
+        "parentCode": "BTP00070",
+        "parentName": "BTP_Xốt Suki Thái",
+        "parentKind": "SEMI_FINISHED",
+        "headerUom": "gr",
+        "totalCost": 32,
+        "components": [
+          {
+            "componentCode": "NL080077",
+            "componentName": "Tương Ớt Cholimex",
+            "componentKind": "NL",
+            "quantity": 2041,
+            "uom": "",
+            "wasteRate": 0.02,
+            "purchaseCost": 32000,
+            "componentCost": 32
+          },
+          {
+            "componentCode": "NL080078",
+            "componentName": "Tương Cà Cholimex",
+            "componentKind": "NL",
+            "quantity": 1020,
+            "uom": "",
+            "wasteRate": 0.02,
+            "purchaseCost": 32000,
+            "componentCost": 32
+          },
+          {
+            "componentCode": "NL080030",
+            "componentName": "Giấm Gạo",
+            "componentKind": "NL",
+            "quantity": 918,
+            "uom": "",
+            "wasteRate": 0.02,
+            "purchaseCost": 38000,
+            "componentCost": 38
+          },
+          {
+            "componentCode": "NL080023",
+            "componentName": "Dầu mè",
+            "componentKind": "NL",
+            "quantity": 255,
+            "uom": "",
+            "wasteRate": 0.02,
+            "purchaseCost": 155000,
+            "componentCost": 155
+          },
+          {
+            "componentCode": "NL080018",
+            "componentName": "Dầu ăn",
+            "componentKind": "NL",
+            "quantity": 51,
+            "uom": "",
+            "wasteRate": 0.02,
+            "purchaseCost": 40000,
+            "componentCost": 40
+          },
+          {
+            "componentCode": "NL080020",
+            "componentName": "Dầu Hào",
+            "componentKind": "NL",
+            "quantity": 102,
+            "uom": "",
+            "wasteRate": 0.02,
+            "purchaseCost": 67000,
+            "componentCost": 67
+          },
+          {
+            "componentCode": "NL080057",
+            "componentName": "Nước Tương Maggi",
+            "componentKind": "NL",
+            "quantity": 306,
+            "uom": "",
+            "wasteRate": 0.02,
+            "purchaseCost": 42000,
+            "componentCost": 42
+          },
+          {
+            "componentCode": "NL080025",
+            "componentName": "Đường Cát Trắng",
+            "componentKind": "NL",
+            "quantity": 663,
+            "uom": "",
+            "wasteRate": 0.02,
+            "purchaseCost": 33000,
+            "componentCost": 33
+          },
+          {
+            "componentCode": "NL080046",
+            "componentName": "Muối Sấy",
+            "componentKind": "NL",
+            "quantity": 31,
+            "uom": "",
+            "wasteRate": 0.02,
+            "purchaseCost": 10000,
+            "componentCost": 10
+          }
+        ]
+      },
+      {
+        "parentCode": "BTP00074",
+        "parentName": "Sốt ướp thịt nướng",
+        "parentKind": "SEMI_FINISHED",
+        "headerUom": "gr",
+        "totalCost": 40.824,
+        "components": [
+          {
+            "componentCode": "NL010094",
+            "componentName": "Tỏi Xay",
+            "componentKind": "NL",
+            "quantity": 12.86,
+            "uom": "gr",
+            "wasteRate": 0.02,
+            "purchaseCost": 40824,
+            "componentCost": 40.824
+          },
+          {
+            "componentCode": "NL010070",
+            "componentName": "Ngò Rí",
+            "componentKind": "NL",
+            "quantity": 12.86,
+            "uom": "gr",
+            "wasteRate": 0.4,
+            "purchaseCost": 66641,
+            "componentCost": 66.641
+          },
+          {
+            "componentCode": "NL080038",
+            "componentName": "Lá Chanh Thái",
+            "componentKind": "NL",
+            "quantity": 0.32,
+            "uom": "gr",
+            "wasteRate": 0.02,
+            "purchaseCost": 275000,
+            "componentCost": 275
+          },
+          {
+            "componentCode": "NL010074",
+            "componentName": "Ớt Hiểm Đỏ Xay",
+            "componentKind": "NL",
+            "quantity": 0.32,
+            "uom": "gr",
+            "wasteRate": 0.1,
+            "purchaseCost": 43750,
+            "componentCost": 43.75
+          },
+          {
+            "componentCode": "NL010090",
+            "componentName": "Sả Bằm",
+            "componentKind": "NL",
+            "quantity": 6.43,
+            "uom": "gr",
+            "wasteRate": 0.02,
+            "purchaseCost": 15241,
+            "componentCost": 15.241
+          },
+          {
+            "componentCode": "NL080053",
+            "componentName": "Nước Mắm Liên Thành",
+            "componentKind": "NL",
+            "quantity": 3.21,
+            "uom": "gr",
+            "wasteRate": 0.02,
+            "purchaseCost": 25545,
+            "componentCost": 25.545
+          },
+          {
+            "componentCode": "NL080046",
+            "componentName": "Muối Sấy",
+            "componentKind": "NL",
+            "quantity": 0.96,
+            "uom": "gr",
+            "wasteRate": 0.02,
+            "purchaseCost": 10417,
+            "componentCost": 10.417
+          },
+          {
+            "componentCode": "NL080071",
+            "componentName": "Tiêu Trắng Xay",
+            "componentKind": "NL",
+            "quantity": 0.64,
+            "uom": "gr",
+            "wasteRate": 0.02,
+            "purchaseCost": 167188,
+            "componentCost": 167.188
+          },
+          {
+            "componentCode": "NL080064",
+            "componentName": "Sốt Nướng Lee Kum Kee",
+            "componentKind": "NL",
+            "quantity": 6.43,
+            "uom": "gr",
+            "wasteRate": 0.02,
+            "purchaseCost": 253033,
+            "componentCost": 253.033
+          },
+          {
+            "componentCode": "NL080057",
+            "componentName": "Nước Tương Maggi",
+            "componentKind": "NL",
+            "quantity": 12.86,
+            "uom": "gr",
+            "wasteRate": 0.02,
+            "purchaseCost": 42302,
+            "componentCost": 42.302
+          },
+          {
+            "componentCode": "NL080020",
+            "componentName": "Dầu Hào Maggi",
+            "componentKind": "NL",
+            "quantity": 19.29,
+            "uom": "gr",
+            "wasteRate": 0.02,
+            "purchaseCost": 67185,
+            "componentCost": 67.185
+          },
+          {
+            "componentCode": "NL080025",
+            "componentName": "Đường Cát Trắng",
+            "componentKind": "NL",
+            "quantity": 3.21,
+            "uom": "gr",
+            "wasteRate": 0.02,
+            "purchaseCost": 32710,
+            "componentCost": 32.71
+          },
+          {
+            "componentCode": "NL080012",
+            "componentName": "Bột Ngọt",
+            "componentKind": "NL",
+            "quantity": 3.21,
+            "uom": "gr",
+            "wasteRate": 0.02,
+            "purchaseCost": 66355,
+            "componentCost": 66.355
+          },
+          {
+            "componentCode": "NL080035",
+            "componentName": "Hạt Nêm Knorr Gà",
+            "componentKind": "NL",
+            "quantity": 1.61,
+            "uom": "gr",
+            "wasteRate": 0.02,
+            "purchaseCost": 142857,
+            "componentCost": 142.857
+          },
+          {
+            "componentCode": "NL080041",
+            "componentName": "Dầu Màu Điều",
+            "componentKind": "NL",
+            "quantity": 3.21,
+            "uom": "gr",
+            "wasteRate": 0.02,
+            "purchaseCost": 162305,
+            "componentCost": 162.305
+          }
+        ]
+      },
+      {
+        "parentCode": "BTP00108",
+        "parentName": "BTP_Miến Dong Ngâm",
+        "parentKind": "SEMI_FINISHED",
+        "headerUom": "gr",
+        "totalCost": 117,
+        "components": [
+          {
+            "componentCode": "NL080112",
+            "componentName": "Miếng Dong VN",
+            "componentKind": "NL",
+            "quantity": 1020,
+            "uom": "",
+            "wasteRate": 0.02,
+            "purchaseCost": 117000,
+            "componentCost": 117
+          },
+          {
+            "componentCode": "NL090002",
+            "componentName": "Nước lọc",
+            "componentKind": "NL",
+            "quantity": 5102,
+            "uom": "",
+            "wasteRate": 0.02
+          }
+        ]
+      },
+      {
+        "parentCode": "BTP00111",
+        "parentName": "Nhân Chả Cá Thái",
+        "parentKind": "SEMI_FINISHED",
+        "headerUom": "gr",
+        "totalCost": 168,
+        "components": [
+          {
+            "componentCode": "NL070011",
+            "componentName": "Chả Cá Thác Lác",
+            "componentKind": "NL",
+            "quantity": 119.05,
+            "uom": "gr",
+            "wasteRate": 0.05,
+            "purchaseCost": 168000,
+            "componentCost": 168
+          },
+          {
+            "componentCode": "NL070010",
+            "componentName": "Chả Cá Ba Sa",
+            "componentKind": "NL",
+            "quantity": 59.52,
+            "uom": "gr",
+            "wasteRate": 0.05,
+            "purchaseCost": 109207,
+            "componentCost": 109.207
+          },
+          {
+            "componentCode": "NL050011",
+            "componentName": "Giò Sống",
+            "componentKind": "NL",
+            "quantity": 59.52,
+            "uom": "gr",
+            "wasteRate": 0.02,
+            "purchaseCost": 142809,
+            "componentCost": 142.809
+          },
+          {
+            "componentCode": "NL080098",
+            "componentName": "Cà Ri Đỏ",
+            "componentKind": "NL",
+            "quantity": 4.17,
+            "uom": "gr",
+            "wasteRate": 0.02,
+            "purchaseCost": 287770,
+            "componentCost": 287.77
+          },
+          {
+            "componentCode": "NL080087",
+            "componentName": "Dầu Tỏi",
+            "componentKind": "NL",
+            "quantity": 5.95,
+            "uom": "gr",
+            "wasteRate": 0.02,
+            "purchaseCost": 117647,
+            "componentCost": 117.647
+          },
+          {
+            "componentCode": "NL080035",
+            "componentName": "Hạt Nêm",
+            "componentKind": "NL",
+            "quantity": 0.89,
+            "uom": "gr",
+            "wasteRate": 0.02,
+            "purchaseCost": 213483,
+            "componentCost": 213.483
+          },
+          {
+            "componentCode": "NL080025",
+            "componentName": "Đường",
+            "componentKind": "NL",
+            "quantity": 0.89,
+            "uom": "gr",
+            "wasteRate": 0.02,
+            "purchaseCost": 224719,
+            "componentCost": 224.719
+          }
+        ]
+      },
+      {
+        "parentCode": "BTP00112",
+        "parentName": "Sốt XO",
+        "parentKind": "SEMI_FINISHED",
+        "headerUom": "gr",
+        "totalCost": 225,
+        "components": [
+          {
+            "componentCode": "NL080074",
+            "componentName": "Mắm Ruốc",
+            "componentKind": "NL",
+            "quantity": 8,
+            "uom": "gr",
+            "wasteRate": 0.02,
+            "purchaseCost": 225000,
+            "componentCost": 225
+          },
+          {
+            "componentCode": "NL070019",
+            "componentName": "Hải Sản Khô",
+            "componentKind": "NL",
+            "quantity": 4,
+            "uom": "gr",
+            "wasteRate": 0.02,
+            "purchaseCost": 625000,
+            "componentCost": 625
+          },
+          {
+            "componentCode": "NL010094",
+            "componentName": "Tỏi Xay",
+            "componentKind": "NL",
+            "quantity": 4,
+            "uom": "gr",
+            "wasteRate": 0.02,
+            "purchaseCost": 41750,
+            "componentCost": 41.75
+          },
+          {
+            "componentCode": "NL010026",
+            "componentName": "Hành Tím",
+            "componentKind": "NL",
+            "quantity": 4,
+            "uom": "gr",
+            "wasteRate": 0.1,
+            "purchaseCost": 61750,
+            "componentCost": 61.75
+          }
+        ]
+      },
+      {
+        "parentCode": "BTP00116",
+        "parentName": "BTP_Bộ Hải Sản, Rau Nấm Pv Kèm Lẩu Tomyum HS",
+        "parentKind": "SEMI_FINISHED",
+        "headerUom": "bộ",
+        "totalCost": 295,
+        "components": [
+          {
+            "componentCode": "NL070022",
+            "componentName": "Vẹm Xanh New Zealand 30-35con/kg",
+            "componentKind": "NL",
+            "quantity": 137,
+            "uom": "",
+            "wasteRate": 0.05,
+            "purchaseCost": 295000,
+            "componentCost": 295
+          },
+          {
+            "componentCode": "NL070015",
+            "componentName": "Tôm Thẻ Sống 30-35 Con/kg",
+            "componentKind": "NL",
+            "quantity": 84,
+            "uom": "",
+            "wasteRate": 0.05,
+            "purchaseCost": 273000,
+            "componentCost": 273
+          },
+          {
+            "componentCode": "NL070021",
+            "componentName": "Râu Mực Nang",
+            "componentKind": "NL",
+            "quantity": 105,
+            "uom": "",
+            "wasteRate": 0.05,
+            "purchaseCost": 217000,
+            "componentCost": 217
+          },
+          {
+            "componentCode": "NL070001",
+            "componentName": "Cá Basa Phi Le",
+            "componentKind": "NL",
+            "quantity": 111,
+            "uom": "",
+            "wasteRate": 0.1,
+            "purchaseCost": 113000,
+            "componentCost": 113
+          },
+          {
+            "componentCode": "NL050012",
+            "componentName": "Thanh Cua",
+            "componentKind": "NL",
+            "quantity": 82,
+            "uom": "",
+            "wasteRate": 0.02,
+            "purchaseCost": 278000,
+            "componentCost": 278
+          },
+          {
+            "componentCode": "NL010006",
+            "componentName": "Cải Thảo",
+            "componentKind": "NL",
+            "quantity": 89,
+            "uom": "",
+            "wasteRate": 0.1,
+            "purchaseCost": 22000,
+            "componentCost": 22
+          },
+          {
+            "componentCode": "NL080005",
+            "componentName": "Bắp Mỹ",
+            "componentKind": "NL",
+            "quantity": 51,
+            "uom": "",
+            "wasteRate": 0.02,
+            "purchaseCost": 94000,
+            "componentCost": 94
+          },
+          {
+            "componentCode": "NL010031",
+            "componentName": "Bắp Cải Trắng",
+            "componentKind": "NL",
+            "quantity": 84,
+            "uom": "",
+            "wasteRate": 0.05,
+            "purchaseCost": 32000,
+            "componentCost": 32
+          },
+          {
+            "componentCode": "NL010015",
+            "componentName": "Cải Thìa",
+            "componentKind": "NL",
+            "quantity": 67,
+            "uom": "",
+            "wasteRate": 0.1,
+            "purchaseCost": 23000,
+            "componentCost": 23
+          },
+          {
+            "componentCode": "NL010066",
+            "componentName": "Nấm Kim Châm",
+            "componentKind": "NL",
+            "quantity": 33,
+            "uom": "",
+            "wasteRate": 0.1,
+            "purchaseCost": 14000,
+            "componentCost": 14
+          },
+          {
+            "componentCode": "NL010065",
+            "componentName": "Nấm Linh Chi Nâu",
+            "componentKind": "NL",
+            "quantity": 33,
+            "uom": "",
+            "wasteRate": 0.1,
+            "purchaseCost": 33000,
+            "componentCost": 33
+          },
+          {
+            "componentCode": "NL010068",
+            "componentName": "Nấm Linh Chi trắng",
+            "componentKind": "NL",
+            "quantity": 33,
+            "uom": "",
+            "wasteRate": 0.1,
+            "purchaseCost": 272000,
+            "componentCost": 272
+          },
+          {
+            "componentCode": "NL010067",
+            "componentName": "Nấm Bào Ngư",
+            "componentKind": "NL",
+            "quantity": 33,
+            "uom": "",
+            "wasteRate": 0.1,
+            "purchaseCost": 94000,
+            "componentCost": 94
+          },
+          {
+            "componentCode": "NL010012",
+            "componentName": "Cải Bó Xôi",
+            "componentKind": "NL",
+            "quantity": 44,
+            "uom": "",
+            "wasteRate": 0.1,
+            "purchaseCost": 24000,
+            "componentCost": 24
+          },
+          {
+            "componentCode": "NL010083",
+            "componentName": "Rau Muống Nước",
+            "componentKind": "NL",
+            "quantity": 100,
+            "uom": "",
+            "wasteRate": 0.2,
+            "purchaseCost": 28000,
+            "componentCost": 28
+          },
+          {
+            "componentCode": "BTP00108",
+            "componentName": "BTP_Miến Dong Ngâm",
+            "componentKind": "BTP",
+            "quantity": 140,
+            "uom": "",
+            "wasteRate": 0
+          }
+        ]
+      },
+      {
+        "parentCode": "BTP00121",
+        "parentName": "Nước Lẩu Tomyum",
+        "parentKind": "SEMI_FINISHED",
+        "headerUom": "ml",
+        "totalCost": 14.6,
+        "components": [
+          {
+            "componentCode": "NL010091",
+            "componentName": "Sả Cây",
+            "componentKind": "NL",
+            "quantity": 10,
+            "uom": "gr",
+            "wasteRate": 0.02,
+            "purchaseCost": 14600,
+            "componentCost": 14.6
+          },
+          {
+            "componentCode": "NL010080",
+            "componentName": "Củ Riềng",
+            "componentKind": "NL",
+            "quantity": 10,
+            "uom": "gr",
+            "wasteRate": 0.15,
+            "purchaseCost": 27700,
+            "componentCost": 27.7
+          },
+          {
+            "componentCode": "NL010073",
+            "componentName": "Ớt Hiểm Đỏ",
+            "componentKind": "NL",
+            "quantity": 2,
+            "uom": "gr",
+            "wasteRate": 0.1,
+            "purchaseCost": 47000,
+            "componentCost": 47
+          },
+          {
+            "componentCode": "NL080038",
+            "componentName": "Lá Chanh Thái",
+            "componentKind": "NL",
+            "quantity": 2,
+            "uom": "gr",
+            "wasteRate": 0.02,
+            "purchaseCost": 281000,
+            "componentCost": 281
+          },
+          {
+            "componentCode": "NL010069",
+            "componentName": "Ngò Gai",
+            "componentKind": "NL",
+            "quantity": 10,
+            "uom": "gr",
+            "wasteRate": 0.1,
+            "purchaseCost": 40700,
+            "componentCost": 40.7
+          },
+          {
+            "componentCode": "NL010070",
+            "componentName": "Ngò Rí",
+            "componentKind": "NL",
+            "quantity": 6,
+            "uom": "gr",
+            "wasteRate": 0.4,
+            "purchaseCost": 111167,
+            "componentCost": 111.167
+          },
+          {
+            "componentCode": "NL010002",
+            "componentName": "Cà Chua Bi",
+            "componentKind": "NL",
+            "quantity": 30,
+            "uom": "gr",
+            "wasteRate": 0.02,
+            "purchaseCost": 29167,
+            "componentCost": 29.167
+          },
+          {
+            "componentCode": "NL010064",
+            "componentName": "Nấm Rơm",
+            "componentKind": "NL",
+            "quantity": 40,
+            "uom": "gr",
+            "wasteRate": 0.15,
+            "purchaseCost": 152250,
+            "componentCost": 152.25
+          },
+          {
+            "componentCode": "NL080125",
+            "componentName": "Sữa Hoa Hồng",
+            "componentKind": "NL",
+            "quantity": 150,
+            "uom": "gr",
+            "wasteRate": 0.02,
+            "purchaseCost": 62080,
+            "componentCost": 62.08
+          },
+          {
+            "componentCode": "BTP00116",
+            "componentName": "BTP_Bộ Hải Sản, Rau Nấm Pv Kèm Lẩu Tomyum HS",
+            "componentKind": "BTP",
+            "quantity": 1,
+            "uom": "bộ",
+            "wasteRate": 0
+          },
+          {
+            "componentCode": "BTP00070",
+            "componentName": "BTP_Xốt Suki Thái",
+            "componentKind": "BTP",
+            "quantity": 60,
+            "uom": "gr",
+            "wasteRate": 0
+          }
+        ]
+      },
+      {
+        "parentCode": "SP01001",
+        "parentName": "Má heo nướng Nam Chim Cheo",
+        "parentKind": "FINISHED_GOOD",
+        "headerUom": "phần",
+        "components": [
+          {
+            "componentCode": "BTP00015",
+            "componentName": "BTP_Má heo nướng",
+            "componentKind": "BTP",
+            "quantity": 550,
+            "uom": "gr",
+            "wasteRate": 0
+          },
+          {
+            "componentCode": "BTP00074",
+            "componentName": "Sốt ướp thịt nướng",
+            "componentKind": "BTP",
+            "quantity": 90,
+            "uom": "gr",
+            "wasteRate": 0
+          }
+        ]
+      },
+      {
+        "parentCode": "SP02001",
+        "parentName": "Chả giò Hải sản - Sầu riêng",
+        "parentKind": "FINISHED_GOOD",
+        "headerUom": "phần",
+        "components": [
+          {
+            "componentCode": "BTP00026",
+            "componentName": "Nhân Chả Giò Hải",
+            "componentKind": "BTP",
+            "quantity": 180,
+            "uom": "gr",
+            "wasteRate": 0
+          }
+        ]
+      },
+      {
+        "parentCode": "SP02003",
+        "parentName": "Chả Cá Chiên",
+        "parentKind": "FINISHED_GOOD",
+        "headerUom": "phần",
+        "components": [
+          {
+            "componentCode": "BTP00111",
+            "componentName": "Nhân Chả Cá Thái",
+            "componentKind": "BTP",
+            "quantity": 250,
+            "uom": "gr",
+            "wasteRate": 0
+          }
+        ]
+      },
+      {
+        "parentCode": "SP08004",
+        "parentName": "Hủ Tiếu Hải Sản (Pad Thái Hải Sản)",
+        "parentKind": "FINISHED_GOOD",
+        "headerUom": "phần",
+        "components": [
+          {
+            "componentCode": "BTP00069",
+            "componentName": "Sốt Pad Thái",
+            "componentKind": "BTP",
+            "quantity": 50,
+            "uom": "gr",
+            "wasteRate": 0
+          }
+        ]
+      },
+      {
+        "parentCode": "SP09006",
+        "parentName": "Cơm Chiên Mắm Ruốc",
+        "parentKind": "FINISHED_GOOD",
+        "headerUom": "phần",
+        "components": [
+          {
+            "componentCode": "BTP00112",
+            "componentName": "Sốt XO",
+            "componentKind": "BTP",
+            "quantity": 20,
+            "uom": "gr",
+            "wasteRate": 0
+          }
+        ]
+      },
+      {
+        "parentCode": "SP11001",
+        "parentName": "Lẩu Tomyum Hải Sản",
+        "parentKind": "FINISHED_GOOD",
+        "headerUom": "phần",
+        "components": [
+          {
+            "componentCode": "BTP00121",
+            "componentName": "Nước Lẩu Tomyum",
+            "componentKind": "BTP",
+            "quantity": 1000,
+            "uom": "ml",
+            "wasteRate": 0
+          },
+          {
+            "componentCode": "BTP00116",
+            "componentName": "BTP_Bộ Hải Sản, Rau Nấm Pv Kèm Lẩu Tomyum HS",
+            "componentKind": "BTP",
+            "quantity": 1,
+            "uom": "bộ",
+            "wasteRate": 0
+          },
+          {
+            "componentCode": "BTP00108",
+            "componentName": "BTP_Miến Dong Ngâm",
+            "componentKind": "BTP",
+            "quantity": 2000,
+            "uom": "gr",
+            "wasteRate": 0
+          },
+          {
+            "componentCode": "BTP00070",
+            "componentName": "BTP_Xốt Suki Thái",
+            "componentKind": "BTP",
+            "quantity": 5280,
+            "uom": "gr",
+            "wasteRate": 0
+          }
+        ]
+      }
+    ]
+  },
+  "report": {
+    "categories": {
+      "created": [
+        "Đồ uống có cồn"
+      ],
+      "existing": [
+        "Bán thành phẩm",
+        "Nguyên liệu",
+        "Món ăn"
+      ],
+      "failed": []
+    },
+    "suppliers": {
+      "created": [
+        "Default F&B Supplier"
+      ],
+      "existing": [],
+      "failed": []
+    },
+    "products": {
+      "created": [
+        "AL001",
+        "AL002",
+        "AL003",
+        "AL004"
+      ],
+      "existing": [
+        "BTP00015",
+        "BTP00026",
+        "BTP00069",
+        "BTP00070",
+        "BTP00074",
+        "BTP00098",
+        "BTP00108",
+        "BTP00111",
+        "BTP00112",
+        "BTP00116",
+        "BTP00121",
+        "NL010002",
+        "NL010004",
+        "NL010006",
+        "NL010007",
+        "NL010012",
+        "NL010015",
+        "NL010025",
+        "NL010026",
+        "NL010031",
+        "NL010064",
+        "NL010065",
+        "NL010066",
+        "NL010067",
+        "NL010068",
+        "NL010069",
+        "NL010070",
+        "NL010073",
+        "NL010074",
+        "NL010080",
+        "NL010083",
+        "NL010090",
+        "NL010091",
+        "NL010094",
+        "NL040001",
+        "NL050011",
+        "NL050012",
+        "NL060001",
+        "NL070001",
+        "NL070002",
+        "NL070005",
+        "NL070010",
+        "NL070011",
+        "NL070015",
+        "NL070019",
+        "NL070021",
+        "NL070022",
+        "NL080005",
+        "NL080012",
+        "NL080018",
+        "NL080020",
+        "NL080023",
+        "NL080025",
+        "NL080026",
+        "NL080030",
+        "NL080031",
+        "NL080035",
+        "NL080038",
+        "NL080041",
+        "NL080046",
+        "NL080053",
+        "NL080057",
+        "NL080063",
+        "NL080064",
+        "NL080071",
+        "NL080074",
+        "NL080077",
+        "NL080078",
+        "NL080087",
+        "NL080098",
+        "NL080112",
+        "NL080125",
+        "NL090002",
+        "SP01001",
+        "SP02001",
+        "SP02003",
+        "SP08004",
+        "SP09006",
+        "SP11001"
+      ],
+      "failed": []
+    },
+    "boms": {
+      "created": [],
+      "activated": [],
+      "existing": [
+        "BTP00015",
+        "BTP00026",
+        "BTP00069",
+        "BTP00070",
+        "BTP00074",
+        "BTP00108",
+        "BTP00111",
+        "BTP00112",
+        "BTP00116",
+        "BTP00121",
+        "SP01001",
+        "SP02001",
+        "SP02003",
+        "SP08004",
+        "SP09006",
+        "SP11001"
+      ],
+      "failed": []
+    }
+  }
+}

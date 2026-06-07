@@ -1,0 +1,147 @@
+{
+  "sourceSummary": {
+    "totalSp": 6,
+    "items": [
+      {
+        "sku": "SP01001",
+        "name": "Má heo nướng Nam Chim Cheo",
+        "demandQty": 2,
+        "sellingPrice": 199000,
+        "expectedCost": 139811
+      },
+      {
+        "sku": "SP02001",
+        "name": "Chả giò Hải sản - Sầu riêng",
+        "demandQty": 3,
+        "sellingPrice": 159000,
+        "expectedCost": 20384
+      },
+      {
+        "sku": "SP02003",
+        "name": "Chả Cá Chiên",
+        "demandQty": 1,
+        "sellingPrice": 179000,
+        "expectedCost": 38905
+      },
+      {
+        "sku": "SP08004",
+        "name": "Hủ Tiếu Hải Sản (Pad Thái Hải Sản)",
+        "demandQty": 4,
+        "sellingPrice": 165000,
+        "expectedCost": 3873
+      },
+      {
+        "sku": "SP09006",
+        "name": "Cơm Chiên Mắm Ruốc",
+        "demandQty": 1,
+        "sellingPrice": 145000,
+        "expectedCost": 4833
+      },
+      {
+        "sku": "SP11001",
+        "name": "Lẩu Tomyum Hải Sản",
+        "demandQty": 2,
+        "sellingPrice": 219000,
+        "expectedCost": 190597
+      }
+    ]
+  },
+  "supplierPrices": {
+    "created": [
+      "SP01001",
+      "SP02001",
+      "SP02003",
+      "SP08004",
+      "SP09006",
+      "SP11001"
+    ],
+    "existing": [],
+    "failed": []
+  },
+  "po": {
+    "number": "POO00000004",
+    "status": "COMPLETED",
+    "lines": [
+      {
+        "sku": "SP01001",
+        "quantity": 2,
+        "unit_price": 139811
+      },
+      {
+        "sku": "SP02001",
+        "quantity": 3,
+        "unit_price": 20384
+      },
+      {
+        "sku": "SP02003",
+        "quantity": 1,
+        "unit_price": 38905
+      },
+      {
+        "sku": "SP08004",
+        "quantity": 4,
+        "unit_price": 3873
+      },
+      {
+        "sku": "SP09006",
+        "quantity": 1,
+        "unit_price": 4833
+      },
+      {
+        "sku": "SP11001",
+        "quantity": 2,
+        "unit_price": 190597
+      }
+    ]
+  },
+  "inventory": [
+    {
+      "sku": "SP01001",
+      "demandQty": 2,
+      "available": 0,
+      "onHand": 0,
+      "cost": 0,
+      "enoughForOrders": false
+    },
+    {
+      "sku": "SP02001",
+      "demandQty": 3,
+      "available": 0,
+      "onHand": 0,
+      "cost": 0,
+      "enoughForOrders": false
+    },
+    {
+      "sku": "SP02003",
+      "demandQty": 1,
+      "available": 0,
+      "onHand": 0,
+      "cost": 0,
+      "enoughForOrders": false
+    },
+    {
+      "sku": "SP08004",
+      "demandQty": 4,
+      "available": 0,
+      "onHand": 0,
+      "cost": 0,
+      "enoughForOrders": false
+    },
+    {
+      "sku": "SP09006",
+      "demandQty": 1,
+      "available": 0,
+      "onHand": 0,
+      "cost": 0,
+      "enoughForOrders": false
+    },
+    {
+      "sku": "SP11001",
+      "demandQty": 2,
+      "available": 0,
+      "onHand": 0,
+      "cost": 0,
+      "enoughForOrders": false
+    }
+  ]
+}

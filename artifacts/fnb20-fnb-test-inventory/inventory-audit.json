@@ -1,0 +1,252 @@
+{
+  "tenant": "FnB_test",
+  "sourceSummary": {
+    "totalSellableSku": 10,
+    "totalSp": 6,
+    "totalAlcohol": 4,
+    "totalDemandQty": 22
+  },
+  "audit": [
+    {
+      "sku": "AL001",
+      "name": "Tiger bạc",
+      "type": "ALCOHOL",
+      "demandQty": 2,
+      "availableBefore": 4,
+      "shortageBefore": 0,
+      "sellingPrice": 35000,
+      "cost": 18000,
+      "productExists": true,
+      "orderCodes": [
+        "MO-003"
+      ]
+    },
+    {
+      "sku": "AL002",
+      "name": "Heineken",
+      "type": "ALCOHOL",
+      "demandQty": 3,
+      "availableBefore": 6,
+      "shortageBefore": 0,
+      "sellingPrice": 39000,
+      "cost": 20000,
+      "productExists": true,
+      "orderCodes": [
+        "MO-004"
+      ]
+    },
+    {
+      "sku": "AL003",
+      "name": "Strongbow",
+      "type": "ALCOHOL",
+      "demandQty": 2,
+      "availableBefore": 4,
+      "shortageBefore": 0,
+      "sellingPrice": 45000,
+      "cost": 24000,
+      "productExists": true,
+      "orderCodes": [
+        "MO-004"
+      ]
+    },
+    {
+      "sku": "AL004",
+      "name": "Soju Jinro",
+      "type": "ALCOHOL",
+      "demandQty": 2,
+      "availableBefore": 4,
+      "shortageBefore": 0,
+      "sellingPrice": 95000,
+      "cost": 55000,
+      "productExists": true,
+      "orderCodes": [
+        "MO-005"
+      ]
+    },
+    {
+      "sku": "SP01001",
+      "name": "Má heo nướng Nam Chim Cheo",
+      "type": "FOOD",
+      "demandQty": 2,
+      "availableBefore": 4,
+      "shortageBefore": 0,
+      "sellingPrice": 199000,
+      "cost": 139811,
+      "productExists": true,
+      "orderCodes": [
+        "MO-001"
+      ]
+    },
+    {
+      "sku": "SP02001",
+      "name": "Chả giò Hải sản - Sầu riêng",
+      "type": "FOOD",
+      "demandQty": 3,
+      "availableBefore": 6,
+      "shortageBefore": 0,
+      "sellingPrice": 159000,
+      "cost": 20384,
+      "productExists": true,
+      "orderCodes": [
+        "MO-001"
+      ]
+    },
+    {
+      "sku": "SP02003",
+      "name": "Chả Cá Chiên",
+      "type": "FOOD",
+      "demandQty": 1,
+      "availableBefore": 2,
+      "shortageBefore": 0,
+      "sellingPrice": 179000,
+      "cost": 38905,
+      "productExists": true,
+      "orderCodes": [
+        "MO-002"
+      ]
+    },
+    {
+      "sku": "SP08004",
+      "name": "Hủ Tiếu Hải Sản (Pad Thái Hải Sản)",
+      "type": "FOOD",
+      "demandQty": 4,
+      "availableBefore": 8,
+      "shortageBefore": 0,
+      "sellingPrice": 165000,
+      "cost": 3873,
+      "productExists": true,
+      "orderCodes": [
+        "MO-002"
+      ]
+    },
+    {
+      "sku": "SP09006",
+      "name": "Cơm Chiên Mắm Ruốc",
+      "type": "FOOD",
+      "demandQty": 1,
+      "availableBefore": 2,
+      "shortageBefore": 0,
+      "sellingPrice": 145000,
+      "cost": 4833,
+      "productExists": true,
+      "orderCodes": [
+        "MO-002"
+      ]
+    },
+    {
+      "sku": "SP11001",
+      "name": "Lẩu Tomyum Hải Sản",
+      "type": "FOOD",
+      "demandQty": 2,
+      "availableBefore": 4,
+      "shortageBefore": 0,
+      "sellingPrice": 219000,
+      "cost": 190597,
+      "productExists": true,
+      "orderCodes": [
+        "MO-003"
+      ]
+    }
+  ],
+  "missingProducts": [],
+  "shortagesBefore": [],
+  "supplierPrice": {
+    "created": [],
+    "existing": [],
+    "failed": []
+  },
+  "po": null,
+  "stockBalance": {
+    "created": [],
+    "skipped": [],
+    "failed": []
+  },
+  "costCorrection": {
+    "corrected": [
+      {
+        "sku": "AL001",
+        "onHandReset": 4,
+        "desiredQty": 4,
+        "targetCost": 18000,
+        "stockEntryId": "75148964-a251-4580-800e-4759856f8508",
+        "stockEntryNumber": "SE00000012"
+      },
+      {
+        "sku": "AL002",
+        "onHandReset": 6,
+        "desiredQty": 6,
+        "targetCost": 20000,
+        "stockEntryId": "eca7fdb4-19e9-4a43-bf07-053ae5002e03",
+        "stockEntryNumber": "SE00000014"
+      },
+      {
+        "sku": "AL003",
+        "onHandReset": 4,
+        "desiredQty": 4,
+        "targetCost": 24000,
+        "stockEntryId": "3a854dbb-f074-4f33-9d35-5f8eb7513c0c",
+        "stockEntryNumber": "SE00000016"
+      },
+      {
+        "sku": "AL004",
+        "onHandReset": 4,
+        "desiredQty": 4,
+        "targetCost": 55000,
+        "stockEntryId": "b29368e1-82ee-40dc-b27c-3aa773d84825",
+        "stockEntryNumber": "SE00000018"
+      },
+      {
+        "sku": "SP01001",
+        "onHandReset": 4,
+        "desiredQty": 4,
+        "targetCost": 139811,
+        "stockEntryId": "ef7ee2bf-cfc6-4b80-8d92-f8251b034959",
+        "stockEntryNumber": "SE00000020"
+      },
+      {
+        "sku": "SP02001",
+        "onHandReset": 6,
+        "desiredQty": 6,
+        "targetCost": 20384,
+        "stockEntryId": "4a02fb96-c945-44e8-bb90-eb308f3e6023",
+        "stockEntryNumber": "SE00000022"
+      },
+      {
+        "sku": "SP02003",
+        "onHandReset": 2,
+        "desiredQty": 2,
+        "targetCost": 38905,
+        "stockEntryId": "4cfd786b-daec-4d2d-823f-002847b719a5",
+        "stockEntryNumber": "SE00000024"
+      },
+      {
+        "sku": "SP08004",
+        "onHandReset": 8,
+        "desiredQty": 8,
+        "targetCost": 3873,
+        "stockEntryId": "307528bd-1eed-4dbf-8738-27ba29a2f176",
+        "stockEntryNumber": "SE00000026"
+      },
+      {
+        "sku": "SP09006",
+        "onHandReset": 2,
+        "desiredQty": 2,
+        "targetCost": 4833,
+        "stockEntryId": "852a849a-0b70-4dc2-909f-61ae850203ee",
+        "stockEntryNumber": "SE00000028"
+      },
+      {
+        "sku": "SP11001",
+        "onHandReset": 4,
+        "desiredQty": 4,
+        "targetCost": 190597,
+        "stockEntryId": "6d297632-6268-4367-b22c-1ee1127806ea",
+        "stockEntryNumber": "SE00000030"
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  },
+  "shortagesAfter": [],
+  "pass": true
+}

@@ -1,0 +1,21 @@
+{
+  "sourceDrinkCodes": [
+    "AL001",
+    "AL002",
+    "AL003",
+    "AL004"
+  ],
+  "missingDrinkCodes": [],
+  "createdDrinkCodes": [
+    "AL001",
+    "AL002",
+    "AL003",
+    "AL004"
+  ],
+  "erpDrinkCodes": [
+    "AL001",
+    "AL002",
+    "AL003",
+    "AL004"
+  ]
+}

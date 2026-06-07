@@ -1,0 +1,11 @@
+{
+  "workbook": "C:\\Users\\Admin\\Downloads\\PnL FnB (50 đơn).xlsx",
+  "totalOrdersRequested": 2,
+  "totalOrdersCreated": 2,
+  "totalRevenue": 897454.19,
+  "totalVAT": 70254.19,
+  "orderCodes": [
+    "SOO00000217",
+    "SOO00000218"
+  ]
+}

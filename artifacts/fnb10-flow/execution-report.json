@@ -1,0 +1,397 @@
+{
+  "workbook": "C:\\Users\\Admin\\Downloads\\PnL FnB (1).xlsx",
+  "executedAt": "2026-06-04T03:25:01.651Z",
+  "knownIssues": [
+    {
+      "severity": "Medium",
+      "issue": "Custom UOM values persist correctly but do not render on Product/BOM detail pages."
+    }
+  ],
+  "purchasedItems": [
+    {
+      "code": "AL001",
+      "quantity": 7,
+      "unitPrice": 18000
+    },
+    {
+      "code": "AL002",
+      "quantity": 6,
+      "unitPrice": 20000
+    },
+    {
+      "code": "AL003",
+      "quantity": 5,
+      "unitPrice": 24000
+    },
+    {
+      "code": "AL004",
+      "quantity": 4,
+      "unitPrice": 55000
+    },
+    {
+      "code": "BTP00098",
+      "quantity": 43.48,
+      "unitPrice": 65.226
+    }
+  ],
+  "supplierPrices": {
+    "created": [
+      {
+        "code": "AL001",
+        "unit_price": 18000
+      },
+      {
+        "code": "AL002",
+        "unit_price": 20000
+      },
+      {
+        "code": "AL003",
+        "unit_price": 24000
+      },
+      {
+        "code": "AL004",
+        "unit_price": 55000
+      },
+      {
+        "code": "BTP00098",
+        "unit_price": 65.226
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  },
+  "purchaseOrders": [
+    {
+      "purchase_order_number": "POO00000004",
+      "status": "COMPLETED",
+      "lines": [
+        {
+          "code": "AL001",
+          "quantity": 7,
+          "unit_price": 18000
+        },
+        {
+          "code": "AL002",
+          "quantity": 6,
+          "unit_price": 20000
+        },
+        {
+          "code": "AL003",
+          "quantity": 5,
+          "unit_price": 24000
+        },
+        {
+          "code": "AL004",
+          "quantity": 4,
+          "unit_price": 55000
+        },
+        {
+          "code": "BTP00098",
+          "quantity": 43.48,
+          "unit_price": 65.226
+        }
+      ]
+    }
+  ],
+  "manufacturing": [
+    {
+      "code": "BTP00015",
+      "status": "failed",
+      "planned_quantity": 3,
+      "reason": "Stock entry post failed: 400 {\"request_id\": \"4af6d166-3b46-4e08-9e7e-1994adb714c8\", \"error\": \"Bad request\", \"message\": \"Insufficient inventory for 'NL040001' at location 'c8764951-3bad-4772-abe6-58612c34b03a'. Available: 1001.0, Required: 1500.0\"}"
+    },
+    {
+      "code": "BTP00026",
+      "status": "failed",
+      "planned_quantity": 4,
+      "reason": "Stock entry post failed: 400 {\"request_id\": \"ef5fd526-5a35-49eb-b2af-c5a6391cb30b\", \"error\": \"Bad request\", \"message\": \"Insufficient inventory for 'NL070002' at location 'c8764951-3bad-4772-abe6-58612c34b03a'. Available: 84.72, Required: 85.0\"}"
+    },
+    {
+      "code": "BTP00069",
+      "status": "failed",
+      "planned_quantity": 4,
+      "reason": "Stock entry post failed: 400 {\"request_id\": \"30b31239-11dd-4956-987f-b614bd6141da\", \"error\": \"Bad request\", \"message\": \"Insufficient inventory for 'NL080053' at location 'c8764951-3bad-4772-abe6-58612c34b03a'. Available: 184.5, Required: 185.0\"}"
+    },
+    {
+      "code": "BTP00074",
+      "status": "failed",
+      "planned_quantity": 3,
+      "reason": "Stock entry post failed: 400 {\"request_id\": \"39dd6f46-1655-4a8a-8eea-65abcb404a85\", \"error\": \"Bad request\", \"message\": \"Insufficient inventory for 'NL010094' at location 'c8764951-3bad-4772-abe6-58612c34b03a'. Available: 12.0, Required: 39.0\"}"
+    },
+    {
+      "code": "BTP00111",
+      "status": "failed",
+      "planned_quantity": 3,
+      "reason": "Stock entry post failed: 400 {\"request_id\": \"9d243449-cb25-4476-8939-ec0d7377edb0\", \"error\": \"Bad request\", \"message\": \"Insufficient inventory for 'NL070011' at location 'c8764951-3bad-4772-abe6-58612c34b03a'. Available: 357.15, Required: 358.0\"}"
+    },
+    {
+      "code": "BTP00112",
+      "status": "completed",
+      "mo_id": "d9cc7363-add0-451b-bd26-3f74e1304bb9",
+      "number": "MO00000009",
+      "planned_quantity": 3,
+      "unit_production_cost": 4710296,
+      "total_production_cost": 14130888
+    },
+    {
+      "code": "BTP00121",
+      "status": "completed",
+      "mo_id": "06dfeb9b-a744-4655-b9d2-189b57552534",
+      "number": "MO00000010",
+      "planned_quantity": 6,
+      "unit_production_cost": 18150856,
+      "total_production_cost": 108905136
+    },
+    {
+      "code": "SP01001",
+      "status": "failed",
+      "planned_quantity": 3,
+      "reason": "Stock entry post failed: 400 {\"request_id\": \"dee0c881-a64c-4b17-b14a-c8f5b77da450\", \"error\": \"Bad request\", \"message\": \"Insufficient inventory for 'BTP00015' at location 'c8764951-3bad-4772-abe6-58612c34b03a'. Available: 1.0, Required: 1650.0\"}"
+    },
+    {
+      "code": "SP02001",
+      "status": "failed",
+      "planned_quantity": 4,
+      "reason": "Stock entry post failed: 400 {\"request_id\": \"84aa8499-d201-4f87-89ee-baec0aba858b\", \"error\": \"Bad request\", \"message\": \"Insufficient inventory for 'BTP00026' at location 'c8764951-3bad-4772-abe6-58612c34b03a'. Available: -720.0, Required: 720.0\"}"
+    },
+    {
+      "code": "SP02003",
+      "status": "failed",
+      "planned_quantity": 3,
+      "reason": "Stock entry post failed: 400 {\"request_id\": \"61f7feb3-8e21-4d83-b26e-d47d7cb1d516\", \"error\": \"Bad request\", \"message\": \"Insufficient inventory for 'BTP00111' at location 'c8764951-3bad-4772-abe6-58612c34b03a'. Available: -750.0, Required: 750.0\"}"
+    },
+    {
+      "code": "SP08004",
+      "status": "failed",
+      "planned_quantity": 4,
+      "reason": "Stock entry post failed: 400 {\"request_id\": \"0167c972-20cc-4466-b257-8ba9cd29378f\", \"error\": \"Bad request\", \"message\": \"Insufficient inventory for 'BTP00069' at location 'c8764951-3bad-4772-abe6-58612c34b03a'. Available: -200.0, Required: 200.0\"}"
+    },
+    {
+      "code": "SP09006",
+      "status": "failed",
+      "planned_quantity": 3,
+      "reason": "Stock entry post failed: 400 {\"request_id\": \"659c9c43-0543-4008-9b0f-6a2e2d288cc3\", \"error\": \"Bad request\", \"message\": \"Insufficient inventory for 'BTP00112' at location 'c8764951-3bad-4772-abe6-58612c34b03a'. Available: 3.0, Required: 60.0\"}"
+    },
+    {
+      "code": "SP11001",
+      "status": "failed",
+      "planned_quantity": 6,
+      "reason": "Stock entry post failed: 400 {\"request_id\": \"9ac53af5-3ddc-49f8-8020-7215da71b2b5\", \"error\": \"Bad request\", \"message\": \"Insufficient inventory for 'BTP00121' at location 'c8764951-3bad-4772-abe6-58612c34b03a'. Available: 6.0, Required: 6000.0\"}"
+    }
+  ],
+  "inventoryValidation": {
+    "purchased": [
+      {
+        "code": "AL001",
+        "on_hand": 7,
+        "available": 7,
+        "cost": 18000,
+        "min_cost": 18000,
+        "max_cost": 18000
+      },
+      {
+        "code": "AL002",
+        "on_hand": 6,
+        "available": 6,
+        "cost": 20000,
+        "min_cost": 20000,
+        "max_cost": 20000
+      },
+      {
+        "code": "AL003",
+        "on_hand": 5,
+        "available": 5,
+        "cost": 24000,
+        "min_cost": 24000,
+        "max_cost": 24000
+      },
+      {
+        "code": "AL004",
+        "on_hand": 4,
+        "available": 4,
+        "cost": 55000,
+        "min_cost": 55000,
+        "max_cost": 55000
+      },
+      {
+        "code": "BTP00098",
+        "on_hand": 43.48,
+        "available": 43.48,
+        "cost": 65.226,
+        "min_cost": 65.226,
+        "max_cost": 65.226
+      }
+    ],
+    "btp": [
+      {
+        "code": "BTP00015",
+        "on_hand": 1,
+        "available": 1,
+        "cost": 130067288.47435044,
+        "min_cost": null,
+        "max_cost": null
+      },
+      {
+        "code": "BTP00026",
+        "on_hand": 0,
+        "available": -720,
+        "cost": 0,
+        "min_cost": null,
+        "max_cost": null
+      },
+      {
+        "code": "BTP00069",
+        "on_hand": 0,
+        "available": -200,
+        "cost": 0,
+        "min_cost": null,
+        "max_cost": null
+      },
+      {
+        "code": "BTP00074",
+        "on_hand": 0,
+        "available": -270,
+        "cost": 0,
+        "min_cost": null,
+        "max_cost": null
+      },
+      {
+        "code": "BTP00111",
+        "on_hand": 0,
+        "available": -750,
+        "cost": 0,
+        "min_cost": null,
+        "max_cost": null
+      },
+      {
+        "code": "BTP00112",
+        "on_hand": 3,
+        "available": 3,
+        "cost": 4710296,
+        "min_cost": null,
+        "max_cost": null
+      },
+      {
+        "code": "BTP00121",
+        "on_hand": 6,
+        "available": 6,
+        "cost": 18150856,
+        "min_cost": null,
+        "max_cost": null
+      }
+    ],
+    "finished": [
+      {
+        "code": "AL001",
+        "on_hand": 7,
+        "available": 7,
+        "cost": 18000,
+        "min_cost": 18000,
+        "max_cost": 18000
+      },
+      {
+        "code": "AL002",
+        "on_hand": 6,
+        "available": 6,
+        "cost": 20000,
+        "min_cost": 20000,
+        "max_cost": 20000
+      },
+      {
+        "code": "AL003",
+        "on_hand": 5,
+        "available": 5,
+        "cost": 24000,
+        "min_cost": 24000,
+        "max_cost": 24000
+      },
+      {
+        "code": "AL004",
+        "on_hand": 4,
+        "available": 4,
+        "cost": 55000,
+        "min_cost": 55000,
+        "max_cost": 55000
+      }
+    ]
+  },
+  "costValidation": [
+    {
+      "code": "BTP00015",
+      "expected_cost": 137155,
+      "actual_inventory_cost": 130067288.47435044,
+      "delta": 129930133.47435,
+      "status": "MISMATCH"
+    },
+    {
+      "code": "BTP00026",
+      "expected_cost": 30613,
+      "actual_inventory_cost": 0,
+      "delta": -30613,
+      "status": "MISMATCH"
+    },
+    {
+      "code": "BTP00069",
+      "expected_cost": 90625,
+      "actual_inventory_cost": 0,
+      "delta": -90625,
+      "status": "MISMATCH"
+    },
+    {
+      "code": "BTP00074",
+      "expected_cost": 137155,
+      "actual_inventory_cost": 0,
+      "delta": -137155,
+      "status": "MISMATCH"
+    },
+    {
+      "code": "BTP00111",
+      "expected_cost": 27290,
+      "actual_inventory_cost": 0,
+      "delta": -27290,
+      "status": "MISMATCH"
+    },
+    {
+      "code": "BTP00112",
+      "expected_cost": 42000,
+      "actual_inventory_cost": 4710296,
+      "delta": 4668296,
+      "status": "MISMATCH"
+    },
+    {
+      "code": "BTP00121",
+      "expected_cost": 47800,
+      "actual_inventory_cost": 18150856,
+      "delta": 18103056,
+      "status": "MISMATCH"
+    },
+    {
+      "code": "AL001",
+      "expected_cost": 18000,
+      "actual_inventory_cost": 18000,
+      "delta": 0,
+      "status": "MATCH"
+    },
+    {
+      "code": "AL002",
+      "expected_cost": 20000,
+      "actual_inventory_cost": 20000,
+      "delta": 0,
+      "status": "MATCH"
+    },
+    {
+      "code": "AL003",
+      "expected_cost": 24000,
+      "actual_inventory_cost": 24000,
+      "delta": 0,
+      "status": "MATCH"
+    },
+    {
+      "code": "AL004",
+      "expected_cost": 55000,
+      "actual_inventory_cost": 55000,
+      "delta": 0,
+      "status": "MATCH"
+    }
+  ]
+}

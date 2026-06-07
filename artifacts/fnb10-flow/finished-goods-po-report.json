@@ -1,0 +1,112 @@
+{
+  "supplierPrices": {
+    "created": [
+      {
+        "code": "SP01001",
+        "unit_price": 137155
+      },
+      {
+        "code": "SP02001",
+        "unit_price": 30613
+      },
+      {
+        "code": "SP02003",
+        "unit_price": 27290
+      },
+      {
+        "code": "SP08004",
+        "unit_price": 90625
+      },
+      {
+        "code": "SP09006",
+        "unit_price": 42000
+      },
+      {
+        "code": "SP11001",
+        "unit_price": 47800
+      }
+    ],
+    "skipped": [],
+    "failed": []
+  },
+  "po": {
+    "purchase_order_number": "POO00000005",
+    "status": "COMPLETED",
+    "lines": [
+      {
+        "code": "SP01001",
+        "quantity": 3,
+        "unit_price": 137155
+      },
+      {
+        "code": "SP02001",
+        "quantity": 4,
+        "unit_price": 30613
+      },
+      {
+        "code": "SP02003",
+        "quantity": 3,
+        "unit_price": 27290
+      },
+      {
+        "code": "SP08004",
+        "quantity": 4,
+        "unit_price": 90625
+      },
+      {
+        "code": "SP09006",
+        "quantity": 3,
+        "unit_price": 42000
+      },
+      {
+        "code": "SP11001",
+        "quantity": 6,
+        "unit_price": 47800
+      }
+    ]
+  },
+  "inventory": [
+    {
+      "code": "SP01001",
+      "expected_cost": 137155,
+      "on_hand": 0,
+      "available": 0,
+      "actual_cost": 0
+    },
+    {
+      "code": "SP02001",
+      "expected_cost": 30613,
+      "on_hand": 0,
+      "available": 0,
+      "actual_cost": 0
+    },
+    {
+      "code": "SP02003",
+      "expected_cost": 27290,
+      "on_hand": 0,
+      "available": 0,
+      "actual_cost": 0
+    },
+    {
+      "code": "SP08004",
+      "expected_cost": 90625,
+      "on_hand": 0,
+      "available": 0,
+      "actual_cost": 0
+    },
+    {
+      "code": "SP09006",
+      "expected_cost": 42000,
+      "on_hand": 0,
+      "available": 0,
+      "actual_cost": 0
+    },
+    {
+      "code": "SP11001",
+      "expected_cost": 47800,
+      "on_hand": 0,
+      "available": 0,
+      "actual_cost": 0
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+All branches
+CRM
+Product
+Order
+Purchase Order
+F&B
+POS
+Inventory
+Manufactory
+Customers
+Financial
+Approval
+Toggle Sidebar
+Sales POS
+Shift List
+F
+POS Shifts
+Track open and closed cashier shifts, cash counts, and reconciliation
+Open shift
+Refresh
+Status
+Terminal
+Clear
+	
+Opened at
+	
+Terminal
+	
+Staff
+	
+Starting cash
+	
+Expected cash
+	
+Actual cash
+	
+Difference
+	
+Status
+	
+Closed at
+	
+
+
+
+No data
+
+No data found.
+
+Rows per page
+20
+Previous
+1
+Next

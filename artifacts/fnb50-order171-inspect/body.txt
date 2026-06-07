@@ -1,0 +1,52 @@
+F&B POS
+POS
+Bàn
+Đơn hàng
+Bếp
+Khách hàng
+Đặt bàn
+Báo cáo
+Cài đặt
+Tải lại trang
+Thông báo
+Đăng xuất
+Lịch sử đơn
+#SOO00000171
+Mang đi
+
+1m
+
+Nháp
+Chưa thanh toán
+Hủy đơn
+
+Xác nhận đơn trước khi gửi bếp
+
+Danh sách món
+Thêm món
+Sửa
+1.0×
+Chả Cá Chiên
+177.367 đ
+VAT 8% · 14.189 đ
+191.556 đ
+1.0×
+Chả Cá Chiên
+177.367 đ
+VAT 8% · 14.189 đ
+191.556 đ
+1.0×
+Soju Jinro
+94.133 đ
+VAT 10% · 9.413 đ
+103.547 đ
+1.0×
+Soju Jinro
+94.133 đ
+VAT 10% · 9.413 đ
+103.547 đ
+Giảm đơn hàng
+-5.000 đ
+Tổng cộng
+590.205 đ
+Xác nhận đơn

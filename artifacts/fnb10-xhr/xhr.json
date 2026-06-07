@@ -1,0 +1,1244 @@
+[
+  {
+    "url": "https://app.onexeos.com/cdn-cgi/rum?",
+    "status": 204,
+    "method": "POST",
+    "type": "xhr"
+  },
+  {
+    "url": "https://platform-apis.onexeos.com/auth/login",
+    "status": 200,
+    "method": "POST",
+    "type": "xhr"
+  },
+  {
+    "url": "https://platform-apis.onexeos.com/auth/user_info?access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkMzMzN2I0OC1hZDllLTQ3NDMtYjhiZi1kNzRiYzM1M2QxMjkiLCJ0eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzgwNTEzMTIwLCJpYXQiOjE3ODA1MDk1MjAsImlzcyI6Im9wdGl3YXJlaG91c2UiLCJhdWQiOiJvcHRpd2FyZWhvdXNlLWFwaSIsImp0aSI6IjhlNTNjYmY2LWY0NzktNGE3NS04ZWZlLWQxNTFmYjM1NDk2ZiIsImNvZ25pdG86dXNlcm5hbWUiOiJGTkJfMTAiLCJlbWFpbCI6Im5nYW5oYW5ndXllbmRhbmcrMTIxNUBnbWFpbC5jb20iLCJjdXN0b206Y29tcGFueV9pZCI6ImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYSIsImNvZ25pdG86Z3JvdXBzIjpbImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1DdXN0b21lciIsImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1Vc2VyIiwiZjkyODdlYjMtYTRmZC00MmJiLTlkZmUtZjg4YmU1NzZjMTJhLUFkbWluIl0sImN1c3RvbTpyb2xlIjoiQWRtaW4iLCJjdXN0b206aXNfaW5pdCI6IkRPTkUiLCJjdXN0b206b25ib2FyZGluZyI6IkNPTVBMRVRFRCJ9.Bl4BdT6csk0dDupoIG8qjNbO4lt5qVSeWXbmpy9evz8&token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkMzMzN2I0OC1hZDllLTQ3NDMtYjhiZi1kNzRiYzM1M2QxMjkiLCJ0eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzgwNTEzMTIwLCJpYXQiOjE3ODA1MDk1MjAsImlzcyI6Im9wdGl3YXJlaG91c2UiLCJhdWQiOiJvcHRpd2FyZWhvdXNlLWFwaSIsImp0aSI6IjhlNTNjYmY2LWY0NzktNGE3NS04ZWZlLWQxNTFmYjM1NDk2ZiIsImNvZ25pdG86dXNlcm5hbWUiOiJGTkJfMTAiLCJlbWFpbCI6Im5nYW5oYW5ndXllbmRhbmcrMTIxNUBnbWFpbC5jb20iLCJjdXN0b206Y29tcGFueV9pZCI6ImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYSIsImNvZ25pdG86Z3JvdXBzIjpbImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1DdXN0b21lciIsImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1Vc2VyIiwiZjkyODdlYjMtYTRmZC00MmJiLTlkZmUtZjg4YmU1NzZjMTJhLUFkbWluIl0sImN1c3RvbTpyb2xlIjoiQWRtaW4iLCJjdXN0b206aXNfaW5pdCI6IkRPTkUiLCJjdXN0b206b25ib2FyZGluZyI6IkNPTVBMRVRFRCJ9.Bl4BdT6csk0dDupoIG8qjNbO4lt5qVSeWXbmpy9evz8&username=FNB_10",
+    "status": 200,
+    "method": "GET",
+    "type": "xhr"
+  },
+  {
+    "url": "https://app.onexeos.com/?_rsc=tbe6m",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://platform-apis.onexeos.com/user/v2/role/permissions?access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkMzMzN2I0OC1hZDllLTQ3NDMtYjhiZi1kNzRiYzM1M2QxMjkiLCJ0eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzgwNTEzMTIwLCJpYXQiOjE3ODA1MDk1MjAsImlzcyI6Im9wdGl3YXJlaG91c2UiLCJhdWQiOiJvcHRpd2FyZWhvdXNlLWFwaSIsImp0aSI6IjhlNTNjYmY2LWY0NzktNGE3NS04ZWZlLWQxNTFmYjM1NDk2ZiIsImNvZ25pdG86dXNlcm5hbWUiOiJGTkJfMTAiLCJlbWFpbCI6Im5nYW5oYW5ndXllbmRhbmcrMTIxNUBnbWFpbC5jb20iLCJjdXN0b206Y29tcGFueV9pZCI6ImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYSIsImNvZ25pdG86Z3JvdXBzIjpbImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1DdXN0b21lciIsImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1Vc2VyIiwiZjkyODdlYjMtYTRmZC00MmJiLTlkZmUtZjg4YmU1NzZjMTJhLUFkbWluIl0sImN1c3RvbTpyb2xlIjoiQWRtaW4iLCJjdXN0b206aXNfaW5pdCI6IkRPTkUiLCJjdXN0b206b25ib2FyZGluZyI6IkNPTVBMRVRFRCJ9.Bl4BdT6csk0dDupoIG8qjNbO4lt5qVSeWXbmpy9evz8",
+    "status": 200,
+    "method": "GET",
+    "type": "xhr"
+  },
+  {
+    "url": "https://platform-apis.onexeos.com/version/get_version?access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkMzMzN2I0OC1hZDllLTQ3NDMtYjhiZi1kNzRiYzM1M2QxMjkiLCJ0eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzgwNTEzMTIwLCJpYXQiOjE3ODA1MDk1MjAsImlzcyI6Im9wdGl3YXJlaG91c2UiLCJhdWQiOiJvcHRpd2FyZWhvdXNlLWFwaSIsImp0aSI6IjhlNTNjYmY2LWY0NzktNGE3NS04ZWZlLWQxNTFmYjM1NDk2ZiIsImNvZ25pdG86dXNlcm5hbWUiOiJGTkJfMTAiLCJlbWFpbCI6Im5nYW5oYW5ndXllbmRhbmcrMTIxNUBnbWFpbC5jb20iLCJjdXN0b206Y29tcGFueV9pZCI6ImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYSIsImNvZ25pdG86Z3JvdXBzIjpbImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1DdXN0b21lciIsImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1Vc2VyIiwiZjkyODdlYjMtYTRmZC00MmJiLTlkZmUtZjg4YmU1NzZjMTJhLUFkbWluIl0sImN1c3RvbTpyb2xlIjoiQWRtaW4iLCJjdXN0b206aXNfaW5pdCI6IkRPTkUiLCJjdXN0b206b25ib2FyZGluZyI6IkNPTVBMRVRFRCJ9.Bl4BdT6csk0dDupoIG8qjNbO4lt5qVSeWXbmpy9evz8",
+    "status": 200,
+    "method": "GET",
+    "type": "xhr"
+  },
+  {
+    "url": "https://platform-apis.onexeos.com/settings/user-settings?access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkMzMzN2I0OC1hZDllLTQ3NDMtYjhiZi1kNzRiYzM1M2QxMjkiLCJ0eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzgwNTEzMTIwLCJpYXQiOjE3ODA1MDk1MjAsImlzcyI6Im9wdGl3YXJlaG91c2UiLCJhdWQiOiJvcHRpd2FyZWhvdXNlLWFwaSIsImp0aSI6IjhlNTNjYmY2LWY0NzktNGE3NS04ZWZlLWQxNTFmYjM1NDk2ZiIsImNvZ25pdG86dXNlcm5hbWUiOiJGTkJfMTAiLCJlbWFpbCI6Im5nYW5oYW5ndXllbmRhbmcrMTIxNUBnbWFpbC5jb20iLCJjdXN0b206Y29tcGFueV9pZCI6ImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYSIsImNvZ25pdG86Z3JvdXBzIjpbImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1DdXN0b21lciIsImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1Vc2VyIiwiZjkyODdlYjMtYTRmZC00MmJiLTlkZmUtZjg4YmU1NzZjMTJhLUFkbWluIl0sImN1c3RvbTpyb2xlIjoiQWRtaW4iLCJjdXN0b206aXNfaW5pdCI6IkRPTkUiLCJjdXN0b206b25ib2FyZGluZyI6IkNPTVBMRVRFRCJ9.Bl4BdT6csk0dDupoIG8qjNbO4lt5qVSeWXbmpy9evz8",
+    "status": 200,
+    "method": "GET",
+    "type": "xhr"
+  },
+  {
+    "url": "https://platform-apis.onexeos.com/crm/current/subscriptions?access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkMzMzN2I0OC1hZDllLTQ3NDMtYjhiZi1kNzRiYzM1M2QxMjkiLCJ0eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzgwNTEzMTIwLCJpYXQiOjE3ODA1MDk1MjAsImlzcyI6Im9wdGl3YXJlaG91c2UiLCJhdWQiOiJvcHRpd2FyZWhvdXNlLWFwaSIsImp0aSI6IjhlNTNjYmY2LWY0NzktNGE3NS04ZWZlLWQxNTFmYjM1NDk2ZiIsImNvZ25pdG86dXNlcm5hbWUiOiJGTkJfMTAiLCJlbWFpbCI6Im5nYW5oYW5ndXllbmRhbmcrMTIxNUBnbWFpbC5jb20iLCJjdXN0b206Y29tcGFueV9pZCI6ImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYSIsImNvZ25pdG86Z3JvdXBzIjpbImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1DdXN0b21lciIsImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1Vc2VyIiwiZjkyODdlYjMtYTRmZC00MmJiLTlkZmUtZjg4YmU1NzZjMTJhLUFkbWluIl0sImN1c3RvbTpyb2xlIjoiQWRtaW4iLCJjdXN0b206aXNfaW5pdCI6IkRPTkUiLCJjdXN0b206b25ib2FyZGluZyI6IkNPTVBMRVRFRCJ9.Bl4BdT6csk0dDupoIG8qjNbO4lt5qVSeWXbmpy9evz8",
+    "status": 200,
+    "method": "GET",
+    "type": "xhr"
+  },
+  {
+    "url": "https://app.onexeos.com/erp-dashboard?_rsc=1iwkq",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://platform-apis.onexeos.com/import/imports?page=1&limit=50&sort_last_progress_at=desc&mine=true&status=PROCESSING,UNDOING&access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkMzMzN2I0OC1hZDllLTQ3NDMtYjhiZi1kNzRiYzM1M2QxMjkiLCJ0eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzgwNTEzMTIwLCJpYXQiOjE3ODA1MDk1MjAsImlzcyI6Im9wdGl3YXJlaG91c2UiLCJhdWQiOiJvcHRpd2FyZWhvdXNlLWFwaSIsImp0aSI6IjhlNTNjYmY2LWY0NzktNGE3NS04ZWZlLWQxNTFmYjM1NDk2ZiIsImNvZ25pdG86dXNlcm5hbWUiOiJGTkJfMTAiLCJlbWFpbCI6Im5nYW5oYW5ndXllbmRhbmcrMTIxNUBnbWFpbC5jb20iLCJjdXN0b206Y29tcGFueV9pZCI6ImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYSIsImNvZ25pdG86Z3JvdXBzIjpbImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1DdXN0b21lciIsImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1Vc2VyIiwiZjkyODdlYjMtYTRmZC00MmJiLTlkZmUtZjg4YmU1NzZjMTJhLUFkbWluIl0sImN1c3RvbTpyb2xlIjoiQWRtaW4iLCJjdXN0b206aXNfaW5pdCI6IkRPTkUiLCJjdXN0b206b25ib2FyZGluZyI6IkNPTVBMRVRFRCJ9.Bl4BdT6csk0dDupoIG8qjNbO4lt5qVSeWXbmpy9evz8",
+    "status": 200,
+    "method": "GET",
+    "type": "xhr"
+  },
+  {
+    "url": "https://platform-apis.onexeos.com/inventory/locations?limit=1000&sort_updated_at=desc&page=0&access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkMzMzN2I0OC1hZDllLTQ3NDMtYjhiZi1kNzRiYzM1M2QxMjkiLCJ0eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzgwNTEzMTIwLCJpYXQiOjE3ODA1MDk1MjAsImlzcyI6Im9wdGl3YXJlaG91c2UiLCJhdWQiOiJvcHRpd2FyZWhvdXNlLWFwaSIsImp0aSI6IjhlNTNjYmY2LWY0NzktNGE3NS04ZWZlLWQxNTFmYjM1NDk2ZiIsImNvZ25pdG86dXNlcm5hbWUiOiJGTkJfMTAiLCJlbWFpbCI6Im5nYW5oYW5ndXllbmRhbmcrMTIxNUBnbWFpbC5jb20iLCJjdXN0b206Y29tcGFueV9pZCI6ImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYSIsImNvZ25pdG86Z3JvdXBzIjpbImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1DdXN0b21lciIsImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1Vc2VyIiwiZjkyODdlYjMtYTRmZC00MmJiLTlkZmUtZjg4YmU1NzZjMTJhLUFkbWluIl0sImN1c3RvbTpyb2xlIjoiQWRtaW4iLCJjdXN0b206aXNfaW5pdCI6IkRPTkUiLCJjdXN0b206b25ib2FyZGluZyI6IkNPTVBMRVRFRCJ9.Bl4BdT6csk0dDupoIG8qjNbO4lt5qVSeWXbmpy9evz8",
+    "status": 200,
+    "method": "GET",
+    "type": "xhr"
+  },
+  {
+    "url": "https://platform-apis.onexeos.com/notification/notifications/list_by_user_id?page=0&sort_created_at=desc&unread=true&limit=20&access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkMzMzN2I0OC1hZDllLTQ3NDMtYjhiZi1kNzRiYzM1M2QxMjkiLCJ0eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzgwNTEzMTIwLCJpYXQiOjE3ODA1MDk1MjAsImlzcyI6Im9wdGl3YXJlaG91c2UiLCJhdWQiOiJvcHRpd2FyZWhvdXNlLWFwaSIsImp0aSI6IjhlNTNjYmY2LWY0NzktNGE3NS04ZWZlLWQxNTFmYjM1NDk2ZiIsImNvZ25pdG86dXNlcm5hbWUiOiJGTkJfMTAiLCJlbWFpbCI6Im5nYW5oYW5ndXllbmRhbmcrMTIxNUBnbWFpbC5jb20iLCJjdXN0b206Y29tcGFueV9pZCI6ImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYSIsImNvZ25pdG86Z3JvdXBzIjpbImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1DdXN0b21lciIsImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1Vc2VyIiwiZjkyODdlYjMtYTRmZC00MmJiLTlkZmUtZjg4YmU1NzZjMTJhLUFkbWluIl0sImN1c3RvbTpyb2xlIjoiQWRtaW4iLCJjdXN0b206aXNfaW5pdCI6IkRPTkUiLCJjdXN0b206b25ib2FyZGluZyI6IkNPTVBMRVRFRCJ9.Bl4BdT6csk0dDupoIG8qjNbO4lt5qVSeWXbmpy9evz8",
+    "status": 200,
+    "method": "GET",
+    "type": "xhr"
+  },
+  {
+    "url": "https://platform-apis.onexeos.com/notification/notifications/list_by_user_id?page=0&sort_created_at=desc&limit=20&access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkMzMzN2I0OC1hZDllLTQ3NDMtYjhiZi1kNzRiYzM1M2QxMjkiLCJ0eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzgwNTEzMTIwLCJpYXQiOjE3ODA1MDk1MjAsImlzcyI6Im9wdGl3YXJlaG91c2UiLCJhdWQiOiJvcHRpd2FyZWhvdXNlLWFwaSIsImp0aSI6IjhlNTNjYmY2LWY0NzktNGE3NS04ZWZlLWQxNTFmYjM1NDk2ZiIsImNvZ25pdG86dXNlcm5hbWUiOiJGTkJfMTAiLCJlbWFpbCI6Im5nYW5oYW5ndXllbmRhbmcrMTIxNUBnbWFpbC5jb20iLCJjdXN0b206Y29tcGFueV9pZCI6ImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYSIsImNvZ25pdG86Z3JvdXBzIjpbImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1DdXN0b21lciIsImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1Vc2VyIiwiZjkyODdlYjMtYTRmZC00MmJiLTlkZmUtZjg4YmU1NzZjMTJhLUFkbWluIl0sImN1c3RvbTpyb2xlIjoiQWRtaW4iLCJjdXN0b206aXNfaW5pdCI6IkRPTkUiLCJjdXN0b206b25ib2FyZGluZyI6IkNPTVBMRVRFRCJ9.Bl4BdT6csk0dDupoIG8qjNbO4lt5qVSeWXbmpy9evz8",
+    "status": 200,
+    "method": "GET",
+    "type": "xhr"
+  },
+  {
+    "url": "https://platform-apis.onexeos.com/notification/notifications/list_by_user_id?page=0&sort_created_at=desc&type=REQUEST&unread=true&limit=20&access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkMzMzN2I0OC1hZDllLTQ3NDMtYjhiZi1kNzRiYzM1M2QxMjkiLCJ0eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzgwNTEzMTIwLCJpYXQiOjE3ODA1MDk1MjAsImlzcyI6Im9wdGl3YXJlaG91c2UiLCJhdWQiOiJvcHRpd2FyZWhvdXNlLWFwaSIsImp0aSI6IjhlNTNjYmY2LWY0NzktNGE3NS04ZWZlLWQxNTFmYjM1NDk2ZiIsImNvZ25pdG86dXNlcm5hbWUiOiJGTkJfMTAiLCJlbWFpbCI6Im5nYW5oYW5ndXllbmRhbmcrMTIxNUBnbWFpbC5jb20iLCJjdXN0b206Y29tcGFueV9pZCI6ImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYSIsImNvZ25pdG86Z3JvdXBzIjpbImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1DdXN0b21lciIsImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1Vc2VyIiwiZjkyODdlYjMtYTRmZC00MmJiLTlkZmUtZjg4YmU1NzZjMTJhLUFkbWluIl0sImN1c3RvbTpyb2xlIjoiQWRtaW4iLCJjdXN0b206aXNfaW5pdCI6IkRPTkUiLCJjdXN0b206b25ib2FyZGluZyI6IkNPTVBMRVRFRCJ9.Bl4BdT6csk0dDupoIG8qjNbO4lt5qVSeWXbmpy9evz8",
+    "status": 200,
+    "method": "GET",
+    "type": "xhr"
+  },
+  {
+    "url": "https://app.onexeos.com/activities?_rsc=fiqag",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/products?_rsc=fiqag",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/pipelines?_rsc=fiqag",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/variants?_rsc=fiqag",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/brands?_rsc=fiqag",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/purchase-orders?_rsc=fiqag",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/suppliers?_rsc=fiqag",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/orders?_rsc=fiqag",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/categories?_rsc=fiqag",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/floor-plans?_rsc=fiqag",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://platform-apis.onexeos.com/product/categories?limit=20&page=0&access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkMzMzN2I0OC1hZDllLTQ3NDMtYjhiZi1kNzRiYzM1M2QxMjkiLCJ0eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzgwNTEzMTIwLCJpYXQiOjE3ODA1MDk1MjAsImlzcyI6Im9wdGl3YXJlaG91c2UiLCJhdWQiOiJvcHRpd2FyZWhvdXNlLWFwaSIsImp0aSI6IjhlNTNjYmY2LWY0NzktNGE3NS04ZWZlLWQxNTFmYjM1NDk2ZiIsImNvZ25pdG86dXNlcm5hbWUiOiJGTkJfMTAiLCJlbWFpbCI6Im5nYW5oYW5ndXllbmRhbmcrMTIxNUBnbWFpbC5jb20iLCJjdXN0b206Y29tcGFueV9pZCI6ImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYSIsImNvZ25pdG86Z3JvdXBzIjpbImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1DdXN0b21lciIsImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1Vc2VyIiwiZjkyODdlYjMtYTRmZC00MmJiLTlkZmUtZjg4YmU1NzZjMTJhLUFkbWluIl0sImN1c3RvbTpyb2xlIjoiQWRtaW4iLCJjdXN0b206aXNfaW5pdCI6IkRPTkUiLCJjdXN0b206b25ib2FyZGluZyI6IkNPTVBMRVRFRCJ9.Bl4BdT6csk0dDupoIG8qjNbO4lt5qVSeWXbmpy9evz8",
+    "status": 200,
+    "method": "GET",
+    "type": "xhr"
+  },
+  {
+    "url": "https://platform-apis.onexeos.com/order/orders?page=0&limit=5&sort_updated_at=desc&access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkMzMzN2I0OC1hZDllLTQ3NDMtYjhiZi1kNzRiYzM1M2QxMjkiLCJ0eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzgwNTEzMTIwLCJpYXQiOjE3ODA1MDk1MjAsImlzcyI6Im9wdGl3YXJlaG91c2UiLCJhdWQiOiJvcHRpd2FyZWhvdXNlLWFwaSIsImp0aSI6IjhlNTNjYmY2LWY0NzktNGE3NS04ZWZlLWQxNTFmYjM1NDk2ZiIsImNvZ25pdG86dXNlcm5hbWUiOiJGTkJfMTAiLCJlbWFpbCI6Im5nYW5oYW5ndXllbmRhbmcrMTIxNUBnbWFpbC5jb20iLCJjdXN0b206Y29tcGFueV9pZCI6ImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYSIsImNvZ25pdG86Z3JvdXBzIjpbImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1DdXN0b21lciIsImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1Vc2VyIiwiZjkyODdlYjMtYTRmZC00MmJiLTlkZmUtZjg4YmU1NzZjMTJhLUFkbWluIl0sImN1c3RvbTpyb2xlIjoiQWRtaW4iLCJjdXN0b206aXNfaW5pdCI6IkRPTkUiLCJjdXN0b206b25ib2FyZGluZyI6IkNPTVBMRVRFRCJ9.Bl4BdT6csk0dDupoIG8qjNbO4lt5qVSeWXbmpy9evz8",
+    "status": 200,
+    "method": "GET",
+    "type": "xhr"
+  },
+  {
+    "url": "https://platform-apis.onexeos.com/report/dashboard/best_selling_products?access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkMzMzN2I0OC1hZDllLTQ3NDMtYjhiZi1kNzRiYzM1M2QxMjkiLCJ0eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzgwNTEzMTIwLCJpYXQiOjE3ODA1MDk1MjAsImlzcyI6Im9wdGl3YXJlaG91c2UiLCJhdWQiOiJvcHRpd2FyZWhvdXNlLWFwaSIsImp0aSI6IjhlNTNjYmY2LWY0NzktNGE3NS04ZWZlLWQxNTFmYjM1NDk2ZiIsImNvZ25pdG86dXNlcm5hbWUiOiJGTkJfMTAiLCJlbWFpbCI6Im5nYW5oYW5ndXllbmRhbmcrMTIxNUBnbWFpbC5jb20iLCJjdXN0b206Y29tcGFueV9pZCI6ImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYSIsImNvZ25pdG86Z3JvdXBzIjpbImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1DdXN0b21lciIsImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1Vc2VyIiwiZjkyODdlYjMtYTRmZC00MmJiLTlkZmUtZjg4YmU1NzZjMTJhLUFkbWluIl0sImN1c3RvbTpyb2xlIjoiQWRtaW4iLCJjdXN0b206aXNfaW5pdCI6IkRPTkUiLCJjdXN0b206b25ib2FyZGluZyI6IkNPTVBMRVRFRCJ9.Bl4BdT6csk0dDupoIG8qjNbO4lt5qVSeWXbmpy9evz8",
+    "status": 200,
+    "method": "POST",
+    "type": "xhr"
+  },
+  {
+    "url": "https://platform-apis.onexeos.com/inventory/locations?limit=20&page=0&access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkMzMzN2I0OC1hZDllLTQ3NDMtYjhiZi1kNzRiYzM1M2QxMjkiLCJ0eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzgwNTEzMTIwLCJpYXQiOjE3ODA1MDk1MjAsImlzcyI6Im9wdGl3YXJlaG91c2UiLCJhdWQiOiJvcHRpd2FyZWhvdXNlLWFwaSIsImp0aSI6IjhlNTNjYmY2LWY0NzktNGE3NS04ZWZlLWQxNTFmYjM1NDk2ZiIsImNvZ25pdG86dXNlcm5hbWUiOiJGTkJfMTAiLCJlbWFpbCI6Im5nYW5oYW5ndXllbmRhbmcrMTIxNUBnbWFpbC5jb20iLCJjdXN0b206Y29tcGFueV9pZCI6ImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYSIsImNvZ25pdG86Z3JvdXBzIjpbImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1DdXN0b21lciIsImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1Vc2VyIiwiZjkyODdlYjMtYTRmZC00MmJiLTlkZmUtZjg4YmU1NzZjMTJhLUFkbWluIl0sImN1c3RvbTpyb2xlIjoiQWRtaW4iLCJjdXN0b206aXNfaW5pdCI6IkRPTkUiLCJjdXN0b206b25ib2FyZGluZyI6IkNPTVBMRVRFRCJ9.Bl4BdT6csk0dDupoIG8qjNbO4lt5qVSeWXbmpy9evz8",
+    "status": 200,
+    "method": "GET",
+    "type": "xhr"
+  },
+  {
+    "url": "https://platform-apis.onexeos.com/report/dashboard/order_summary?access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkMzMzN2I0OC1hZDllLTQ3NDMtYjhiZi1kNzRiYzM1M2QxMjkiLCJ0eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzgwNTEzMTIwLCJpYXQiOjE3ODA1MDk1MjAsImlzcyI6Im9wdGl3YXJlaG91c2UiLCJhdWQiOiJvcHRpd2FyZWhvdXNlLWFwaSIsImp0aSI6IjhlNTNjYmY2LWY0NzktNGE3NS04ZWZlLWQxNTFmYjM1NDk2ZiIsImNvZ25pdG86dXNlcm5hbWUiOiJGTkJfMTAiLCJlbWFpbCI6Im5nYW5oYW5ndXllbmRhbmcrMTIxNUBnbWFpbC5jb20iLCJjdXN0b206Y29tcGFueV9pZCI6ImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYSIsImNvZ25pdG86Z3JvdXBzIjpbImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1DdXN0b21lciIsImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1Vc2VyIiwiZjkyODdlYjMtYTRmZC00MmJiLTlkZmUtZjg4YmU1NzZjMTJhLUFkbWluIl0sImN1c3RvbTpyb2xlIjoiQWRtaW4iLCJjdXN0b206aXNfaW5pdCI6IkRPTkUiLCJjdXN0b206b25ib2FyZGluZyI6IkNPTVBMRVRFRCJ9.Bl4BdT6csk0dDupoIG8qjNbO4lt5qVSeWXbmpy9evz8",
+    "status": 200,
+    "method": "POST",
+    "type": "xhr"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/tables?_rsc=fiqag",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/kds-stations?_rsc=fiqag",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/modifier-groups?_rsc=fiqag",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://platform-apis.onexeos.com/report/dashboard/revenue_target_histogram?access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkMzMzN2I0OC1hZDllLTQ3NDMtYjhiZi1kNzRiYzM1M2QxMjkiLCJ0eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzgwNTEzMTIwLCJpYXQiOjE3ODA1MDk1MjAsImlzcyI6Im9wdGl3YXJlaG91c2UiLCJhdWQiOiJvcHRpd2FyZWhvdXNlLWFwaSIsImp0aSI6IjhlNTNjYmY2LWY0NzktNGE3NS04ZWZlLWQxNTFmYjM1NDk2ZiIsImNvZ25pdG86dXNlcm5hbWUiOiJGTkJfMTAiLCJlbWFpbCI6Im5nYW5oYW5ndXllbmRhbmcrMTIxNUBnbWFpbC5jb20iLCJjdXN0b206Y29tcGFueV9pZCI6ImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYSIsImNvZ25pdG86Z3JvdXBzIjpbImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1DdXN0b21lciIsImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1Vc2VyIiwiZjkyODdlYjMtYTRmZC00MmJiLTlkZmUtZjg4YmU1NzZjMTJhLUFkbWluIl0sImN1c3RvbTpyb2xlIjoiQWRtaW4iLCJjdXN0b206aXNfaW5pdCI6IkRPTkUiLCJjdXN0b206b25ib2FyZGluZyI6IkNPTVBMRVRFRCJ9.Bl4BdT6csk0dDupoIG8qjNbO4lt5qVSeWXbmpy9evz8",
+    "status": 200,
+    "method": "POST",
+    "type": "xhr"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/reservations?_rsc=fiqag",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://platform-apis.onexeos.com/hr-employee/employees?limit=30&query=&sort_updated_at=desc&access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkMzMzN2I0OC1hZDllLTQ3NDMtYjhiZi1kNzRiYzM1M2QxMjkiLCJ0eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzgwNTEzMTIwLCJpYXQiOjE3ODA1MDk1MjAsImlzcyI6Im9wdGl3YXJlaG91c2UiLCJhdWQiOiJvcHRpd2FyZWhvdXNlLWFwaSIsImp0aSI6IjhlNTNjYmY2LWY0NzktNGE3NS04ZWZlLWQxNTFmYjM1NDk2ZiIsImNvZ25pdG86dXNlcm5hbWUiOiJGTkJfMTAiLCJlbWFpbCI6Im5nYW5oYW5ndXllbmRhbmcrMTIxNUBnbWFpbC5jb20iLCJjdXN0b206Y29tcGFueV9pZCI6ImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYSIsImNvZ25pdG86Z3JvdXBzIjpbImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1DdXN0b21lciIsImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1Vc2VyIiwiZjkyODdlYjMtYTRmZC00MmJiLTlkZmUtZjg4YmU1NzZjMTJhLUFkbWluIl0sImN1c3RvbTpyb2xlIjoiQWRtaW4iLCJjdXN0b206aXNfaW5pdCI6IkRPTkUiLCJjdXN0b206b25ib2FyZGluZyI6IkNPTVBMRVRFRCJ9.Bl4BdT6csk0dDupoIG8qjNbO4lt5qVSeWXbmpy9evz8",
+    "status": 200,
+    "method": "GET",
+    "type": "xhr"
+  },
+  {
+    "url": "https://platform-apis.onexeos.com/report/dashboard/revenue_by_location?access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkMzMzN2I0OC1hZDllLTQ3NDMtYjhiZi1kNzRiYzM1M2QxMjkiLCJ0eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzgwNTEzMTIwLCJpYXQiOjE3ODA1MDk1MjAsImlzcyI6Im9wdGl3YXJlaG91c2UiLCJhdWQiOiJvcHRpd2FyZWhvdXNlLWFwaSIsImp0aSI6IjhlNTNjYmY2LWY0NzktNGE3NS04ZWZlLWQxNTFmYjM1NDk2ZiIsImNvZ25pdG86dXNlcm5hbWUiOiJGTkJfMTAiLCJlbWFpbCI6Im5nYW5oYW5ndXllbmRhbmcrMTIxNUBnbWFpbC5jb20iLCJjdXN0b206Y29tcGFueV9pZCI6ImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYSIsImNvZ25pdG86Z3JvdXBzIjpbImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1DdXN0b21lciIsImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1Vc2VyIiwiZjkyODdlYjMtYTRmZC00MmJiLTlkZmUtZjg4YmU1NzZjMTJhLUFkbWluIl0sImN1c3RvbTpyb2xlIjoiQWRtaW4iLCJjdXN0b206aXNfaW5pdCI6IkRPTkUiLCJjdXN0b206b25ib2FyZGluZyI6IkNPTVBMRVRFRCJ9.Bl4BdT6csk0dDupoIG8qjNbO4lt5qVSeWXbmpy9evz8",
+    "status": 200,
+    "method": "POST",
+    "type": "xhr"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/kds-config?_rsc=fiqag",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://platform-apis.onexeos.com/report/dashboard/revenue_category_histogram?access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkMzMzN2I0OC1hZDllLTQ3NDMtYjhiZi1kNzRiYzM1M2QxMjkiLCJ0eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzgwNTEzMTIwLCJpYXQiOjE3ODA1MDk1MjAsImlzcyI6Im9wdGl3YXJlaG91c2UiLCJhdWQiOiJvcHRpd2FyZWhvdXNlLWFwaSIsImp0aSI6IjhlNTNjYmY2LWY0NzktNGE3NS04ZWZlLWQxNTFmYjM1NDk2ZiIsImNvZ25pdG86dXNlcm5hbWUiOiJGTkJfMTAiLCJlbWFpbCI6Im5nYW5oYW5ndXllbmRhbmcrMTIxNUBnbWFpbC5jb20iLCJjdXN0b206Y29tcGFueV9pZCI6ImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYSIsImNvZ25pdG86Z3JvdXBzIjpbImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1DdXN0b21lciIsImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1Vc2VyIiwiZjkyODdlYjMtYTRmZC00MmJiLTlkZmUtZjg4YmU1NzZjMTJhLUFkbWluIl0sImN1c3RvbTpyb2xlIjoiQWRtaW4iLCJjdXN0b206aXNfaW5pdCI6IkRPTkUiLCJjdXN0b206b25ib2FyZGluZyI6IkNPTVBMRVRFRCJ9.Bl4BdT6csk0dDupoIG8qjNbO4lt5qVSeWXbmpy9evz8",
+    "status": 200,
+    "method": "POST",
+    "type": "xhr"
+  },
+  {
+    "url": "https://app.onexeos.com/pos/shifts?_rsc=fiqag",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/pos/terminals?_rsc=fiqag",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/locations?_rsc=fiqag",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/stock-adjustments?_rsc=fiqag",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/inventory-items?_rsc=fiqag",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/stock-relocates?_rsc=fiqag",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/erp-dashboard?_rsc=18skk",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/pipelines?_rsc=18skk",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/activities?_rsc=18skk",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/variants?_rsc=18skk",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/products?_rsc=18skk",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/brands?_rsc=18skk",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/categories?_rsc=18skk",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://platform-apis.onexeos.com/product/products?page=0&limit=20&sort_updated_at=desc&publish=true&access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkMzMzN2I0OC1hZDllLTQ3NDMtYjhiZi1kNzRiYzM1M2QxMjkiLCJ0eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzgwNTEzMTIwLCJpYXQiOjE3ODA1MDk1MjAsImlzcyI6Im9wdGl3YXJlaG91c2UiLCJhdWQiOiJvcHRpd2FyZWhvdXNlLWFwaSIsImp0aSI6IjhlNTNjYmY2LWY0NzktNGE3NS04ZWZlLWQxNTFmYjM1NDk2ZiIsImNvZ25pdG86dXNlcm5hbWUiOiJGTkJfMTAiLCJlbWFpbCI6Im5nYW5oYW5ndXllbmRhbmcrMTIxNUBnbWFpbC5jb20iLCJjdXN0b206Y29tcGFueV9pZCI6ImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYSIsImNvZ25pdG86Z3JvdXBzIjpbImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1DdXN0b21lciIsImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1Vc2VyIiwiZjkyODdlYjMtYTRmZC00MmJiLTlkZmUtZjg4YmU1NzZjMTJhLUFkbWluIl0sImN1c3RvbTpyb2xlIjoiQWRtaW4iLCJjdXN0b206aXNfaW5pdCI6IkRPTkUiLCJjdXN0b206b25ib2FyZGluZyI6IkNPTVBMRVRFRCJ9.Bl4BdT6csk0dDupoIG8qjNbO4lt5qVSeWXbmpy9evz8",
+    "status": 200,
+    "method": "GET",
+    "type": "xhr"
+  },
+  {
+    "url": "https://platform-apis.onexeos.com/product/brands?limit=20&page=0&access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkMzMzN2I0OC1hZDllLTQ3NDMtYjhiZi1kNzRiYzM1M2QxMjkiLCJ0eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzgwNTEzMTIwLCJpYXQiOjE3ODA1MDk1MjAsImlzcyI6Im9wdGl3YXJlaG91c2UiLCJhdWQiOiJvcHRpd2FyZWhvdXNlLWFwaSIsImp0aSI6IjhlNTNjYmY2LWY0NzktNGE3NS04ZWZlLWQxNTFmYjM1NDk2ZiIsImNvZ25pdG86dXNlcm5hbWUiOiJGTkJfMTAiLCJlbWFpbCI6Im5nYW5oYW5ndXllbmRhbmcrMTIxNUBnbWFpbC5jb20iLCJjdXN0b206Y29tcGFueV9pZCI6ImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYSIsImNvZ25pdG86Z3JvdXBzIjpbImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1DdXN0b21lciIsImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1Vc2VyIiwiZjkyODdlYjMtYTRmZC00MmJiLTlkZmUtZjg4YmU1NzZjMTJhLUFkbWluIl0sImN1c3RvbTpyb2xlIjoiQWRtaW4iLCJjdXN0b206aXNfaW5pdCI6IkRPTkUiLCJjdXN0b206b25ib2FyZGluZyI6IkNPTVBMRVRFRCJ9.Bl4BdT6csk0dDupoIG8qjNbO4lt5qVSeWXbmpy9evz8",
+    "status": 200,
+    "method": "GET",
+    "type": "xhr"
+  },
+  {
+    "url": "https://app.onexeos.com/orders?_rsc=18skk",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/purchase-orders?_rsc=18skk",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/suppliers?_rsc=18skk",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/floor-plans?_rsc=18skk",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/tables?_rsc=18skk",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://platform-apis.onexeos.com/settings/user-table-settings/PRODUCT?access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkMzMzN2I0OC1hZDllLTQ3NDMtYjhiZi1kNzRiYzM1M2QxMjkiLCJ0eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzgwNTEzMTIwLCJpYXQiOjE3ODA1MDk1MjAsImlzcyI6Im9wdGl3YXJlaG91c2UiLCJhdWQiOiJvcHRpd2FyZWhvdXNlLWFwaSIsImp0aSI6IjhlNTNjYmY2LWY0NzktNGE3NS04ZWZlLWQxNTFmYjM1NDk2ZiIsImNvZ25pdG86dXNlcm5hbWUiOiJGTkJfMTAiLCJlbWFpbCI6Im5nYW5oYW5ndXllbmRhbmcrMTIxNUBnbWFpbC5jb20iLCJjdXN0b206Y29tcGFueV9pZCI6ImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYSIsImNvZ25pdG86Z3JvdXBzIjpbImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1DdXN0b21lciIsImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1Vc2VyIiwiZjkyODdlYjMtYTRmZC00MmJiLTlkZmUtZjg4YmU1NzZjMTJhLUFkbWluIl0sImN1c3RvbTpyb2xlIjoiQWRtaW4iLCJjdXN0b206aXNfaW5pdCI6IkRPTkUiLCJjdXN0b206b25ib2FyZGluZyI6IkNPTVBMRVRFRCJ9.Bl4BdT6csk0dDupoIG8qjNbO4lt5qVSeWXbmpy9evz8",
+    "status": 200,
+    "method": "GET",
+    "type": "xhr"
+  },
+  {
+    "url": "https://platform-apis.onexeos.com/filter/filters/products?sort_updated_at=desc&access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkMzMzN2I0OC1hZDllLTQ3NDMtYjhiZi1kNzRiYzM1M2QxMjkiLCJ0eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzgwNTEzMTIwLCJpYXQiOjE3ODA1MDk1MjAsImlzcyI6Im9wdGl3YXJlaG91c2UiLCJhdWQiOiJvcHRpd2FyZWhvdXNlLWFwaSIsImp0aSI6IjhlNTNjYmY2LWY0NzktNGE3NS04ZWZlLWQxNTFmYjM1NDk2ZiIsImNvZ25pdG86dXNlcm5hbWUiOiJGTkJfMTAiLCJlbWFpbCI6Im5nYW5oYW5ndXllbmRhbmcrMTIxNUBnbWFpbC5jb20iLCJjdXN0b206Y29tcGFueV9pZCI6ImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYSIsImNvZ25pdG86Z3JvdXBzIjpbImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1DdXN0b21lciIsImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1Vc2VyIiwiZjkyODdlYjMtYTRmZC00MmJiLTlkZmUtZjg4YmU1NzZjMTJhLUFkbWluIl0sImN1c3RvbTpyb2xlIjoiQWRtaW4iLCJjdXN0b206aXNfaW5pdCI6IkRPTkUiLCJjdXN0b206b25ib2FyZGluZyI6IkNPTVBMRVRFRCJ9.Bl4BdT6csk0dDupoIG8qjNbO4lt5qVSeWXbmpy9evz8",
+    "status": 200,
+    "method": "GET",
+    "type": "xhr"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/reservations?_rsc=18skk",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/modifier-groups?_rsc=18skk",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/kds-stations?_rsc=18skk",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/kds-config?_rsc=18skk",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/pos/shifts?_rsc=18skk",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/pos/terminals?_rsc=18skk",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/locations?_rsc=18skk",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/inventory-items?_rsc=18skk",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/stock-adjustments?_rsc=18skk",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/stock-relocates?_rsc=18skk",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/erp-dashboard?_rsc=m2gi4",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/activities?_rsc=m2gi4",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/pipelines?_rsc=m2gi4",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/products?_rsc=m2gi4",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/variants?_rsc=m2gi4",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/brands?_rsc=m2gi4",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/categories?_rsc=m2gi4",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/orders?_rsc=m2gi4",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://platform-apis.onexeos.com/actor/suppliers?limit=20&page=0&sort_updated_at=desc&access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkMzMzN2I0OC1hZDllLTQ3NDMtYjhiZi1kNzRiYzM1M2QxMjkiLCJ0eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzgwNTEzMTIwLCJpYXQiOjE3ODA1MDk1MjAsImlzcyI6Im9wdGl3YXJlaG91c2UiLCJhdWQiOiJvcHRpd2FyZWhvdXNlLWFwaSIsImp0aSI6IjhlNTNjYmY2LWY0NzktNGE3NS04ZWZlLWQxNTFmYjM1NDk2ZiIsImNvZ25pdG86dXNlcm5hbWUiOiJGTkJfMTAiLCJlbWFpbCI6Im5nYW5oYW5ndXllbmRhbmcrMTIxNUBnbWFpbC5jb20iLCJjdXN0b206Y29tcGFueV9pZCI6ImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYSIsImNvZ25pdG86Z3JvdXBzIjpbImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1DdXN0b21lciIsImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1Vc2VyIiwiZjkyODdlYjMtYTRmZC00MmJiLTlkZmUtZjg4YmU1NzZjMTJhLUFkbWluIl0sImN1c3RvbTpyb2xlIjoiQWRtaW4iLCJjdXN0b206aXNfaW5pdCI6IkRPTkUiLCJjdXN0b206b25ib2FyZGluZyI6IkNPTVBMRVRFRCJ9.Bl4BdT6csk0dDupoIG8qjNbO4lt5qVSeWXbmpy9evz8",
+    "status": 200,
+    "method": "GET",
+    "type": "xhr"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/floor-plans?_rsc=m2gi4",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/purchase-orders?_rsc=m2gi4",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/tables?_rsc=m2gi4",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/reservations?_rsc=m2gi4",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/modifier-groups?_rsc=m2gi4",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://platform-apis.onexeos.com/filter/filters/suppliers?sort_updated_at=desc&access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkMzMzN2I0OC1hZDllLTQ3NDMtYjhiZi1kNzRiYzM1M2QxMjkiLCJ0eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzgwNTEzMTIwLCJpYXQiOjE3ODA1MDk1MjAsImlzcyI6Im9wdGl3YXJlaG91c2UiLCJhdWQiOiJvcHRpd2FyZWhvdXNlLWFwaSIsImp0aSI6IjhlNTNjYmY2LWY0NzktNGE3NS04ZWZlLWQxNTFmYjM1NDk2ZiIsImNvZ25pdG86dXNlcm5hbWUiOiJGTkJfMTAiLCJlbWFpbCI6Im5nYW5oYW5ndXllbmRhbmcrMTIxNUBnbWFpbC5jb20iLCJjdXN0b206Y29tcGFueV9pZCI6ImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYSIsImNvZ25pdG86Z3JvdXBzIjpbImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1DdXN0b21lciIsImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1Vc2VyIiwiZjkyODdlYjMtYTRmZC00MmJiLTlkZmUtZjg4YmU1NzZjMTJhLUFkbWluIl0sImN1c3RvbTpyb2xlIjoiQWRtaW4iLCJjdXN0b206aXNfaW5pdCI6IkRPTkUiLCJjdXN0b206b25ib2FyZGluZyI6IkNPTVBMRVRFRCJ9.Bl4BdT6csk0dDupoIG8qjNbO4lt5qVSeWXbmpy9evz8",
+    "status": 200,
+    "method": "GET",
+    "type": "xhr"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/kds-config?_rsc=m2gi4",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/kds-stations?_rsc=m2gi4",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/pos/terminals?_rsc=m2gi4",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/pos/shifts?_rsc=m2gi4",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/locations?_rsc=m2gi4",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/inventory-items?_rsc=m2gi4",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/stock-adjustments?_rsc=m2gi4",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/stock-relocates?_rsc=m2gi4",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/activities?_rsc=stdaz",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/pipelines?_rsc=stdaz",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/erp-dashboard?_rsc=stdaz",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/products?_rsc=stdaz",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://platform-apis.onexeos.com/product/categories?page=0&limit=1000&include_children=true&hierarchical=true&access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkMzMzN2I0OC1hZDllLTQ3NDMtYjhiZi1kNzRiYzM1M2QxMjkiLCJ0eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzgwNTEzMTIwLCJpYXQiOjE3ODA1MDk1MjAsImlzcyI6Im9wdGl3YXJlaG91c2UiLCJhdWQiOiJvcHRpd2FyZWhvdXNlLWFwaSIsImp0aSI6IjhlNTNjYmY2LWY0NzktNGE3NS04ZWZlLWQxNTFmYjM1NDk2ZiIsImNvZ25pdG86dXNlcm5hbWUiOiJGTkJfMTAiLCJlbWFpbCI6Im5nYW5oYW5ndXllbmRhbmcrMTIxNUBnbWFpbC5jb20iLCJjdXN0b206Y29tcGFueV9pZCI6ImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYSIsImNvZ25pdG86Z3JvdXBzIjpbImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1DdXN0b21lciIsImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1Vc2VyIiwiZjkyODdlYjMtYTRmZC00MmJiLTlkZmUtZjg4YmU1NzZjMTJhLUFkbWluIl0sImN1c3RvbTpyb2xlIjoiQWRtaW4iLCJjdXN0b206aXNfaW5pdCI6IkRPTkUiLCJjdXN0b206b25ib2FyZGluZyI6IkNPTVBMRVRFRCJ9.Bl4BdT6csk0dDupoIG8qjNbO4lt5qVSeWXbmpy9evz8",
+    "status": 200,
+    "method": "GET",
+    "type": "xhr"
+  },
+  {
+    "url": "https://app.onexeos.com/variants?_rsc=stdaz",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/brands?_rsc=stdaz",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/purchase-orders?_rsc=stdaz",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/orders?_rsc=stdaz",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/suppliers?_rsc=stdaz",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/floor-plans?_rsc=stdaz",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/tables?_rsc=stdaz",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/reservations?_rsc=stdaz",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/kds-stations?_rsc=stdaz",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/kds-config?_rsc=stdaz",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/modifier-groups?_rsc=stdaz",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/locations?_rsc=stdaz",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/pos/shifts?_rsc=stdaz",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/pos/terminals?_rsc=stdaz",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/stock-adjustments?_rsc=stdaz",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/inventory-items?_rsc=stdaz",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/stock-relocates?_rsc=stdaz",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/erp-dashboard?_rsc=1n07l",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/pipelines?_rsc=1n07l",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/products?_rsc=1n07l",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/variants?_rsc=1n07l",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/activities?_rsc=1n07l",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/categories?_rsc=1n07l",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/orders?_rsc=1n07l",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/brands?_rsc=1n07l",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/purchase-orders?_rsc=1n07l",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/suppliers?_rsc=1n07l",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/tables?_rsc=1n07l",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/floor-plans?_rsc=1n07l",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/modifier-groups?_rsc=1n07l",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/reservations?_rsc=1n07l",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/kds-stations?_rsc=1n07l",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/pos/shifts?_rsc=1n07l",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/kds-config?_rsc=1n07l",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/locations?_rsc=1n07l",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/pos/terminals?_rsc=1n07l",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/inventory-items?_rsc=1n07l",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/stock-relocates?_rsc=1n07l",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/stock-adjustments?_rsc=1n07l",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/erp-dashboard?_rsc=th9t0",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/pipelines?_rsc=th9t0",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/variants?_rsc=th9t0",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/products?_rsc=th9t0",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/activities?_rsc=th9t0",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/categories?_rsc=th9t0",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/brands?_rsc=th9t0",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/orders?_rsc=th9t0",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/suppliers?_rsc=th9t0",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/floor-plans?_rsc=th9t0",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/tables?_rsc=th9t0",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/reservations?_rsc=th9t0",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://platform-apis.onexeos.com/purchase_order/purchase_orders?limit=20&page=0&sort_updated_at=desc&access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkMzMzN2I0OC1hZDllLTQ3NDMtYjhiZi1kNzRiYzM1M2QxMjkiLCJ0eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzgwNTEzMTIwLCJpYXQiOjE3ODA1MDk1MjAsImlzcyI6Im9wdGl3YXJlaG91c2UiLCJhdWQiOiJvcHRpd2FyZWhvdXNlLWFwaSIsImp0aSI6IjhlNTNjYmY2LWY0NzktNGE3NS04ZWZlLWQxNTFmYjM1NDk2ZiIsImNvZ25pdG86dXNlcm5hbWUiOiJGTkJfMTAiLCJlbWFpbCI6Im5nYW5oYW5ndXllbmRhbmcrMTIxNUBnbWFpbC5jb20iLCJjdXN0b206Y29tcGFueV9pZCI6ImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYSIsImNvZ25pdG86Z3JvdXBzIjpbImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1DdXN0b21lciIsImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1Vc2VyIiwiZjkyODdlYjMtYTRmZC00MmJiLTlkZmUtZjg4YmU1NzZjMTJhLUFkbWluIl0sImN1c3RvbTpyb2xlIjoiQWRtaW4iLCJjdXN0b206aXNfaW5pdCI6IkRPTkUiLCJjdXN0b206b25ib2FyZGluZyI6IkNPTVBMRVRFRCJ9.Bl4BdT6csk0dDupoIG8qjNbO4lt5qVSeWXbmpy9evz8",
+    "status": 200,
+    "method": "GET",
+    "type": "xhr"
+  },
+  {
+    "url": "https://platform-apis.onexeos.com/filter/filters/purchaseOrders?sort_updated_at=desc&access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkMzMzN2I0OC1hZDllLTQ3NDMtYjhiZi1kNzRiYzM1M2QxMjkiLCJ0eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzgwNTEzMTIwLCJpYXQiOjE3ODA1MDk1MjAsImlzcyI6Im9wdGl3YXJlaG91c2UiLCJhdWQiOiJvcHRpd2FyZWhvdXNlLWFwaSIsImp0aSI6IjhlNTNjYmY2LWY0NzktNGE3NS04ZWZlLWQxNTFmYjM1NDk2ZiIsImNvZ25pdG86dXNlcm5hbWUiOiJGTkJfMTAiLCJlbWFpbCI6Im5nYW5oYW5ndXllbmRhbmcrMTIxNUBnbWFpbC5jb20iLCJjdXN0b206Y29tcGFueV9pZCI6ImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYSIsImNvZ25pdG86Z3JvdXBzIjpbImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1DdXN0b21lciIsImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1Vc2VyIiwiZjkyODdlYjMtYTRmZC00MmJiLTlkZmUtZjg4YmU1NzZjMTJhLUFkbWluIl0sImN1c3RvbTpyb2xlIjoiQWRtaW4iLCJjdXN0b206aXNfaW5pdCI6IkRPTkUiLCJjdXN0b206b25ib2FyZGluZyI6IkNPTVBMRVRFRCJ9.Bl4BdT6csk0dDupoIG8qjNbO4lt5qVSeWXbmpy9evz8",
+    "status": 200,
+    "method": "GET",
+    "type": "xhr"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/modifier-groups?_rsc=th9t0",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/kds-stations?_rsc=th9t0",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/kds-config?_rsc=th9t0",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/pos/shifts?_rsc=th9t0",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/pos/terminals?_rsc=th9t0",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/locations?_rsc=th9t0",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/inventory-items?_rsc=th9t0",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/stock-adjustments?_rsc=th9t0",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/stock-relocates?_rsc=th9t0",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/erp-dashboard?_rsc=okpxt",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/pipelines?_rsc=okpxt",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/activities?_rsc=okpxt",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/variants?_rsc=okpxt",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/products?_rsc=okpxt",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/brands?_rsc=okpxt",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/categories?_rsc=okpxt",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/orders?_rsc=okpxt",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://platform-apis.onexeos.com/pos/terminals?page=0&limit=20&sort_updated_at=desc&access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkMzMzN2I0OC1hZDllLTQ3NDMtYjhiZi1kNzRiYzM1M2QxMjkiLCJ0eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzgwNTEzMTIwLCJpYXQiOjE3ODA1MDk1MjAsImlzcyI6Im9wdGl3YXJlaG91c2UiLCJhdWQiOiJvcHRpd2FyZWhvdXNlLWFwaSIsImp0aSI6IjhlNTNjYmY2LWY0NzktNGE3NS04ZWZlLWQxNTFmYjM1NDk2ZiIsImNvZ25pdG86dXNlcm5hbWUiOiJGTkJfMTAiLCJlbWFpbCI6Im5nYW5oYW5ndXllbmRhbmcrMTIxNUBnbWFpbC5jb20iLCJjdXN0b206Y29tcGFueV9pZCI6ImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYSIsImNvZ25pdG86Z3JvdXBzIjpbImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1DdXN0b21lciIsImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1Vc2VyIiwiZjkyODdlYjMtYTRmZC00MmJiLTlkZmUtZjg4YmU1NzZjMTJhLUFkbWluIl0sImN1c3RvbTpyb2xlIjoiQWRtaW4iLCJjdXN0b206aXNfaW5pdCI6IkRPTkUiLCJjdXN0b206b25ib2FyZGluZyI6IkNPTVBMRVRFRCJ9.Bl4BdT6csk0dDupoIG8qjNbO4lt5qVSeWXbmpy9evz8",
+    "status": 200,
+    "method": "GET",
+    "type": "xhr"
+  },
+  {
+    "url": "https://app.onexeos.com/purchase-orders?_rsc=okpxt",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/suppliers?_rsc=okpxt",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/floor-plans?_rsc=okpxt",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/tables?_rsc=okpxt",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://platform-apis.onexeos.com/filter/filters/pos_terminals?sort_updated_at=desc&access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkMzMzN2I0OC1hZDllLTQ3NDMtYjhiZi1kNzRiYzM1M2QxMjkiLCJ0eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzgwNTEzMTIwLCJpYXQiOjE3ODA1MDk1MjAsImlzcyI6Im9wdGl3YXJlaG91c2UiLCJhdWQiOiJvcHRpd2FyZWhvdXNlLWFwaSIsImp0aSI6IjhlNTNjYmY2LWY0NzktNGE3NS04ZWZlLWQxNTFmYjM1NDk2ZiIsImNvZ25pdG86dXNlcm5hbWUiOiJGTkJfMTAiLCJlbWFpbCI6Im5nYW5oYW5ndXllbmRhbmcrMTIxNUBnbWFpbC5jb20iLCJjdXN0b206Y29tcGFueV9pZCI6ImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYSIsImNvZ25pdG86Z3JvdXBzIjpbImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1DdXN0b21lciIsImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1Vc2VyIiwiZjkyODdlYjMtYTRmZC00MmJiLTlkZmUtZjg4YmU1NzZjMTJhLUFkbWluIl0sImN1c3RvbTpyb2xlIjoiQWRtaW4iLCJjdXN0b206aXNfaW5pdCI6IkRPTkUiLCJjdXN0b206b25ib2FyZGluZyI6IkNPTVBMRVRFRCJ9.Bl4BdT6csk0dDupoIG8qjNbO4lt5qVSeWXbmpy9evz8",
+    "status": 200,
+    "method": "GET",
+    "type": "xhr"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/reservations?_rsc=okpxt",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/kds-stations?_rsc=okpxt",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/modifier-groups?_rsc=okpxt",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/kds-config?_rsc=okpxt",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/pos/shifts?_rsc=okpxt",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/locations?_rsc=okpxt",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/inventory-items?_rsc=okpxt",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/stock-adjustments?_rsc=okpxt",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/stock-relocates?_rsc=okpxt",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/erp-dashboard?_rsc=gtikx",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/activities?_rsc=gtikx",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/products?_rsc=gtikx",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/pipelines?_rsc=gtikx",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/variants?_rsc=gtikx",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/brands?_rsc=gtikx",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/categories?_rsc=gtikx",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/orders?_rsc=gtikx",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/suppliers?_rsc=gtikx",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/purchase-orders?_rsc=gtikx",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/floor-plans?_rsc=gtikx",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/modifier-groups?_rsc=gtikx",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/tables?_rsc=gtikx",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/reservations?_rsc=gtikx",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/kds-stations?_rsc=gtikx",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/fnb/kds-config?_rsc=gtikx",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/pos/terminals?_rsc=gtikx",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/locations?_rsc=gtikx",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/inventory-items?_rsc=gtikx",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/stock-relocates?_rsc=gtikx",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://app.onexeos.com/stock-adjustments?_rsc=gtikx",
+    "status": 200,
+    "method": "GET",
+    "type": "fetch"
+  },
+  {
+    "url": "https://platform-apis.onexeos.com/pos/terminals?page=0&limit=100&sort_updated_at=desc&access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkMzMzN2I0OC1hZDllLTQ3NDMtYjhiZi1kNzRiYzM1M2QxMjkiLCJ0eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzgwNTEzMTIwLCJpYXQiOjE3ODA1MDk1MjAsImlzcyI6Im9wdGl3YXJlaG91c2UiLCJhdWQiOiJvcHRpd2FyZWhvdXNlLWFwaSIsImp0aSI6IjhlNTNjYmY2LWY0NzktNGE3NS04ZWZlLWQxNTFmYjM1NDk2ZiIsImNvZ25pdG86dXNlcm5hbWUiOiJGTkJfMTAiLCJlbWFpbCI6Im5nYW5oYW5ndXllbmRhbmcrMTIxNUBnbWFpbC5jb20iLCJjdXN0b206Y29tcGFueV9pZCI6ImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYSIsImNvZ25pdG86Z3JvdXBzIjpbImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1DdXN0b21lciIsImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1Vc2VyIiwiZjkyODdlYjMtYTRmZC00MmJiLTlkZmUtZjg4YmU1NzZjMTJhLUFkbWluIl0sImN1c3RvbTpyb2xlIjoiQWRtaW4iLCJjdXN0b206aXNfaW5pdCI6IkRPTkUiLCJjdXN0b206b25ib2FyZGluZyI6IkNPTVBMRVRFRCJ9.Bl4BdT6csk0dDupoIG8qjNbO4lt5qVSeWXbmpy9evz8",
+    "status": 200,
+    "method": "GET",
+    "type": "xhr"
+  },
+  {
+    "url": "https://platform-apis.onexeos.com/pos/shifts?page=0&limit=20&sort_open_time=desc&sort_updated_at=desc&access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkMzMzN2I0OC1hZDllLTQ3NDMtYjhiZi1kNzRiYzM1M2QxMjkiLCJ0eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzgwNTEzMTIwLCJpYXQiOjE3ODA1MDk1MjAsImlzcyI6Im9wdGl3YXJlaG91c2UiLCJhdWQiOiJvcHRpd2FyZWhvdXNlLWFwaSIsImp0aSI6IjhlNTNjYmY2LWY0NzktNGE3NS04ZWZlLWQxNTFmYjM1NDk2ZiIsImNvZ25pdG86dXNlcm5hbWUiOiJGTkJfMTAiLCJlbWFpbCI6Im5nYW5oYW5ndXllbmRhbmcrMTIxNUBnbWFpbC5jb20iLCJjdXN0b206Y29tcGFueV9pZCI6ImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYSIsImNvZ25pdG86Z3JvdXBzIjpbImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1DdXN0b21lciIsImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1Vc2VyIiwiZjkyODdlYjMtYTRmZC00MmJiLTlkZmUtZjg4YmU1NzZjMTJhLUFkbWluIl0sImN1c3RvbTpyb2xlIjoiQWRtaW4iLCJjdXN0b206aXNfaW5pdCI6IkRPTkUiLCJjdXN0b206b25ib2FyZGluZyI6IkNPTVBMRVRFRCJ9.Bl4BdT6csk0dDupoIG8qjNbO4lt5qVSeWXbmpy9evz8",
+    "status": 200,
+    "method": "GET",
+    "type": "xhr"
+  },
+  {
+    "url": "https://platform-apis.onexeos.com/filter/filters/pos_shifts?sort_updated_at=desc&access_token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkMzMzN2I0OC1hZDllLTQ3NDMtYjhiZi1kNzRiYzM1M2QxMjkiLCJ0eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzgwNTEzMTIwLCJpYXQiOjE3ODA1MDk1MjAsImlzcyI6Im9wdGl3YXJlaG91c2UiLCJhdWQiOiJvcHRpd2FyZWhvdXNlLWFwaSIsImp0aSI6IjhlNTNjYmY2LWY0NzktNGE3NS04ZWZlLWQxNTFmYjM1NDk2ZiIsImNvZ25pdG86dXNlcm5hbWUiOiJGTkJfMTAiLCJlbWFpbCI6Im5nYW5oYW5ndXllbmRhbmcrMTIxNUBnbWFpbC5jb20iLCJjdXN0b206Y29tcGFueV9pZCI6ImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYSIsImNvZ25pdG86Z3JvdXBzIjpbImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1DdXN0b21lciIsImY5Mjg3ZWIzLWE0ZmQtNDJiYi05ZGZlLWY4OGJlNTc2YzEyYS1Vc2VyIiwiZjkyODdlYjMtYTRmZC00MmJiLTlkZmUtZjg4YmU1NzZjMTJhLUFkbWluIl0sImN1c3RvbTpyb2xlIjoiQWRtaW4iLCJjdXN0b206aXNfaW5pdCI6IkRPTkUiLCJjdXN0b206b25ib2FyZGluZyI6IkNPTVBMRVRFRCJ9.Bl4BdT6csk0dDupoIG8qjNbO4lt5qVSeWXbmpy9evz8",
+    "status": 200,
+    "method": "GET",
+    "type": "xhr"
+  }
+]

@@ -1,0 +1,1038 @@
+{
+  "run_at": "2026-06-06T12:59:01.960Z",
+  "tenant": "Test_FnB_50",
+  "source": {
+    "workbook_used": "C:\\Users\\Admin\\Downloads\\PnL FnB (50 đơn).xlsx",
+    "fallback_used": true,
+    "fallback_reason": "The provided copy does not contain the BOM sheet, so the original companion workbook was used.",
+    "sheet_names": [
+      "BOM product",
+      "Chi tiết Order (50 Đơn)"
+    ],
+    "counts": {
+      "finished_goods": 6,
+      "semi_finished": 10,
+      "raw_materials": 42,
+      "total_unique_skus": 58
+    },
+    "sku_in_file": [
+      "BTP00015",
+      "BTP00026",
+      "BTP00069",
+      "BTP00070",
+      "BTP00074",
+      "BTP00098",
+      "BTP00111",
+      "BTP00112",
+      "BTP00116",
+      "BTP00121",
+      "NL010002",
+      "NL010004",
+      "NL010007",
+      "NL010025",
+      "NL010026",
+      "NL010064",
+      "NL010069",
+      "NL010070",
+      "NL010073",
+      "NL010074",
+      "NL010080",
+      "NL010090",
+      "NL010091",
+      "NL010094",
+      "NL040001",
+      "NL050011",
+      "NL060001",
+      "NL070002",
+      "NL070005",
+      "NL070010",
+      "NL070011",
+      "NL070019",
+      "NL080012",
+      "NL080020",
+      "NL080025",
+      "NL080026",
+      "NL080030",
+      "NL080031",
+      "NL080035",
+      "NL080038",
+      "NL080041",
+      "NL080046",
+      "NL080053",
+      "NL080057",
+      "NL080063",
+      "NL080064",
+      "NL080071",
+      "NL080074",
+      "NL080078",
+      "NL080087",
+      "NL080098",
+      "NL080125",
+      "SP01001",
+      "SP02001",
+      "SP02003",
+      "SP08004",
+      "SP09006",
+      "SP11001"
+    ]
+  },
+  "erp_before_cleanup": {
+    "count": 58,
+    "skus": [
+      "BTP00015",
+      "BTP00026",
+      "BTP00069",
+      "BTP00070",
+      "BTP00074",
+      "BTP00098",
+      "BTP00111",
+      "BTP00112",
+      "BTP00116",
+      "BTP00121",
+      "NL010002",
+      "NL010004",
+      "NL010007",
+      "NL010025",
+      "NL010026",
+      "NL010064",
+      "NL010069",
+      "NL010070",
+      "NL010073",
+      "NL010074",
+      "NL010080",
+      "NL010090",
+      "NL010091",
+      "NL010094",
+      "NL040001",
+      "NL050011",
+      "NL060001",
+      "NL070002",
+      "NL070005",
+      "NL070010",
+      "NL070011",
+      "NL070019",
+      "NL080012",
+      "NL080020",
+      "NL080025",
+      "NL080026",
+      "NL080030",
+      "NL080031",
+      "NL080035",
+      "NL080038",
+      "NL080041",
+      "NL080046",
+      "NL080053",
+      "NL080057",
+      "NL080063",
+      "NL080064",
+      "NL080071",
+      "NL080074",
+      "NL080078",
+      "NL080087",
+      "NL080098",
+      "NL080125",
+      "SP01001",
+      "SP02001",
+      "SP02003",
+      "SP08004",
+      "SP09006",
+      "SP11001"
+    ],
+    "records": [
+      {
+        "id": "70e973ae-43da-4eff-803f-d0dfbf1120e1",
+        "sku": "SP11001",
+        "name": "Lẩu Tomyum Hải Sản",
+        "type": "FINISHED_GOOD",
+        "forbidden": false
+      },
+      {
+        "id": "2222acbb-81b2-42a6-a4bd-7c11d76ef905",
+        "sku": "SP09006",
+        "name": "Cơm Chiên Mắm Ruốc",
+        "type": "FINISHED_GOOD",
+        "forbidden": false
+      },
+      {
+        "id": "9da055a8-e08b-4639-8fa6-401fad23848e",
+        "sku": "SP08004",
+        "name": "Hủ Tiếu Hải Sản (Pad Thái Hải Sản)",
+        "type": "FINISHED_GOOD",
+        "forbidden": false
+      },
+      {
+        "id": "cc3c7325-bf7a-49c2-8ab4-fd247303cc55",
+        "sku": "SP02003",
+        "name": "Chả Cá Chiên",
+        "type": "FINISHED_GOOD",
+        "forbidden": false
+      },
+      {
+        "id": "a0b3ecde-aa25-43e3-8aed-41fdc83deb03",
+        "sku": "SP02001",
+        "name": "Chả giò Hải sản - Sầu riêng",
+        "type": "FINISHED_GOOD",
+        "forbidden": false
+      },
+      {
+        "id": "92cd695f-630c-4fb8-921c-8e38219238bf",
+        "sku": "SP01001",
+        "name": "Má heo nướng Nam Chim Cheo",
+        "type": "FINISHED_GOOD",
+        "forbidden": false
+      },
+      {
+        "id": "ddcd27f7-a7d5-4d38-a9aa-99bebc49ccb0",
+        "sku": "BTP00121",
+        "name": "Nước Lẩu Tomyum",
+        "type": "SEMI_FINISHED",
+        "forbidden": false
+      },
+      {
+        "id": "f1fa4273-d3e2-4957-aec2-938ccb25d0ac",
+        "sku": "BTP00116",
+        "name": "BTP_Bộ Hải Sản, Rau Nấm Pv Kèm Lẩu Tomyum HS",
+        "type": "SEMI_FINISHED",
+        "forbidden": false
+      },
+      {
+        "id": "7169b520-5ee0-4135-a54d-2af5d2a4c9f4",
+        "sku": "BTP00112",
+        "name": "Xốt XO",
+        "type": "SEMI_FINISHED",
+        "forbidden": false
+      },
+      {
+        "id": "bd69bcbe-ce22-4f3f-8e6c-47b1d4cf0784",
+        "sku": "BTP00111",
+        "name": "Nhân Chả Cá Thái",
+        "type": "SEMI_FINISHED",
+        "forbidden": false
+      },
+      {
+        "id": "04192a25-bb30-4b68-b9fc-df1cc15a3860",
+        "sku": "BTP00098",
+        "name": "Nước Me",
+        "type": "SEMI_FINISHED",
+        "forbidden": false
+      },
+      {
+        "id": "90a52a39-3fd4-4533-bb94-c1a65af538cf",
+        "sku": "BTP00074",
+        "name": "Xốt ướp thịt nướng",
+        "type": "SEMI_FINISHED",
+        "forbidden": false
+      },
+      {
+        "id": "a5e00194-b789-4590-9ad7-8029c6ae482e",
+        "sku": "BTP00070",
+        "name": "BTP_Xốt Suki Thái",
+        "type": "SEMI_FINISHED",
+        "forbidden": false
+      },
+      {
+        "id": "f09154cf-38c3-42b0-aea5-83d0304d2fa8",
+        "sku": "BTP00069",
+        "name": "Xốt Pad Thái",
+        "type": "SEMI_FINISHED",
+        "forbidden": false
+      },
+      {
+        "id": "6d70b1b2-8294-4bb4-a8c5-dcba03559622",
+        "sku": "BTP00026",
+        "name": "Nhân Chả Giò Hải",
+        "type": "SEMI_FINISHED",
+        "forbidden": false
+      },
+      {
+        "id": "0dba3ec8-0be1-42ba-a1c5-f6af69e31630",
+        "sku": "BTP00015",
+        "name": "BTP_Má heo nướng",
+        "type": "SEMI_FINISHED",
+        "forbidden": false
+      },
+      {
+        "id": "7e1406e3-8c1e-43c1-b58d-390dd8d131c5",
+        "sku": "NL080125",
+        "name": "Sữa Hoa Hồng",
+        "type": "RAW_MATERIAL",
+        "forbidden": false
+      },
+      {
+        "id": "c10e22e3-0809-4aa6-96e1-39a271075e5f",
+        "sku": "NL080098",
+        "name": "Cà Ri Đỏ",
+        "type": "RAW_MATERIAL",
+        "forbidden": false
+      },
+      {
+        "id": "fd2fab66-a493-4de6-ab30-f2d1dd72034e",
+        "sku": "NL080087",
+        "name": "Dầu Tỏi",
+        "type": "RAW_MATERIAL",
+        "forbidden": false
+      },
+      {
+        "id": "f9287a34-95d0-4744-a8d7-b9c3f753f1cb",
+        "sku": "NL080078",
+        "name": "Tương Cà",
+        "type": "RAW_MATERIAL",
+        "forbidden": false
+      },
+      {
+        "id": "2433fdd6-b588-464f-8eb5-5b732134b28d",
+        "sku": "NL080074",
+        "name": "Mắm Ruốc",
+        "type": "RAW_MATERIAL",
+        "forbidden": false
+      },
+      {
+        "id": "4a6e728f-1828-492e-8315-7078c364d7d2",
+        "sku": "NL080071",
+        "name": "Tiêu Trắng Xay",
+        "type": "RAW_MATERIAL",
+        "forbidden": false
+      },
+      {
+        "id": "ddb4a560-d76b-4447-80f7-0eb389f4be05",
+        "sku": "NL080064",
+        "name": "Xốt Nướng Lee Kum Kee",
+        "type": "RAW_MATERIAL",
+        "forbidden": false
+      },
+      {
+        "id": "b1795466-1a74-4527-abeb-088069415e93",
+        "sku": "NL080063",
+        "name": "Mayonnaise",
+        "type": "RAW_MATERIAL",
+        "forbidden": false
+      },
+      {
+        "id": "f7d48546-8563-450c-87cd-845971d3524d",
+        "sku": "NL080057",
+        "name": "Nước Tương Maggi",
+        "type": "RAW_MATERIAL",
+        "forbidden": false
+      },
+      {
+        "id": "b6057f71-2f05-4b95-a9bf-e878c538f36e",
+        "sku": "NL080053",
+        "name": "Nước Mắm Liên Thành",
+        "type": "RAW_MATERIAL",
+        "forbidden": false
+      },
+      {
+        "id": "fc61174e-437c-4805-98d8-db5494202883",
+        "sku": "NL080046",
+        "name": "Muối Sấy",
+        "type": "RAW_MATERIAL",
+        "forbidden": false
+      },
+      {
+        "id": "d16c44ff-ccc6-41e4-8b04-e20f10d37b2c",
+        "sku": "NL080041",
+        "name": "Dầu Màu Điều",
+        "type": "RAW_MATERIAL",
+        "forbidden": false
+      },
+      {
+        "id": "c4376106-1a51-4911-8e6b-255ba29e8b08",
+        "sku": "NL080038",
+        "name": "Lá Chanh Thái",
+        "type": "RAW_MATERIAL",
+        "forbidden": false
+      },
+      {
+        "id": "4c43ea42-71eb-4a76-a1ff-4092b275fbcd",
+        "sku": "NL080035",
+        "name": "Hạt Nêm Knorr Gà",
+        "type": "RAW_MATERIAL",
+        "forbidden": false
+      },
+      {
+        "id": "81cbedd2-204b-46b4-88a9-c92cef8762b3",
+        "sku": "NL080031",
+        "name": "Hắc Xì Dầu",
+        "type": "RAW_MATERIAL",
+        "forbidden": false
+      },
+      {
+        "id": "4c27cda3-c3a2-4186-a73b-961da41c7456",
+        "sku": "NL080030",
+        "name": "Giấm Gạo",
+        "type": "RAW_MATERIAL",
+        "forbidden": false
+      },
+      {
+        "id": "66097fc9-acb6-44eb-95ff-9f36ab991df9",
+        "sku": "NL080026",
+        "name": "Đường Thốt Nốt",
+        "type": "RAW_MATERIAL",
+        "forbidden": false
+      },
+      {
+        "id": "5b51d691-60d6-42ba-8587-a989fa167cb8",
+        "sku": "NL080025",
+        "name": "Đường Cát Trắng",
+        "type": "RAW_MATERIAL",
+        "forbidden": false
+      },
+      {
+        "id": "17606364-bc58-466e-8247-19a0417176f0",
+        "sku": "NL080020",
+        "name": "Dầu Hào Maggi",
+        "type": "RAW_MATERIAL",
+        "forbidden": false
+      },
+      {
+        "id": "3bc3d061-df5e-47a3-8a1b-90f770c53498",
+        "sku": "NL080012",
+        "name": "Bột Ngọt",
+        "type": "RAW_MATERIAL",
+        "forbidden": false
+      },
+      {
+        "id": "943b6a2c-a66b-455a-9c8f-bc8029aa93f1",
+        "sku": "NL070019",
+        "name": "Hải Sản Khô",
+        "type": "RAW_MATERIAL",
+        "forbidden": false
+      },
+      {
+        "id": "70196f64-4a11-4bf4-b50a-c038c057abb0",
+        "sku": "NL070011",
+        "name": "Chả Cá Thác Lác",
+        "type": "RAW_MATERIAL",
+        "forbidden": false
+      },
+      {
+        "id": "220ebc15-9bc4-4d26-83b7-54edcd4e4297",
+        "sku": "NL070010",
+        "name": "Chả Cá Ba Sa",
+        "type": "RAW_MATERIAL",
+        "forbidden": false
+      },
+      {
+        "id": "0ca63441-3b63-45de-88c3-2cce574fae5a",
+        "sku": "NL070005",
+        "name": "Mực Ống",
+        "type": "RAW_MATERIAL",
+        "forbidden": false
+      },
+      {
+        "id": "d03d651a-fad9-454b-ab8f-e16616246034",
+        "sku": "NL070002",
+        "name": "Tôm Sú",
+        "type": "RAW_MATERIAL",
+        "forbidden": false
+      },
+      {
+        "id": "43fe0ba1-ce85-482d-aa6d-68a291c63666",
+        "sku": "NL060001",
+        "name": "Cơm Sầu Riêng",
+        "type": "RAW_MATERIAL",
+        "forbidden": false
+      },
+      {
+        "id": "3c69550d-995f-4bea-a0de-0022d7ebf1ad",
+        "sku": "NL050011",
+        "name": "Giò Sống",
+        "type": "RAW_MATERIAL",
+        "forbidden": false
+      },
+      {
+        "id": "5eb466ca-b252-4401-8b88-bccb44300705",
+        "sku": "NL040001",
+        "name": "Nọng Heo/Má Heo",
+        "type": "RAW_MATERIAL",
+        "forbidden": false
+      },
+      {
+        "id": "264bae96-5a02-4ac5-9927-457fc07ec168",
+        "sku": "NL010094",
+        "name": "Tỏi Xay",
+        "type": "RAW_MATERIAL",
+        "forbidden": false
+      },
+      {
+        "id": "9ceb5a4f-7470-4dc1-b933-1186702bd40f",
+        "sku": "NL010091",
+        "name": "Sả Cây",
+        "type": "RAW_MATERIAL",
+        "forbidden": false
+      },
+      {
+        "id": "fbeffc6f-f3d2-4b2b-9133-e7e80da1f70a",
+        "sku": "NL010090",
+        "name": "Sả Bằm",
+        "type": "RAW_MATERIAL",
+        "forbidden": false
+      },
+      {
+        "id": "5c8fe3f0-57aa-47b2-89dc-f656ef0c2454",
+        "sku": "NL010080",
+        "name": "Củ Riềng",
+        "type": "RAW_MATERIAL",
+        "forbidden": false
+      },
+      {
+        "id": "956c838e-c0a1-4c73-8570-7ef7ba1cc77a",
+        "sku": "NL010074",
+        "name": "Ớt Hiểm Đỏ Xay",
+        "type": "RAW_MATERIAL",
+        "forbidden": false
+      },
+      {
+        "id": "8edc4455-e7a0-4cda-ae66-b195a95ffe00",
+        "sku": "NL010073",
+        "name": "Ớt Hiểm Đỏ",
+        "type": "RAW_MATERIAL",
+        "forbidden": false
+      },
+      {
+        "id": "d58e5440-a584-489b-88a1-29cb5d085321",
+        "sku": "NL010070",
+        "name": "Ngò Rí",
+        "type": "RAW_MATERIAL",
+        "forbidden": false
+      },
+      {
+        "id": "c033e9d8-2c03-405e-b22a-f6055c45457f",
+        "sku": "NL010069",
+        "name": "Ngò Gai",
+        "type": "RAW_MATERIAL",
+        "forbidden": false
+      },
+      {
+        "id": "e077a48a-7ed1-4426-bfc7-6f39d0987367",
+        "sku": "NL010064",
+        "name": "Nấm Rơm",
+        "type": "RAW_MATERIAL",
+        "forbidden": false
+      },
+      {
+        "id": "c42e07fd-128f-4612-838a-d4c09e33b469",
+        "sku": "NL010026",
+        "name": "Hành Tím",
+        "type": "RAW_MATERIAL",
+        "forbidden": false
+      },
+      {
+        "id": "c9e783f7-a497-420f-a054-6ea69f910358",
+        "sku": "NL010025",
+        "name": "Hành Tây",
+        "type": "RAW_MATERIAL",
+        "forbidden": false
+      },
+      {
+        "id": "0733187c-a9cd-47cf-9015-ea5d165658ed",
+        "sku": "NL010007",
+        "name": "Cần Tây",
+        "type": "RAW_MATERIAL",
+        "forbidden": false
+      },
+      {
+        "id": "b695acd9-9d63-4ee6-8e64-14910c5069c4",
+        "sku": "NL010004",
+        "name": "Cà Rốt",
+        "type": "RAW_MATERIAL",
+        "forbidden": false
+      },
+      {
+        "id": "66a29d8d-2c0c-45db-9698-3bbffc591814",
+        "sku": "NL010002",
+        "name": "Cà Chua Bi",
+        "type": "RAW_MATERIAL",
+        "forbidden": false
+      }
+    ]
+  },
+  "cleanup": {
+    "attempted": 0,
+    "deleted": [],
+    "failed": [],
+    "details": []
+  },
+  "erp_after_cleanup": {
+    "count": 58,
+    "sku_hien_co_tren_erp": [
+      "BTP00015",
+      "BTP00026",
+      "BTP00069",
+      "BTP00070",
+      "BTP00074",
+      "BTP00098",
+      "BTP00111",
+      "BTP00112",
+      "BTP00116",
+      "BTP00121",
+      "NL010002",
+      "NL010004",
+      "NL010007",
+      "NL010025",
+      "NL010026",
+      "NL010064",
+      "NL010069",
+      "NL010070",
+      "NL010073",
+      "NL010074",
+      "NL010080",
+      "NL010090",
+      "NL010091",
+      "NL010094",
+      "NL040001",
+      "NL050011",
+      "NL060001",
+      "NL070002",
+      "NL070005",
+      "NL070010",
+      "NL070011",
+      "NL070019",
+      "NL080012",
+      "NL080020",
+      "NL080025",
+      "NL080026",
+      "NL080030",
+      "NL080031",
+      "NL080035",
+      "NL080038",
+      "NL080041",
+      "NL080046",
+      "NL080053",
+      "NL080057",
+      "NL080063",
+      "NL080064",
+      "NL080071",
+      "NL080074",
+      "NL080078",
+      "NL080087",
+      "NL080098",
+      "NL080125",
+      "SP01001",
+      "SP02001",
+      "SP02003",
+      "SP08004",
+      "SP09006",
+      "SP11001"
+    ],
+    "records": [
+      {
+        "id": "0dba3ec8-0be1-42ba-a1c5-f6af69e31630",
+        "sku": "BTP00015",
+        "name": "BTP_Má heo nướng",
+        "type": "SEMI_FINISHED"
+      },
+      {
+        "id": "6d70b1b2-8294-4bb4-a8c5-dcba03559622",
+        "sku": "BTP00026",
+        "name": "Nhân Chả Giò Hải",
+        "type": "SEMI_FINISHED"
+      },
+      {
+        "id": "f09154cf-38c3-42b0-aea5-83d0304d2fa8",
+        "sku": "BTP00069",
+        "name": "Xốt Pad Thái",
+        "type": "SEMI_FINISHED"
+      },
+      {
+        "id": "a5e00194-b789-4590-9ad7-8029c6ae482e",
+        "sku": "BTP00070",
+        "name": "BTP_Xốt Suki Thái",
+        "type": "SEMI_FINISHED"
+      },
+      {
+        "id": "90a52a39-3fd4-4533-bb94-c1a65af538cf",
+        "sku": "BTP00074",
+        "name": "Xốt ướp thịt nướng",
+        "type": "SEMI_FINISHED"
+      },
+      {
+        "id": "04192a25-bb30-4b68-b9fc-df1cc15a3860",
+        "sku": "BTP00098",
+        "name": "Nước Me",
+        "type": "SEMI_FINISHED"
+      },
+      {
+        "id": "bd69bcbe-ce22-4f3f-8e6c-47b1d4cf0784",
+        "sku": "BTP00111",
+        "name": "Nhân Chả Cá Thái",
+        "type": "SEMI_FINISHED"
+      },
+      {
+        "id": "7169b520-5ee0-4135-a54d-2af5d2a4c9f4",
+        "sku": "BTP00112",
+        "name": "Xốt XO",
+        "type": "SEMI_FINISHED"
+      },
+      {
+        "id": "f1fa4273-d3e2-4957-aec2-938ccb25d0ac",
+        "sku": "BTP00116",
+        "name": "BTP_Bộ Hải Sản, Rau Nấm Pv Kèm Lẩu Tomyum HS",
+        "type": "SEMI_FINISHED"
+      },
+      {
+        "id": "ddcd27f7-a7d5-4d38-a9aa-99bebc49ccb0",
+        "sku": "BTP00121",
+        "name": "Nước Lẩu Tomyum",
+        "type": "SEMI_FINISHED"
+      },
+      {
+        "id": "66a29d8d-2c0c-45db-9698-3bbffc591814",
+        "sku": "NL010002",
+        "name": "Cà Chua Bi",
+        "type": "RAW_MATERIAL"
+      },
+      {
+        "id": "b695acd9-9d63-4ee6-8e64-14910c5069c4",
+        "sku": "NL010004",
+        "name": "Cà Rốt",
+        "type": "RAW_MATERIAL"
+      },
+      {
+        "id": "0733187c-a9cd-47cf-9015-ea5d165658ed",
+        "sku": "NL010007",
+        "name": "Cần Tây",
+        "type": "RAW_MATERIAL"
+      },
+      {
+        "id": "c9e783f7-a497-420f-a054-6ea69f910358",
+        "sku": "NL010025",
+        "name": "Hành Tây",
+        "type": "RAW_MATERIAL"
+      },
+      {
+        "id": "c42e07fd-128f-4612-838a-d4c09e33b469",
+        "sku": "NL010026",
+        "name": "Hành Tím",
+        "type": "RAW_MATERIAL"
+      },
+      {
+        "id": "e077a48a-7ed1-4426-bfc7-6f39d0987367",
+        "sku": "NL010064",
+        "name": "Nấm Rơm",
+        "type": "RAW_MATERIAL"
+      },
+      {
+        "id": "c033e9d8-2c03-405e-b22a-f6055c45457f",
+        "sku": "NL010069",
+        "name": "Ngò Gai",
+        "type": "RAW_MATERIAL"
+      },
+      {
+        "id": "d58e5440-a584-489b-88a1-29cb5d085321",
+        "sku": "NL010070",
+        "name": "Ngò Rí",
+        "type": "RAW_MATERIAL"
+      },
+      {
+        "id": "8edc4455-e7a0-4cda-ae66-b195a95ffe00",
+        "sku": "NL010073",
+        "name": "Ớt Hiểm Đỏ",
+        "type": "RAW_MATERIAL"
+      },
+      {
+        "id": "956c838e-c0a1-4c73-8570-7ef7ba1cc77a",
+        "sku": "NL010074",
+        "name": "Ớt Hiểm Đỏ Xay",
+        "type": "RAW_MATERIAL"
+      },
+      {
+        "id": "5c8fe3f0-57aa-47b2-89dc-f656ef0c2454",
+        "sku": "NL010080",
+        "name": "Củ Riềng",
+        "type": "RAW_MATERIAL"
+      },
+      {
+        "id": "fbeffc6f-f3d2-4b2b-9133-e7e80da1f70a",
+        "sku": "NL010090",
+        "name": "Sả Bằm",
+        "type": "RAW_MATERIAL"
+      },
+      {
+        "id": "9ceb5a4f-7470-4dc1-b933-1186702bd40f",
+        "sku": "NL010091",
+        "name": "Sả Cây",
+        "type": "RAW_MATERIAL"
+      },
+      {
+        "id": "264bae96-5a02-4ac5-9927-457fc07ec168",
+        "sku": "NL010094",
+        "name": "Tỏi Xay",
+        "type": "RAW_MATERIAL"
+      },
+      {
+        "id": "5eb466ca-b252-4401-8b88-bccb44300705",
+        "sku": "NL040001",
+        "name": "Nọng Heo/Má Heo",
+        "type": "RAW_MATERIAL"
+      },
+      {
+        "id": "3c69550d-995f-4bea-a0de-0022d7ebf1ad",
+        "sku": "NL050011",
+        "name": "Giò Sống",
+        "type": "RAW_MATERIAL"
+      },
+      {
+        "id": "43fe0ba1-ce85-482d-aa6d-68a291c63666",
+        "sku": "NL060001",
+        "name": "Cơm Sầu Riêng",
+        "type": "RAW_MATERIAL"
+      },
+      {
+        "id": "d03d651a-fad9-454b-ab8f-e16616246034",
+        "sku": "NL070002",
+        "name": "Tôm Sú",
+        "type": "RAW_MATERIAL"
+      },
+      {
+        "id": "0ca63441-3b63-45de-88c3-2cce574fae5a",
+        "sku": "NL070005",
+        "name": "Mực Ống",
+        "type": "RAW_MATERIAL"
+      },
+      {
+        "id": "220ebc15-9bc4-4d26-83b7-54edcd4e4297",
+        "sku": "NL070010",
+        "name": "Chả Cá Ba Sa",
+        "type": "RAW_MATERIAL"
+      },
+      {
+        "id": "70196f64-4a11-4bf4-b50a-c038c057abb0",
+        "sku": "NL070011",
+        "name": "Chả Cá Thác Lác",
+        "type": "RAW_MATERIAL"
+      },
+      {
+        "id": "943b6a2c-a66b-455a-9c8f-bc8029aa93f1",
+        "sku": "NL070019",
+        "name": "Hải Sản Khô",
+        "type": "RAW_MATERIAL"
+      },
+      {
+        "id": "3bc3d061-df5e-47a3-8a1b-90f770c53498",
+        "sku": "NL080012",
+        "name": "Bột Ngọt",
+        "type": "RAW_MATERIAL"
+      },
+      {
+        "id": "17606364-bc58-466e-8247-19a0417176f0",
+        "sku": "NL080020",
+        "name": "Dầu Hào Maggi",
+        "type": "RAW_MATERIAL"
+      },
+      {
+        "id": "5b51d691-60d6-42ba-8587-a989fa167cb8",
+        "sku": "NL080025",
+        "name": "Đường Cát Trắng",
+        "type": "RAW_MATERIAL"
+      },
+      {
+        "id": "66097fc9-acb6-44eb-95ff-9f36ab991df9",
+        "sku": "NL080026",
+        "name": "Đường Thốt Nốt",
+        "type": "RAW_MATERIAL"
+      },
+      {
+        "id": "4c27cda3-c3a2-4186-a73b-961da41c7456",
+        "sku": "NL080030",
+        "name": "Giấm Gạo",
+        "type": "RAW_MATERIAL"
+      },
+      {
+        "id": "81cbedd2-204b-46b4-88a9-c92cef8762b3",
+        "sku": "NL080031",
+        "name": "Hắc Xì Dầu",
+        "type": "RAW_MATERIAL"
+      },
+      {
+        "id": "4c43ea42-71eb-4a76-a1ff-4092b275fbcd",
+        "sku": "NL080035",
+        "name": "Hạt Nêm Knorr Gà",
+        "type": "RAW_MATERIAL"
+      },
+      {
+        "id": "c4376106-1a51-4911-8e6b-255ba29e8b08",
+        "sku": "NL080038",
+        "name": "Lá Chanh Thái",
+        "type": "RAW_MATERIAL"
+      },
+      {
+        "id": "d16c44ff-ccc6-41e4-8b04-e20f10d37b2c",
+        "sku": "NL080041",
+        "name": "Dầu Màu Điều",
+        "type": "RAW_MATERIAL"
+      },
+      {
+        "id": "fc61174e-437c-4805-98d8-db5494202883",
+        "sku": "NL080046",
+        "name": "Muối Sấy",
+        "type": "RAW_MATERIAL"
+      },
+      {
+        "id": "b6057f71-2f05-4b95-a9bf-e878c538f36e",
+        "sku": "NL080053",
+        "name": "Nước Mắm Liên Thành",
+        "type": "RAW_MATERIAL"
+      },
+      {
+        "id": "f7d48546-8563-450c-87cd-845971d3524d",
+        "sku": "NL080057",
+        "name": "Nước Tương Maggi",
+        "type": "RAW_MATERIAL"
+      },
+      {
+        "id": "b1795466-1a74-4527-abeb-088069415e93",
+        "sku": "NL080063",
+        "name": "Mayonnaise",
+        "type": "RAW_MATERIAL"
+      },
+      {
+        "id": "ddb4a560-d76b-4447-80f7-0eb389f4be05",
+        "sku": "NL080064",
+        "name": "Xốt Nướng Lee Kum Kee",
+        "type": "RAW_MATERIAL"
+      },
+      {
+        "id": "4a6e728f-1828-492e-8315-7078c364d7d2",
+        "sku": "NL080071",
+        "name": "Tiêu Trắng Xay",
+        "type": "RAW_MATERIAL"
+      },
+      {
+        "id": "2433fdd6-b588-464f-8eb5-5b732134b28d",
+        "sku": "NL080074",
+        "name": "Mắm Ruốc",
+        "type": "RAW_MATERIAL"
+      },
+      {
+        "id": "f9287a34-95d0-4744-a8d7-b9c3f753f1cb",
+        "sku": "NL080078",
+        "name": "Tương Cà",
+        "type": "RAW_MATERIAL"
+      },
+      {
+        "id": "fd2fab66-a493-4de6-ab30-f2d1dd72034e",
+        "sku": "NL080087",
+        "name": "Dầu Tỏi",
+        "type": "RAW_MATERIAL"
+      },
+      {
+        "id": "c10e22e3-0809-4aa6-96e1-39a271075e5f",
+        "sku": "NL080098",
+        "name": "Cà Ri Đỏ",
+        "type": "RAW_MATERIAL"
+      },
+      {
+        "id": "7e1406e3-8c1e-43c1-b58d-390dd8d131c5",
+        "sku": "NL080125",
+        "name": "Sữa Hoa Hồng",
+        "type": "RAW_MATERIAL"
+      },
+      {
+        "id": "92cd695f-630c-4fb8-921c-8e38219238bf",
+        "sku": "SP01001",
+        "name": "Má heo nướng Nam Chim Cheo",
+        "type": "FINISHED_GOOD"
+      },
+      {
+        "id": "a0b3ecde-aa25-43e3-8aed-41fdc83deb03",
+        "sku": "SP02001",
+        "name": "Chả giò Hải sản - Sầu riêng",
+        "type": "FINISHED_GOOD"
+      },
+      {
+        "id": "cc3c7325-bf7a-49c2-8ab4-fd247303cc55",
+        "sku": "SP02003",
+        "name": "Chả Cá Chiên",
+        "type": "FINISHED_GOOD"
+      },
+      {
+        "id": "9da055a8-e08b-4639-8fa6-401fad23848e",
+        "sku": "SP08004",
+        "name": "Hủ Tiếu Hải Sản (Pad Thái Hải Sản)",
+        "type": "FINISHED_GOOD"
+      },
+      {
+        "id": "2222acbb-81b2-42a6-a4bd-7c11d76ef905",
+        "sku": "SP09006",
+        "name": "Cơm Chiên Mắm Ruốc",
+        "type": "FINISHED_GOOD"
+      },
+      {
+        "id": "70e973ae-43da-4eff-803f-d0dfbf1120e1",
+        "sku": "SP11001",
+        "name": "Lẩu Tomyum Hải Sản",
+        "type": "FINISHED_GOOD"
+      }
+    ]
+  },
+  "comparison": {
+    "sku_trong_file": [
+      "BTP00015",
+      "BTP00026",
+      "BTP00069",
+      "BTP00070",
+      "BTP00074",
+      "BTP00098",
+      "BTP00111",
+      "BTP00112",
+      "BTP00116",
+      "BTP00121",
+      "NL010002",
+      "NL010004",
+      "NL010007",
+      "NL010025",
+      "NL010026",
+      "NL010064",
+      "NL010069",
+      "NL010070",
+      "NL010073",
+      "NL010074",
+      "NL010080",
+      "NL010090",
+      "NL010091",
+      "NL010094",
+      "NL040001",
+      "NL050011",
+      "NL060001",
+      "NL070002",
+      "NL070005",
+      "NL070010",
+      "NL070011",
+      "NL070019",
+      "NL080012",
+      "NL080020",
+      "NL080025",
+      "NL080026",
+      "NL080030",
+      "NL080031",
+      "NL080035",
+      "NL080038",
+      "NL080041",
+      "NL080046",
+      "NL080053",
+      "NL080057",
+      "NL080063",
+      "NL080064",
+      "NL080071",
+      "NL080074",
+      "NL080078",
+      "NL080087",
+      "NL080098",
+      "NL080125",
+      "SP01001",
+      "SP02001",
+      "SP02003",
+      "SP08004",
+      "SP09006",
+      "SP11001"
+    ],
+    "sku_du": [],
+    "sku_thieu": [],
+    "erp_sku_count": 58,
+    "source_sku_count": 58,
+    "erp_sku_count_equals_source_sku_count": true,
+    "erp_sku_set_equals_source_sku_set": true,
+    "pass": true
+  }
+}

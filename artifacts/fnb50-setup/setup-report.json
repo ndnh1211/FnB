@@ -1,0 +1,237 @@
+{
+  "workbook": "C:\\Users\\Admin\\Downloads\\PnL FnB (50 đơn).xlsx",
+  "source_counts": {
+    "finished": 6,
+    "semi": 10,
+    "raw": 42,
+    "total": 58
+  },
+  "raw_price_conflicts": [
+    {
+      "sku": "NL010070",
+      "prices": [
+        66641,
+        111167
+      ]
+    },
+    {
+      "sku": "NL010094",
+      "prices": [
+        40824,
+        41750
+      ]
+    },
+    {
+      "sku": "NL080025",
+      "prices": [
+        32710,
+        224719
+      ]
+    },
+    {
+      "sku": "NL080035",
+      "prices": [
+        142857,
+        213483
+      ]
+    },
+    {
+      "sku": "NL080038",
+      "prices": [
+        275000,
+        281000
+      ]
+    },
+    {
+      "sku": "NL080046",
+      "prices": [
+        9524,
+        10417
+      ]
+    },
+    {
+      "sku": "NL080053",
+      "prices": [
+        10885,
+        25545
+      ]
+    }
+  ],
+  "products": {
+    "created": [],
+    "updated": [
+      "NL010002",
+      "NL010004",
+      "NL010007",
+      "NL010025",
+      "NL010026",
+      "NL010064",
+      "NL010069",
+      "NL010070",
+      "NL010073",
+      "NL010074",
+      "NL010080",
+      "NL010090",
+      "NL010091",
+      "NL010094",
+      "NL040001",
+      "NL050011",
+      "NL060001",
+      "NL070002",
+      "NL070005",
+      "NL070010",
+      "NL070011",
+      "NL070019",
+      "NL080012",
+      "NL080020",
+      "NL080025",
+      "NL080026",
+      "NL080030",
+      "NL080031",
+      "NL080035",
+      "NL080038",
+      "NL080041",
+      "NL080046",
+      "NL080053",
+      "NL080057",
+      "NL080063",
+      "NL080064",
+      "NL080071",
+      "NL080074",
+      "NL080078",
+      "NL080087",
+      "NL080098",
+      "NL080125",
+      "BTP00015",
+      "BTP00026",
+      "BTP00069",
+      "BTP00070",
+      "BTP00074",
+      "BTP00098",
+      "BTP00111",
+      "BTP00112",
+      "BTP00116",
+      "BTP00121"
+    ],
+    "skipped": [],
+    "failed": [
+      {
+        "sku": "SP01001",
+        "reason": "Create failed: 400 {\"request_id\": \"39ea59d1-7626-4f1b-842f-2d434772f9cb\", \"error\": \"Bad request\", \"message\": \"Invalid price id\"}"
+      },
+      {
+        "sku": "SP02001",
+        "reason": "Create failed: 400 {\"request_id\": \"99311f61-9bf3-4fcf-bb1a-c2638a57fd5e\", \"error\": \"Bad request\", \"message\": \"Invalid price id\"}"
+      },
+      {
+        "sku": "SP02003",
+        "reason": "Create failed: 400 {\"request_id\": \"2eec7123-cc75-41f2-8db0-ce787e085a77\", \"error\": \"Bad request\", \"message\": \"Invalid price id\"}"
+      },
+      {
+        "sku": "SP08004",
+        "reason": "Create failed: 400 {\"request_id\": \"29a80a5a-200e-414e-a433-234a434d46ee\", \"error\": \"Bad request\", \"message\": \"Invalid price id\"}"
+      },
+      {
+        "sku": "SP09006",
+        "reason": "Create failed: 400 {\"request_id\": \"e079eb07-abe1-4b51-a422-9b2f6fd56dd0\", \"error\": \"Bad request\", \"message\": \"Invalid price id\"}"
+      },
+      {
+        "sku": "SP11001",
+        "reason": "Create failed: 400 {\"request_id\": \"0d2ac3e8-958c-4bf1-aa04-62be005b4794\", \"error\": \"Bad request\", \"message\": \"Invalid price id\"}"
+      }
+    ]
+  },
+  "supplier_prices": {
+    "created": [
+      "NL010002",
+      "NL010004",
+      "NL010007",
+      "NL010025",
+      "NL010026",
+      "NL010064",
+      "NL010069",
+      "NL010070",
+      "NL010073",
+      "NL010074",
+      "NL010080",
+      "NL010090",
+      "NL010091",
+      "NL010094",
+      "NL040001",
+      "NL050011",
+      "NL060001",
+      "NL070002",
+      "NL070005",
+      "NL070010",
+      "NL070011",
+      "NL070019",
+      "NL080012",
+      "NL080020",
+      "NL080025",
+      "NL080026",
+      "NL080030",
+      "NL080031",
+      "NL080035",
+      "NL080038",
+      "NL080041",
+      "NL080046",
+      "NL080053",
+      "NL080057",
+      "NL080063",
+      "NL080064",
+      "NL080071",
+      "NL080074",
+      "NL080078",
+      "NL080087",
+      "NL080098",
+      "NL080125"
+    ],
+    "skipped": [],
+    "failed": []
+  },
+  "purchase_order": {
+    "id": "91de2222-019f-4121-85fb-4c7a98cb1af4",
+    "number": "POO00000003",
+    "status": "COMPLETED",
+    "line_count": 42
+  },
+  "verification": {
+    "erp_sku_count": 52,
+    "source_sku_count": 58,
+    "missing_skus": [
+      "SP01001",
+      "SP02001",
+      "SP02003",
+      "SP08004",
+      "SP09006",
+      "SP11001"
+    ],
+    "extra_skus": [],
+    "published_finished_goods": [
+      {
+        "sku": "SP01001",
+        "publish": false
+      },
+      {
+        "sku": "SP02001",
+        "publish": false
+      },
+      {
+        "sku": "SP02003",
+        "publish": false
+      },
+      {
+        "sku": "SP08004",
+        "publish": false
+      },
+      {
+        "sku": "SP09006",
+        "publish": false
+      },
+      {
+        "sku": "SP11001",
+        "publish": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,123 @@
+F&B POS
+POS
+Bàn
+Đơn hàng
+Bếp
+Khách hàng
+Đặt bàn
+Báo cáo
+Cài đặt
+Tải lại trang
+Thông báo
+Đăng xuất
+Bảng điều khiển
+Tổng kết ca
+Hiệu suất nhân viên
+Tổng kết ca
+Đang mở
+Default
+FNB_10 đơn
+POS
+Mở ca: 13:52 04-06 (2h 27m)
+
+DOANH THU THUẦN
+
+3.968.476 đ
+
+TỔNG ĐƠN
+
+16
+
+TRUNG BÌNH/ĐƠN
+
+248.030 đ
+
+GIẢM GIÁ
+
+115.000 đ
+
+Tổng quan
+Thanh toán
+Sản phẩm
+Đơn hàng
+
+DOANH THU THUẦN
+
+3.968.476 đ
+
+Doanh thu gộp
+
+3.772.000 đ
+
+Giảm giá
+
+-115.000 đ
+
+Hoàn trả
+
+-0 đ
+
+Két tiền
+Tiền đầu ca
+0 đ
+Tiền kỳ vọng
+3.968.476 đ
+Quỹ
+Quỹ đầu ca
+0 đ
+Quỹ kỳ vọng
+0 đ
+Doanh thu ca này theo phương thức
+
+Chỉ tính các đơn MỞ trong ca này, không gồm pay-off đơn ca trước
+
+Tiền mặt
+3.968.476 đ
+Chuyển khoản
+0 đ
+Nộp vào
+Chi ra
+
+6 đơn chưa thanh toán
+
+1.289.520 đ
+
+Bấm vào đơn để mở chi tiết và thu tiền.
+
+#SOO00000006
+Chưa thanh toán
+Đã hủy
+
+· 14:57 04-06
+
+214.920 đ
+#SOO00000005
+Chưa thanh toán
+Đã hủy
+
+· 14:52 04-06
+
+214.920 đ
+#SOO00000004
+Chưa thanh toán
+Đã hủy
+
+· 14:50 04-06
+
+214.920 đ
+#SOO00000003
+Chưa thanh toán
+Đã hủy
+
+· 14:47 04-06
+
+214.920 đ
+#SOO00000002
+Chưa thanh toán
+Đã hủy
+
+· 14:44 04-06
+
+214.920 đ
++1 Đơn hàng
+Đóng ca

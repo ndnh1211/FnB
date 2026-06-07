@@ -1,0 +1,28 @@
+F&B POS
+POS
+Bàn
+Đơn hàng
+Bếp
+Khách hàng
+Đặt bàn
+Báo cáo
+Cài đặt
+Tải lại trang
+Thông báo
+Đăng xuất
+chế biến
+1 phiếu
+Bếp
+Điều phối
+chế biến
+Mới
+0
+Đang làm
+0
+Sẵn sàng
+1
+#SOO00000168
+MĐ
+4088:17
+1× Chả giò Hải sản - Sầu riêng
+Gọi lại

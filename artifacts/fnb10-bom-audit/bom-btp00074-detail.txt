@@ -1,0 +1,103 @@
+All branches
+CRM
+Product
+Order
+Purchase Order
+F&B
+POS
+Inventory
+Manufactory
+Customers
+Financial
+Approval
+Toggle Sidebar
+Manufactory
+BoM
+BoM Detail
+F
+BoM Details
+#BOM00000007
+Default
+Active
+BoM Name / Title:
+—
+Variant:
+Xốt ướp thịt nướng
+Unit:
+—
+Product Type:
+Semi-Finished
+Version:
+1
+Note:
+
+—
+
+Effective Date:
+03/06/2026
+Material Components
+Process
+Material / Component	Unit	Scrap rate	Quantity	Cost Price	Total	Require full
+
+Tỏi Xay
+SKU: NL010094
+	—	0%	12.86	$40,824.00	$524,996.64	
+
+Lá Chanh Thái
+SKU: NL080038
+	—	0%	0.32	$275,000.00	$88,000.00	
+
+Ớt Hiểm Đỏ Xay
+SKU: NL010074
+	—	0%	0.32	$0.00	$0.00	
+
+Ngò Rí
+SKU: NL010070
+	—	0%	12.86	$66,641.00	$857,003.26	
+
+Sả Bằm
+SKU: NL010090
+	—	0%	6.43	$0.00	$0.00	
+
+Nước Mắm Liên Thành
+SKU: NL080053
+	—	0%	3.21	$25,545.00	$81,999.45	
+
+Tiêu Trắng Xay
+SKU: NL080071
+	—	0%	0.64	$0.00	$0.00	
+
+Muối Sấy
+SKU: NL080046
+	—	0%	0.96	$10,417.00	$10,000.32	
+
+Xốt Nướng Lee Kum Kee
+SKU: NL080064
+	—	0%	6.43	$0.00	$0.00	
+
+Nước Tương Maggi
+SKU: NL080057
+	—	0%	12.86	$0.00	$0.00	
+
+Dầu Hào Maggi
+SKU: NL080020
+	—	0%	19.29	$0.00	$0.00	
+
+Hạt Nêm Knorr Gà
+SKU: NL080035
+	—	0%	1.61	$142,857.00	$229,999.77	
+
+Dầu Màu Điều
+SKU: NL080041
+	—	0%	3.21	$0.00	$0.00	
+
+Bột Ngọt
+SKU: NL080012
+	—	0%	3.21	$0.00	$0.00	
+
+Đường Cát Trắng
+SKU: NL080025
+	—	0%	3.21	$32,710.00	$104,999.10	
+Deactivate
+Create manufacturing order
+Edit

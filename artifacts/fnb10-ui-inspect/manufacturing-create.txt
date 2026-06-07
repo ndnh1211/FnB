@@ -1,0 +1,63 @@
+All branches
+CRM
+Product
+Order
+Purchase Order
+F&B
+POS
+Inventory
+Manufactory
+Customers
+Financial
+Approval
+Toggle Sidebar
+Manufactory
+Manufacturing Order
+Add Manufacturing Order
+F
+Title
+*
+Reference
+Select…
+Variant
+*
+Select variant
+Quantity
+*
+Version
+*
+Select…
+Warehouse
+*
+Select warehouse
+WIP Location
+Search location...
+Planned start date
+*
+Pick a date
+Planned end date
+*
+Pick a date
+Note
+Tags
+Documents
+
+Drag and drop here or Upload
+
+PDF, DOCX, TXT, or CSV files
+
+Material Components
+Process
+Add
+Material / Component*	Unit	Scrap rate	Quantity*	
+Cost Price
+	
+Total
+	Actual	Require full	
+
+
+Nothing in here
+
+Add
+Back
+Add

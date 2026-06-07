@@ -1,0 +1,139 @@
+{
+  "supplierPriceUpdates": [
+    {
+      "sku": "AL002",
+      "status": "UPDATED",
+      "currentPrice": 20,
+      "targetCost": 20000,
+      "detail": "a308fe43-efdf-429c-9a2b-8cf423e4217b"
+    },
+    {
+      "sku": "AL003",
+      "status": "UPDATED",
+      "currentPrice": 24,
+      "targetCost": 24000,
+      "detail": "fb3b2de7-d18e-45fa-abf7-f3330fc9bfc4"
+    },
+    {
+      "sku": "AL004",
+      "status": "UPDATED",
+      "currentPrice": 55,
+      "targetCost": 55000,
+      "detail": "3e0a1ae5-62ac-4bd8-acd9-d02f52f8e015"
+    },
+    {
+      "sku": "SP01001",
+      "status": "UPDATED",
+      "currentPrice": 139.811,
+      "targetCost": 139811,
+      "detail": "985b1b34-c178-4930-aedf-f90ae19cd24e"
+    },
+    {
+      "sku": "SP02001",
+      "status": "UPDATED",
+      "currentPrice": 20.384,
+      "targetCost": 20384,
+      "detail": "f0d8fb17-1aee-4cb9-a155-897ab53da09a"
+    },
+    {
+      "sku": "SP02003",
+      "status": "UPDATED",
+      "currentPrice": 38.905,
+      "targetCost": 38905,
+      "detail": "cc5c9225-6aed-49b9-92b9-ae34e11e715c"
+    },
+    {
+      "sku": "SP08004",
+      "status": "UPDATED",
+      "currentPrice": 3.873,
+      "targetCost": 3873,
+      "detail": "7da4e74b-3651-45a5-b5bf-bc243f2ce8c5"
+    },
+    {
+      "sku": "SP09006",
+      "status": "UPDATED",
+      "currentPrice": 4.833,
+      "targetCost": 4833,
+      "detail": "13e83a53-b430-43fb-bcd0-be1705b767e6"
+    },
+    {
+      "sku": "SP11001",
+      "status": "UPDATED",
+      "currentPrice": 190.597,
+      "targetCost": 190597,
+      "detail": "9c6428d1-18b9-4a8d-8074-718e2483d915"
+    },
+    {
+      "sku": "AL001",
+      "status": "SKIPPED",
+      "currentPrice": 18000,
+      "targetCost": 18000
+    }
+  ],
+  "poUpdate": {
+    "status": "UPDATED",
+    "detail": "e02e40ae-ef24-4695-b3bd-b8e57ace2ba4"
+  },
+  "verification": [
+    {
+      "sku": "AL001",
+      "poUnitPrice": 18000,
+      "inventoryCost": 18000,
+      "status": "MATCH"
+    },
+    {
+      "sku": "AL002",
+      "poUnitPrice": 20000,
+      "inventoryCost": 20000,
+      "status": "MATCH"
+    },
+    {
+      "sku": "AL003",
+      "poUnitPrice": 24000,
+      "inventoryCost": 24000,
+      "status": "MATCH"
+    },
+    {
+      "sku": "AL004",
+      "poUnitPrice": 55000,
+      "inventoryCost": 55000,
+      "status": "MATCH"
+    },
+    {
+      "sku": "SP01001",
+      "poUnitPrice": 139811,
+      "inventoryCost": 139811,
+      "status": "MATCH"
+    },
+    {
+      "sku": "SP02001",
+      "poUnitPrice": 20384,
+      "inventoryCost": 20384,
+      "status": "MATCH"
+    },
+    {
+      "sku": "SP02003",
+      "poUnitPrice": 38905,
+      "inventoryCost": 38905,
+      "status": "MATCH"
+    },
+    {
+      "sku": "SP08004",
+      "poUnitPrice": 3873,
+      "inventoryCost": 3873,
+      "status": "MATCH"
+    },
+    {
+      "sku": "SP09006",
+      "poUnitPrice": 4833,
+      "inventoryCost": 4833,
+      "status": "MATCH"
+    },
+    {
+      "sku": "SP11001",
+      "poUnitPrice": 190597,
+      "inventoryCost": 190597,
+      "status": "MATCH"
+    }
+  ]
+}

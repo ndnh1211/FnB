@@ -1,0 +1,6 @@
+{
+  "baseUrl": "https://fnb-pos.onexeos.com/pos",
+  "username": "FnB_test",
+  "password": "Admin@123",
+  "erpUrl": "https://app.onexeos.com"
+}

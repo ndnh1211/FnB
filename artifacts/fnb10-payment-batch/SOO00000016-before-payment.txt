@@ -1,0 +1,59 @@
+F&B POS
+POS
+Bàn
+Đơn hàng
+Bếp
+Khách hàng
+Đặt bàn
+Báo cáo
+Cài đặt
+Tải lại trang
+Thông báo
+Đăng xuất
+Lịch sử đơn
+#SOO00000016
+Mang đi
+
+47m
+
+Chờ xử lý
+Chưa thanh toán
+
+Đơn đã sẵn sàng giao khách
+
+Bếp đã chuẩn bị xong đơn mang đi này. Hãy giao cho khách.
+
+Danh sách món
+1.0×
+Chả giò Hải sản - Sầu riêng
+Đã gửi
+Đã phục vụ
+159.000 đ
+VAT 8% · 12.392 đ
+167.294 đ
+1.0×
+Heineken
+Đã gửi
+Đã phục vụ
+39.000 đ
+VAT 10% · 3.799 đ
+41.794 đ
+1.0×
+Cơm Chiên Mắm Ruốc
+Đã gửi
+Đã phục vụ
+145.000 đ
+VAT 8% · 11.301 đ
+152.564 đ
+1.0×
+Strongbow
+Đã gửi
+Đã phục vụ
+45.000 đ
+VAT 10% · 4.384 đ
+48.224 đ
+Giảm đơn hàng
+-10.000 đ
+Tổng cộng
+409.877 đ
+Thanh toán · 409.877 đ

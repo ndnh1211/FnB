@@ -1,0 +1,113 @@
+{
+  "executedAt": "2026-06-04T08:28:40.577Z",
+  "note": "Reconciled from live tenant after updated source file. Old test orders were canceled; 10 new workbook-aligned draft orders exist.",
+  "canceled_test_orders": [
+    {
+      "number": "SOO00000001",
+      "status": "CANCELLED"
+    },
+    {
+      "number": "SOO00000002",
+      "status": "CANCELLED"
+    },
+    {
+      "number": "SOO00000003",
+      "status": "CANCELLED"
+    },
+    {
+      "number": "SOO00000004",
+      "status": "CANCELLED"
+    },
+    {
+      "number": "SOO00000005",
+      "status": "CANCELLED"
+    },
+    {
+      "number": "SOO00000006",
+      "status": "CANCELLED"
+    }
+  ],
+  "created_orders": [
+    {
+      "source_code": "MO-011",
+      "system_order_number": "SOO00000007",
+      "expected_total": 195252,
+      "actual_total": 195252.63,
+      "status": "DRAFT",
+      "payment_status": "UNPAID"
+    },
+    {
+      "source_code": "MO-012",
+      "system_order_number": "SOO00000008",
+      "expected_total": 442200,
+      "actual_total": 442200,
+      "status": "DRAFT",
+      "payment_status": "UNPAID"
+    },
+    {
+      "source_code": "MO-013",
+      "system_order_number": "SOO00000009",
+      "expected_total": 493974,
+      "actual_total": 493974.45,
+      "status": "DRAFT",
+      "payment_status": "UNPAID"
+    },
+    {
+      "source_code": "MO-014",
+      "system_order_number": "SOO00000010",
+      "expected_total": 313987,
+      "actual_total": 313987.69,
+      "status": "DRAFT",
+      "payment_status": "UNPAID"
+    },
+    {
+      "source_code": "MO-015",
+      "system_order_number": "SOO00000011",
+      "expected_total": 455860,
+      "actual_total": 455859.31,
+      "status": "DRAFT",
+      "payment_status": "UNPAID"
+    },
+    {
+      "source_code": "MO-016",
+      "system_order_number": "SOO00000012",
+      "expected_total": 199500,
+      "actual_total": 199500,
+      "status": "DRAFT",
+      "payment_status": "UNPAID"
+    },
+    {
+      "source_code": "MO-017",
+      "system_order_number": "SOO00000013",
+      "expected_total": 481206,
+      "actual_total": 481206.08,
+      "status": "DRAFT",
+      "payment_status": "UNPAID"
+    },
+    {
+      "source_code": "MO-018",
+      "system_order_number": "SOO00000014",
+      "expected_total": 574299,
+      "actual_total": 574299.21,
+      "status": "DRAFT",
+      "payment_status": "UNPAID"
+    },
+    {
+      "source_code": "MO-019",
+      "system_order_number": "SOO00000015",
+      "expected_total": 402320,
+      "actual_total": 402320,
+      "status": "DRAFT",
+      "payment_status": "UNPAID"
+    },
+    {
+      "source_code": "MO-020",
+      "system_order_number": "SOO00000016",
+      "expected_total": 409877,
+      "actual_total": 409876.7,
+      "status": "DRAFT",
+      "payment_status": "UNPAID"
+    }
+  ],
+  "failed": []
+}

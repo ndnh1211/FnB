@@ -1,0 +1,90 @@
+{
+  "created": [
+    {
+      "code": "SP01001",
+      "quantity": 3,
+      "cost": 137155,
+      "stock_entry_id": "9c692a7a-7552-4e1c-9ab8-42099394d86e",
+      "stock_entry_number": "SE00000021"
+    },
+    {
+      "code": "SP02001",
+      "quantity": 4,
+      "cost": 30613,
+      "stock_entry_id": "e55c6528-0edf-4c45-aaa1-012101cf278f",
+      "stock_entry_number": "SE00000022"
+    },
+    {
+      "code": "SP02003",
+      "quantity": 3,
+      "cost": 27290,
+      "stock_entry_id": "51cb20e1-3660-4ada-8494-e20c27fa09c5",
+      "stock_entry_number": "SE00000023"
+    },
+    {
+      "code": "SP08004",
+      "quantity": 4,
+      "cost": 90625,
+      "stock_entry_id": "624c0d5f-7023-4567-9ebd-c568144ba71f",
+      "stock_entry_number": "SE00000024"
+    },
+    {
+      "code": "SP09006",
+      "quantity": 3,
+      "cost": 42000,
+      "stock_entry_id": "66f0868c-2f16-4c5d-a652-d138240f2794",
+      "stock_entry_number": "SE00000025"
+    },
+    {
+      "code": "SP11001",
+      "quantity": 6,
+      "cost": 47800,
+      "stock_entry_id": "37bdac13-dc75-46af-aa95-cc9ed4f33ba4",
+      "stock_entry_number": "SE00000026"
+    }
+  ],
+  "finalInventory": [
+    {
+      "code": "SP01001",
+      "expected_cost": 137155,
+      "on_hand": 9,
+      "available": 9,
+      "actual_cost": 137155
+    },
+    {
+      "code": "SP02001",
+      "expected_cost": 30613,
+      "on_hand": 8,
+      "available": 8,
+      "actual_cost": 30613
+    },
+    {
+      "code": "SP02003",
+      "expected_cost": 27290,
+      "on_hand": 6,
+      "available": 6,
+      "actual_cost": 27290
+    },
+    {
+      "code": "SP08004",
+      "expected_cost": 90625,
+      "on_hand": 8,
+      "available": 8,
+      "actual_cost": 90625
+    },
+    {
+      "code": "SP09006",
+      "expected_cost": 42000,
+      "on_hand": 3,
+      "available": 3,
+      "actual_cost": 42000
+    },
+    {
+      "code": "SP11001",
+      "expected_cost": 47800,
+      "on_hand": 6,
+      "available": 6,
+      "actual_cost": 47800
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "executedAt": "2026-06-04T08:57:12.425Z",
+  "paid": [
+    {
+      "number": "SOO00000007",
+      "id": "ef642ca1-4aee-40a1-bed4-2c2c8b045b53",
+      "before_status": "PENDING",
+      "before_payment_status": "UNPAID",
+      "after_status": "COMPLETED",
+      "after_payment_status": "PAID",
+      "total": "195252.63"
+    },
+    {
+      "number": "SOO00000008",
+      "id": "80a4b026-6349-4cda-9376-061e7a3d85cc",
+      "before_status": "PENDING",
+      "before_payment_status": "UNPAID",
+      "after_status": "COMPLETED",
+      "after_payment_status": "PAID",
+      "total": "442200.0"
+    },
+    {
+      "number": "SOO00000009",
+      "id": "1c086258-862c-4706-b96c-2e6575279e5a",
+      "before_status": "PENDING",
+      "before_payment_status": "UNPAID",
+      "after_status": "COMPLETED",
+      "after_payment_status": "PAID",
+      "total": "493974.45"
+    },
+    {
+      "number": "SOO00000010",
+      "id": "22d25a8d-2f80-4d09-b628-549d43908007",
+      "before_status": "PENDING",
+      "before_payment_status": "UNPAID",
+      "after_status": "COMPLETED",
+      "after_payment_status": "PAID",
+      "total": "313987.69"
+    },
+    {
+      "number": "SOO00000011",
+      "id": "39cdf339-8004-4bb1-9040-870095a3b2db",
+      "before_status": "PENDING",
+      "before_payment_status": "UNPAID",
+      "after_status": "COMPLETED",
+      "after_payment_status": "PAID",
+      "total": "455859.31"
+    },
+    {
+      "number": "SOO00000012",
+      "id": "0af4ebd4-d62e-4125-afdb-98f7828f3374",
+      "before_status": "PENDING",
+      "before_payment_status": "UNPAID",
+      "after_status": "COMPLETED",
+      "after_payment_status": "PAID",
+      "total": "199500.0"
+    },
+    {
+      "number": "SOO00000013",
+      "id": "b5828321-3834-4149-85ae-397d1c7e902f",
+      "before_status": "PENDING",
+      "before_payment_status": "UNPAID",
+      "after_status": "COMPLETED",
+      "after_payment_status": "PAID",
+      "total": "481206.08"
+    },
+    {
+      "number": "SOO00000014",
+      "id": "34d5a9af-eb84-47c4-9aa8-fb20e2b6a4e1",
+      "before_status": "PENDING",
+      "before_payment_status": "UNPAID",
+      "after_status": "COMPLETED",
+      "after_payment_status": "PAID",
+      "total": "574299.21"
+    },
+    {
+      "number": "SOO00000015",
+      "id": "15b6b421-161f-40ce-9827-073931c2e08b",
+      "before_status": "PENDING",
+      "before_payment_status": "UNPAID",
+      "after_status": "COMPLETED",
+      "after_payment_status": "PAID",
+      "total": "402320.0"
+    },
+    {
+      "number": "SOO00000016",
+      "id": "4727d2a7-f46e-4b23-96fc-9a7d11805a83",
+      "before_status": "PENDING",
+      "before_payment_status": "UNPAID",
+      "after_status": "COMPLETED",
+      "after_payment_status": "PAID",
+      "total": "409876.7"
+    }
+  ],
+  "failed": []
+}

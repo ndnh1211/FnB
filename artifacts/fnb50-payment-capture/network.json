@@ -1,0 +1,789 @@
+[
+  {
+    "kind": "request",
+    "type": "document",
+    "method": "GET",
+    "url": "https://fnb-pos.onexeos.com/login",
+    "postData": null
+  },
+  {
+    "kind": "response",
+    "type": "document",
+    "method": "GET",
+    "url": "https://fnb-pos.onexeos.com/login",
+    "status": 200,
+    "bodySnippet": "<!DOCTYPE html><html lang=\"vi\" data-onex-source=\"src/app/layout.tsx:44:5\"><head data-onex-source=\"src/app/layout.tsx:45:7\"><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover, user-scalable=no\"/><link rel=\"stylesheet\" href=\"/_next/static/css/718602c2f4db5b98.css\" data-precedence=\"next\"/><link rel=\"stylesheet\" href=\"/_next/static/css/756b2273536df4ef.css\" data-precedence=\"next\"/><link rel=\"preload\" as=\"script\" fetchPriority=\"low\" href=\"/_next/static/chunks/webpack-1efea120498999d8.js\"/><script src=\"/_next/static/chunks/fd9d1056-84b865790237b486.js\" async=\"\"></script><script src=\"/_next/static/chunks/2117-146874c363b52fd1.js\" async=\"\"></script><script src=\"/_next/static/chunks/main-app-5294d1645fe5526e.js\" async=\"\"></script><script src=\"/_next/static/chunks/6137-4dc78bf963e49844.js\" async=\"\"></script><script src=\"/_next/static/chunks/8452-4e851665e7d9bdb3.js\" async=\"\"></script><script src=\"/_next/static/chunks/9930-29d236f0c180abb0.js\" async=\"\"></script><script src=\"/_next/static/chunks/208-11c9cece74618fe3.js\" async=\"\"></script><script src=\"/_next/static/chunks/4438-9b35a765225e775e.js\" async=\"\"></script><script src=\"/_next/static/chunks/app/login/page-c650f73636eef0c7.js\" async=\"\"></script><script src=\"/_next/static/chunks/1632-c6de7cb38ce42881.js\" async=\"\"></script><script src=\"/_next/static/chunks/950-4eb5027671a85412.js\" async=\"\"></script><script src=\"/_next/static/chunks/7953-ec29d429e91b007c.js\" async=\"\"></script><script src=\"/_next/static/chunks/app/layout-c58d4a1b72838278.js\" async=\"\"></script><script src=\"/_next/static/chunks/app/error-81aae8ab915ce0bb.js\" async=\"\"></script><link rel=\"apple-touch-icon\" href=\"/icons/apple-touch-icon.png\" data-onex-source=\"src/app/layout.tsx:46:9\"/><meta name=\"theme-color\" content=\"#F59E0B\"/><title>F&amp;B Staff POS</title><meta name=\"description\" content=\"Restaurant staff POS and kitchen management\"/><link rel=\"manifest\" href=\"/manifest.json\" crossorigin=\"use-credentials\"/><meta name=\"apple-mobile-web-app-capable\" content=\"yes\"/><meta name=\"apple-mobile-web-app-title\" content=\"F&amp;B POS\"/><meta name=\"apple-mobile-web-app-status-bar-style\" content=\"default\"/><meta name=\"next-size-adjust\"/><script src=\"/_next/static/chunks/polyfills-42372ed130431b0a.js\" noModule=\"\"></script></head><body class=\"__variable_53f134 font-sans antialiased\" data-onex-source=\"src/app/layout.tsx:48:7\"><script>((e,t,n,a,r,i,o,s)=>{let c=document.documentElement,l=[\"light\",\"dark\"];function u(t){(Array.isArray(e)?e:[e]).forEach(e=>{let n=\"class\"===e,a=n&&i?r.map(e=>i[e]||e):r;n?(c.classList.remove(...a),c.classList.add(i&&i[t]?i[t]:t)):c.setAttribute(e,t)}),s&&l.includes(t)&&(c.style.colorScheme=t)}if(a)u(a);else try{let e=localStorage.getItem(t)||n,a=o&&\"system\"===e?window.matchMedia(\"(prefers-color-scheme: dark)\").matches?\"dark\":\"light\":e;u(a)}catch(e){}})(\"class\",\"theme\",\"system\",null,[\"light\",\"dark\"],null,true,true)</script><div class=\"flex min-h-dvh items-center justify-center bg-background p-4\" data-onex-source=\"src/app/login/page.tsx:40:5\"><div class=\"rounded-lg border bg-card text-card-foreground shadow w-full max-w-sm\" data-onex-source=\"src/components/ui/card.tsx:8:3\"><div class=\"flex flex-col space-y-1.5 p-6 text-center\" data-onex-source=\"src/components/ui/card.tsx:23:3\"><div class=\"mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-full bg-primary/10\" data-onex-source=\"src/app/login/page.tsx:43:11\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" class=\"lucide lucide-utensils h-8 w-8 text-primary\" aria-hidden=\"true\" data-onex-source=\"src/app/login/page.tsx:44:13\"><path d=\"M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2\"></path><path d=\"M7 2v20\"></path><path d=\"M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7\"></path></svg></div><h3 class=\"font-semibold tracking-tight text-2xl\" data-onex-source=\"src"
+  },
+  {
+    "kind": "request",
+    "type": "xhr",
+    "method": "POST",
+    "url": "https://fnb-pos.onexeos.com/cdn-cgi/rum?",
+    "postData": "{\"memory\":{\"totalJSHeapSize\":10000000,\"usedJSHeapSize\":10000000,\"jsHeapSizeLimit\":3760000000},\"resources\":[],\"referrer\":\"\",\"eventType\":1,\"firstPaint\":4924,\"firstContentfulPaint\":4972,\"startTime\":1780817616291,\"versions\":{\"fl\":\"2024.11.0\",\"js\":\"2026.5.0\",\"timings\":2},\"pageloadId\":\"c5d04336-a0ce-4d2e-bc83-e5d83a84690b\",\"location\":\"https://fnb-pos.onexeos.com/login\",\"nt\":\"navigate\",\"timingsV2\":{\"nextHopProtocol\":\"h2\",\"domainLookupStart\":2552.100000023842,\"domainLookupEnd\":2557.300000011921,\"connectStart\":2557.300000011921,\"connectEnd\":4622,\"requestStart\":4622.300000011921,\"responseStart\":4788.900000035763,\"responseEnd\":4815.199999988079,\"domInteractive\":4929.800000011921,\"domComplete\":5072.600000023842,\"loadEventStart\":5072.699999988079,\"loadEventEnd\":5072.900000035763,\"finalResponseHeadersStart\":4788.900000035763,\"firstInterimResponseStart\":0,\"transferSize\":17824,\"decodedBodySize\":54962},\"dt\":\"\",\"siteToken\":\"0e39a69c42f34724b67776eed796fd46\",\"st\":2}"
+  },
+  {
+    "kind": "response",
+    "type": "xhr",
+    "method": "POST",
+    "url": "https://fnb-pos.onexeos.com/cdn-cgi/rum?",
+    "status": 204,
+    "bodySnippet": ""
+  },
+  {
+    "kind": "request",
+    "type": "xhr",
+    "method": "POST",
+    "url": "https://platform-apis.onexeos.com/auth/login",
+    "postData": "{\"username\":\"FnB_50\",\"password\":\"Admin@123\"}"
+  },
+  {
+    "kind": "request",
+    "type": "fetch",
+    "method": "GET",
+    "url": "https://fnb-pos.onexeos.com/setup/location?_rsc=urzlp",
+    "postData": null
+  },
+  {
+    "kind": "response",
+    "type": "xhr",
+    "method": "POST",
+    "url": "https://platform-apis.onexeos.com/auth/login",
+    "status": 200,
+    "bodySnippet": "{\"AccessToken\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyN2NmZDBmZi1kNGIzLTRkYjctODBiYy1lN2U2ODg0MjBhZDgiLCJ0eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzgwODIxMjI1LCJpYXQiOjE3ODA4MTc2MjUsImlzcyI6Im9wdGl3YXJlaG91c2UiLCJhdWQiOiJvcHRpd2FyZWhvdXNlLWFwaSIsImp0aSI6ImNhYTAyZjAyLTk0ZWEtNDU1Yy1hYWU1LTQzYzk4YjhlYTRiMiIsImNvZ25pdG86dXNlcm5hbWUiOiJGbkJfNTAiLCJlbWFpbCI6Im5nYW5oYW5ndXllbmRhbmcrNDZAZ21haWwuY29tIiwiY3VzdG9tOmNvbXBhbnlfaWQiOiIwOTQ5ZGNjZC1hMThkLTRlM2EtOWY1OS1hZDZkOTNkMmU0Y2MiLCJjb2duaXRvOmdyb3VwcyI6WyIwOTQ5ZGNjZC1hMThkLTRlM2EtOWY1OS1hZDZkOTNkMmU0Y2MtQ3VzdG9tZXIiLCIwOTQ5ZGNjZC1hMThkLTRlM2EtOWY1OS1hZDZkOTNkMmU0Y2MtVXNlciIsIjA5NDlkY2NkLWExOGQtNGUzYS05ZjU5LWFkNmQ5M2QyZTRjYy1BZG1pbiJdLCJjdXN0b206cm9sZSI6IkFkbWluIiwiY3VzdG9tOmlzX2luaXQiOiJET05FIiwiY3VzdG9tOm9uYm9hcmRpbmciOiJDT01QTEVURUQifQ.2iBI2jXcgnLPTo5Rl9ZiFF9-WMxFKRIWlfUAZ_QqUYU\", \"IdToken\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyN2NmZDBmZi1kNGIzLTRkYjctODBiYy1lN2U2ODg0MjBhZDgiLCJ0eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzgwODIxMjI1LCJpYXQiOjE3ODA4MTc2MjUsImlzcyI6Im9wdGl3YXJlaG91c2UiLCJhdWQiOiJvcHRpd2FyZWhvdXNlLWFwaSIsImp0aSI6ImNhYTAyZjAyLTk0ZWEtNDU1Yy1hYWU1LTQzYzk4YjhlYTRiMiIsImNvZ25pdG86dXNlcm5hbWUiOiJGbkJfNTAiLCJlbWFpbCI6Im5nYW5oYW5ndXllbmRhbmcrNDZAZ21haWwuY29tIiwiY3VzdG9tOmNvbXBhbnlfaWQiOiIwOTQ5ZGNjZC1hMThkLTRlM2EtOWY1OS1hZDZkOTNkMmU0Y2MiLCJjb2duaXRvOmdyb3VwcyI6WyIwOTQ5ZGNjZC1hMThkLTRlM2EtOWY1OS1hZDZkOTNkMmU0Y2MtQ3VzdG9tZXIiLCIwOTQ5ZGNjZC1hMThkLTRlM2EtOWY1OS1hZDZkOTNkMmU0Y2MtVXNlciIsIjA5NDlkY2NkLWExOGQtNGUzYS05ZjU5LWFkNmQ5M2QyZTRjYy1BZG1pbiJdLCJjdXN0b206cm9sZSI6IkFkbWluIiwiY3VzdG9tOmlzX2luaXQiOiJET05FIiwiY3VzdG9tOm9uYm9hcmRpbmciOiJDT01QTEVURUQifQ.2iBI2jXcgnLPTo5Rl9ZiFF9-WMxFKRIWlfUAZ_QqUYU\", \"RefreshToken\": \"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIyN2NmZDBmZi1kNGIzLTRkYjctODBiYy1lN2U2ODg0MjBhZDgiLCJ0eXBlIjoicmVmcmVzaCIsImV4cCI6MTc4MzQwOTYyNSwiaWF0IjoxNzgwODE3NjI1LCJpc3MiOiJvcHRpd2FyZWhvdXNlIiwiYXVkIjoib3B0aXdhcmVob3VzZS1hcGkiLCJqdGkiOiI1MzRjNGNkYi1iZmUzLTRiYmMtYTY3ZS1hMjVlZGQ1NTZhYzMifQ.eJn1Pgn_JAUQjDUfgwJUlanco3A3T59CROLEXoq5B8w\", \"ExpiresIn\": 3600, \"TokenType\": \"Bearer\"}"
+  },
+  {
+    "kind": "response",
+    "type": "fetch",
+    "method": "GET",
+    "url": "https://fnb-pos.onexeos.com/setup/location?_rsc=urzlp",
+    "status": 200,
+    "bodySnippet": "2:I[19107,[],\"ClientPageRoot\"]\n3:I[61914,[\"6137\",\"static/chunks/6137-4dc78bf963e49844.js\",\"8452\",\"static/chunks/8452-4e851665e7d9bdb3.js\",\"9930\",\"static/chunks/9930-29d236f0c180abb0.js\",\"1632\",\"static/chunks/1632-c6de7cb38ce42881.js\",\"208\",\"static/chunks/208-11c9cece74618fe3.js\",\"6002\",\"static/chunks/app/setup/location/page-bea4c84ddb681f45.js\"],\"default\",1]\n4:I[4707,[],\"\"]\n5:I[36423,[],\"\"]\n0:[\"pflaNMEtYdIOn7B1ZoyW8\",[[\"children\",\"setup\",[\"setup\",{\"children\":[\"location\",{\"children\":[\"__PAGE__\",{}]}]}],[\"setup\",{\"children\":[\"location\",{\"children\":[\"__PAGE__\",{},[[\"$L1\",[\"$\",\"$L2\",null,{\"props\":{\"params\":{},\"searchParams\":{}},\"Component\":\"$3\"}],null],null],null]},[null,[\"$\",\"$L4\",null,{\"parallelRouterKey\":\"children\",\"segmentPath\":[\"children\",\"setup\",\"children\",\"location\",\"children\"],\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L5\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":\"$undefined\",\"notFoundStyles\":\"$undefined\"}]],null]},[null,[\"$\",\"$L4\",null,{\"parallelRouterKey\":\"children\",\"segmentPath\":[\"children\",\"setup\",\"children\"],\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L5\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":\"$undefined\",\"notFoundStyles\":\"$undefined\"}]],null],[\"$L6\",null]]]]\n6:[[\"$\",\"meta\",\"0\",{\"name\":\"viewport\",\"content\":\"width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover, user-scalable=no\"}],[\"$\",\"meta\",\"1\",{\"name\":\"theme-color\",\"content\":\"#F59E0B\"}],[\"$\",\"meta\",\"2\",{\"charSet\":\"utf-8\"}],[\"$\",\"title\",\"3\",{\"children\":\"F&B Staff POS\"}],[\"$\",\"meta\",\"4\",{\"name\":\"description\",\"content\":\"Restaurant staff POS and kitchen management\"}],[\"$\",\"link\",\"5\",{\"rel\":\"manifest\",\"href\":\"/manifest.json\",\"crossOrigin\":\"use-credentials\"}],[\"$\",\"meta\",\"6\",{\"name\":\"apple-mobile-web-app-capable\",\"content\":\"yes\"}],[\"$\",\"meta\",\"7\",{\"name\":\"apple-mobile-web-app-title\",\"content\":\"F&B POS\"}],[\"$\",\"meta\",\"8\",{\"name\":\"apple-mobile-web-app-status-bar-style\",\"content\":\"default\"}],[\"$\",\"meta\",\"9\",{\"name\":\"next-size-adjust\"}]]\n1:null\n"
+  },
+  {
+    "kind": "request",
+    "type": "xhr",
+    "method": "GET",
+    "url": "https://platform-apis.onexeos.com/user/v2/role/permissions",
+    "postData": null
+  },
+  {
+    "kind": "request",
+    "type": "xhr",
+    "method": "GET",
+    "url": "https://platform-apis.onexeos.com/auth/user_info",
+    "postData": null
+  },
+  {
+    "kind": "response",
+    "type": "xhr",
+    "method": "GET",
+    "url": "https://platform-apis.onexeos.com/auth/user_info",
+    "status": 200,
+    "bodySnippet": "{\"Username\": \"FnB_50\", \"UserAttributes\": [{\"Name\": \"email\", \"Value\": \"nganhanguyendang+46@gmail.com\"}, {\"Name\": \"email_verified\", \"Value\": \"true\"}, {\"Name\": \"name\", \"Value\": \"FnB 50 \\u0111\\u01a1n\"}, {\"Name\": \"picture\", \"Value\": \"\"}, {\"Name\": \"phone_number\", \"Value\": \"\"}, {\"Name\": \"birthdate\", \"Value\": \"\"}, {\"Name\": \"address\", \"Value\": \"\"}, {\"Name\": \"custom:is_init\", \"Value\": \"DONE\"}, {\"Name\": \"custom:onboarding\", \"Value\": \"COMPLETED\"}, {\"Name\": \"custom:role\", \"Value\": \"Admin\"}, {\"Name\": \"custom:company_id\", \"Value\": \"0949dccd-a18d-4e3a-9f59-ad6d93d2e4cc\"}, {\"Name\": \"sub\", \"Value\": \"27cfd0ff-d4b3-4db7-80bc-e7e688420ad8\"}, {\"Name\": \"gender\", \"Value\": \"\"}], \"Groups\": [\"0949dccd-a18d-4e3a-9f59-ad6d93d2e4cc-Customer\", \"0949dccd-a18d-4e3a-9f59-ad6d93d2e4cc-User\", \"0949dccd-a18d-4e3a-9f59-ad6d93d2e4cc-Admin\"], \"IsSuperAdmin\": false}"
+  },
+  {
+    "kind": "request",
+    "type": "xhr",
+    "method": "GET",
+    "url": "https://platform-apis.onexeos.com/inventory/locations",
+    "postData": null
+  },
+  {
+    "kind": "response",
+    "type": "xhr",
+    "method": "GET",
+    "url": "https://platform-apis.onexeos.com/user/v2/role/permissions",
+    "status": 200,
+    "bodySnippet": "{\"success\": true, \"message\": \"Role permissions retrieved successfully\", \"data\": {\"permissions\": {\"CREATE_ORDER\": {\"is_enabled\": true, \"module\": \"ORDER\", \"group\": \"ORDER\"}, \"GET_ORDER\": {\"is_enabled\": true, \"module\": \"ORDER\", \"group\": \"ORDER\"}, \"LIST_ORDER\": {\"is_enabled\": true, \"module\": \"ORDER\", \"group\": \"ORDER\"}, \"UPDATE_ORDER\": {\"is_enabled\": true, \"module\": \"ORDER\", \"group\": \"ORDER\"}, \"DELETE_ORDER\": {\"is_enabled\": true, \"module\": \"ORDER\", \"group\": \"ORDER\"}, \"CONFIRM_ORDER\": {\"is_enabled\": true, \"module\": \"ORDER\", \"group\": \"ORDER\"}, \"PAY_ORDER\": {\"is_enabled\": true, \"module\": \"ORDER\", \"group\": \"ORDER\"}, \"CANCEL_ORDER\": {\"is_enabled\": true, \"module\": \"ORDER\", \"group\": \"ORDER\"}, \"COMPLETE_ORDER\": {\"is_enabled\": true, \"module\": \"ORDER\", \"group\": \"ORDER\"}, \"PACK_ORDER\": {\"is_enabled\": true, \"module\": \"ORDER\", \"group\": \"ORDER\"}, \"CREATE_PRODUCT\": {\"is_enabled\": true, \"module\": \"PRODUCT\", \"group\": \"PRODUCT\"}, \"GET_PRODUCT\": {\"is_enabled\": true, \"module\": \"PRODUCT\", \"group\": \"PRODUCT\"}, \"LIST_PRODUCT\": {\"is_enabled\": true, \"module\": \"PRODUCT\", \"group\": \"PRODUCT\"}, \"UPDATE_PRODUCT\": {\"is_enabled\": true, \"module\": \"PRODUCT\", \"group\": \"PRODUCT\"}, \"DELETE_PRODUCT\": {\"is_enabled\": true, \"module\": \"PRODUCT\", \"group\": \"PRODUCT\"}, \"PUBLISH_PRODUCT\": {\"is_enabled\": true, \"module\": \"PRODUCT\", \"group\": \"PRODUCT\"}, \"CREATE_LOCATION\": {\"is_enabled\": false, \"module\": \"BRANCH\", \"group\": \"INVENTORY\"}, \"GET_LOCATION\": {\"is_enabled\": false, \"module\": \"BRANCH\", \"group\": \"INVENTORY\"}, \"UPDATE_LOCATION\": {\"is_enabled\": false, \"module\": \"BRANCH\", \"group\": \"INVENTORY\"}, \"DELETE_LOCATION\": {\"is_enabled\": false, \"module\": \"BRANCH\", \"group\": \"INVENTORY\"}, \"CREATE_CUSTOMER\": {\"is_enabled\": true, \"module\": \"CUSTOMER\", \"group\": \"CUSTOMERS\"}, \"GET_CUSTOMER\": {\"is_enabled\": true, \"module\": \"CUSTOMER\", \"group\": \"CUSTOMERS\"}, \"LIST_CUSTOMER\": {\"is_enabled\": true, \"module\": \"CUSTOMER\", \"group\": \"CUSTOMERS\"}, \"UPDATE_CUSTOMER\": {\"is_enabled\": true, \"module\": \"CUSTOMER\", \"group\": \"CUSTOMERS\"}, \"DELETE_CUSTOMER\": {\"is_enabled\": true, \"module\": \"CUSTOMER\", \"group\": \"CUSTOMERS\"}, \"DEACTIVATE_CUSTOMER\": {\"is_enabled\": true, \"module\": \"CUSTOMER\", \"group\": \"CUSTOMERS\"}, \"ACTIVATE_CUSTOMER\": {\"is_enabled\": true, \"module\": \"CUSTOMER\", \"group\": \"CUSTOMERS\"}, \"CREATE_DEPARTMENT\": {\"is_enabled\": false, \"module\": \"DEPARTMENT\", \"group\": \"VIRTUAL_STAFF\"}, \"GET_DEPARTMENT\": {\"is_enabled\": false, \"module\": \"DEPARTMENT\", \"group\": \"VIRTUAL_STAFF\"}, \"LIST_DEPARTMENT\": {\"is_enabled\": false, \"module\": \"DEPARTMENT\", \"group\": \"VIRTUAL_STAFF\"}, \"UPDATE_DEPARTMENT\": {\"is_enabled\": false, \"module\": \"DEPARTMENT\", \"group\": \"VIRTUAL_STAFF\"}, \"DELETE_DEPARTMENT\": {\"is_enabled\": false, \"module\": \"DEPARTMENT\", \"group\": \"VIRTUAL_STAFF\"}, \"CREATE_STAFF\": {\"is_enabled\": false, \"module\": \"STAFF\", \"group\": \"VIRTUAL_STAFF\"}, \"GET_STAFF\": {\"is_enabled\": false, \"module\": \"STAFF\", \"group\": \"VIRTUAL_STAFF\"}, \"LIST_STAFF\": {\"is_enabled\": false, \"module\": \"STAFF\", \"group\": \"VIRTUAL_STAFF\"}, \"UPDATE_STAFF\": {\"is_enabled\": false, \"module\": \"STAFF\", \"group\": \"VIRTUAL_STAFF\"}, \"DELETE_STAFF\": {\"is_enabled\": false, \"module\": \"STAFF\", \"group\": \"VIRTUAL_STAFF\"}, \"CREATE_KNOWLEDGE\": {\"is_enabled\": false, \"module\": \"KNOWLEDGE\", \"group\": \"VIRTUAL_STAFF\"}, \"GET_KNOWLEDGE\": {\"is_enabled\": false, \"module\": \"KNOWLEDGE\", \"group\": \"VIRTUAL_STAFF\"}, \"UPDATE_KNOWLEDGE\": {\"is_enabled\": false, \"module\": \"KNOWLEDGE\", \"group\": \"VIRTUAL_STAFF\"}, \"DELETE_KNOWLEDGE\": {\"is_enabled\": false, \"module\": \"KNOWLEDGE\", \"group\": \"VIRTUAL_STAFF\"}, \"CREATE_TASK\": {\"is_enabled\": false, \"module\": \"TASK\", \"group\": \"VIRTUAL_STAFF\"}, \"GET_TASK\": {\"is_enabled\": false, \"module\": \"TASK\", \"group\": \"VIRTUAL_STAFF\"}, \"LIST_TASK\": {\"is_enabled\": false, \"module\": \"TASK\", \"group\": \"VIRTUAL_STAFF\"}, \"UPDATE_TASK\": {\"is_enabled\": false, \"module\": \"TASK\", \"group\": \"VIRTUAL_STAFF\"}, \"DELETE_TASK\": {\"is_enabled\": false, \"module\": \"TASK\", \"group\": \"VIRTUAL_STAFF\"}, \"LIST_MESSAGE\": {\"is_enabled\": false, \"module\": \"CONVERSATION\", \"group\": \"VIRTUAL_STAFF\"}, \"CREATE_"
+  },
+  {
+    "kind": "response",
+    "type": "xhr",
+    "method": "GET",
+    "url": "https://platform-apis.onexeos.com/inventory/locations",
+    "status": 200,
+    "bodySnippet": "{\"total\": 1, \"page\": 0, \"limit\": 1000, \"items\": [{\"name\": \"Default\", \"updated_at\": \"2026-06-04T02:53:54.519475Z\", \"company_id\": \"0949dccd-a18d-4e3a-9f59-ad6d93d2e4cc\", \"created_at\": \"2026-06-04T02:53:54.519475Z\", \"user\": null, \"parent_id\": \"ROOT\", \"reference_id\": \"NONE\", \"id\": \"fa5a0e45-9159-4816-971c-512ea9a1ec85\"}]}"
+  },
+  {
+    "kind": "request",
+    "type": "fetch",
+    "method": "GET",
+    "url": "https://fnb-pos.onexeos.com/setup/shift?_rsc=1tnh4",
+    "postData": null
+  },
+  {
+    "kind": "response",
+    "type": "fetch",
+    "method": "GET",
+    "url": "https://fnb-pos.onexeos.com/setup/shift?_rsc=1tnh4",
+    "status": 200,
+    "bodySnippet": "2:I[19107,[],\"ClientPageRoot\"]\n3:I[14544,[\"6137\",\"static/chunks/6137-4dc78bf963e49844.js\",\"8452\",\"static/chunks/8452-4e851665e7d9bdb3.js\",\"9930\",\"static/chunks/9930-29d236f0c180abb0.js\",\"1632\",\"static/chunks/1632-c6de7cb38ce42881.js\",\"208\",\"static/chunks/208-11c9cece74618fe3.js\",\"8840\",\"static/chunks/8840-3e555231fe82a2be.js\",\"2566\",\"static/chunks/2566-283e8ffee2164f69.js\",\"6008\",\"static/chunks/6008-d704a12e26c23b65.js\",\"4438\",\"static/chunks/4438-9b35a765225e775e.js\",\"600\",\"static/chunks/600-c7ed1ed48125fd5c.js\",\"7457\",\"static/chunks/7457-0dde934123ae9a86.js\",\"1739\",\"static/chunks/1739-a8659afa5f2aaf45.js\",\"6942\",\"static/chunks/6942-a397685bc11a6620.js\",\"3049\",\"static/chunks/app/setup/shift/page-f213596ccb9a0f76.js\"],\"default\",1]\n4:I[4707,[],\"\"]\n5:I[36423,[],\"\"]\n0:[\"pflaNMEtYdIOn7B1ZoyW8\",[[\"children\",\"setup\",\"children\",\"shift\",[\"shift\",{\"children\":[\"__PAGE__\",{}]}],[\"shift\",{\"children\":[\"__PAGE__\",{},[[\"$L1\",[\"$\",\"$L2\",null,{\"props\":{\"params\":{},\"searchParams\":{}},\"Component\":\"$3\"}],null],null],null]},[null,[\"$\",\"$L4\",null,{\"parallelRouterKey\":\"children\",\"segmentPath\":[\"children\",\"setup\",\"children\",\"shift\",\"children\"],\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L5\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":\"$undefined\",\"notFoundStyles\":\"$undefined\"}]],null],[\"$L6\",null]]]]\n6:[[\"$\",\"meta\",\"0\",{\"name\":\"viewport\",\"content\":\"width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover, user-scalable=no\"}],[\"$\",\"meta\",\"1\",{\"name\":\"theme-color\",\"content\":\"#F59E0B\"}],[\"$\",\"meta\",\"2\",{\"charSet\":\"utf-8\"}],[\"$\",\"title\",\"3\",{\"children\":\"F&B Staff POS\"}],[\"$\",\"meta\",\"4\",{\"name\":\"description\",\"content\":\"Restaurant staff POS and kitchen management\"}],[\"$\",\"link\",\"5\",{\"rel\":\"manifest\",\"href\":\"/manifest.json\",\"crossOrigin\":\"use-credentials\"}],[\"$\",\"meta\",\"6\",{\"name\":\"apple-mobile-web-app-capable\",\"content\":\"yes\"}],[\"$\",\"meta\",\"7\",{\"name\":\"apple-mobile-web-app-title\",\"content\":\"F&B POS\"}],[\"$\",\"meta\",\"8\",{\"name\":\"apple-mobile-web-app-status-bar-style\",\"content\":\"default\"}],[\"$\",\"meta\",\"9\",{\"name\":\"next-size-adjust\"}]]\n1:null\n"
+  },
+  {
+    "kind": "request",
+    "type": "xhr",
+    "method": "POST",
+    "url": "https://fnb-pos.onexeos.com/cdn-cgi/rum?",
+    "postData": "{\"resources\":[],\"referrer\":\"https://fnb-pos.onexeos.com/login\",\"eventType\":1,\"firstPaint\":4924,\"firstContentfulPaint\":4972,\"startTime\":1780817616291,\"versions\":{\"fl\":\"2024.11.0\",\"js\":\"2026.5.0\",\"timings\":1},\"pageloadId\":\"5c2eddf5-addb-42e4-a498-9554ba753ef3\",\"location\":\"https://fnb-pos.onexeos.com/setup/location\",\"nt\":\"navigate\",\"timingsV2\":{\"nextHopProtocol\":\"h2\",\"transferSize\":17824,\"decodedBodySize\":54962},\"dt\":\"\",\"siteToken\":\"0e39a69c42f34724b67776eed796fd46\",\"st\":2}"
+  },
+  {
+    "kind": "request",
+    "type": "xhr",
+    "method": "GET",
+    "url": "https://platform-apis.onexeos.com/pos/terminals?location_id=",
+    "postData": null
+  },
+  {
+    "kind": "request",
+    "type": "xhr",
+    "method": "GET",
+    "url": "https://platform-apis.onexeos.com/pos/terminals?location_id=fa5a0e45-9159-4816-971c-512ea9a1ec85",
+    "postData": null
+  },
+  {
+    "kind": "request",
+    "type": "xhr",
+    "method": "GET",
+    "url": "https://platform-apis.onexeos.com/pos/shifts?location_id=fa5a0e45-9159-4816-971c-512ea9a1ec85&is_closed=false",
+    "postData": null
+  },
+  {
+    "kind": "response",
+    "type": "xhr",
+    "method": "POST",
+    "url": "https://fnb-pos.onexeos.com/cdn-cgi/rum?",
+    "status": 204,
+    "bodySnippet": ""
+  },
+  {
+    "kind": "response",
+    "type": "xhr",
+    "method": "GET",
+    "url": "https://platform-apis.onexeos.com/pos/terminals?location_id=fa5a0e45-9159-4816-971c-512ea9a1ec85",
+    "status": 200,
+    "bodySnippet": "{\"total\": 1, \"page\": 0, \"limit\": 20, \"items\": [{\"name\": \"POS\", \"location_id\": \"fa5a0e45-9159-4816-971c-512ea9a1ec85\", \"updated_at\": \"2026-06-04T02:53:54.552374Z\", \"company_id\": \"0949dccd-a18d-4e3a-9f59-ad6d93d2e4cc\", \"created_at\": \"2026-06-04T02:53:54.552374Z\", \"user\": null, \"id\": \"3ba8e0da-4e54-4bd6-b380-68858bdef60b\"}]}"
+  },
+  {
+    "kind": "response",
+    "type": "xhr",
+    "method": "GET",
+    "url": "https://platform-apis.onexeos.com/pos/shifts?location_id=fa5a0e45-9159-4816-971c-512ea9a1ec85&is_closed=false",
+    "status": 200,
+    "bodySnippet": "{\"total\": 1, \"page\": 0, \"limit\": 20, \"items\": [{\"cash\": 0.0, \"open_time\": \"2026-06-07T13:59:19.191112+07:00\", \"note\": null, \"business_date\": \"2026-06-07\", \"staff_activity\": {\"27cfd0ff-d4b3-4db7-80bc-e7e688420ad8\": \"2026-06-07T07:32:36.157066Z\"}, \"is_closed\": false, \"cash_payments\": 0.0, \"fund_difference\": 0.0, \"updated_at\": \"2026-06-07T07:32:36.157124+00:00\", \"starting_fund\": 0.0, \"net_sales\": 0.0, \"expected_fund\": 0.0, \"discounts\": 0.0, \"fund_note\": null, \"user\": {\"name\": \"FnB 50 \\u0111\\u01a1n\", \"name_staff\": \"FnB_50\", \"picture\": \"\", \"id\": \"27cfd0ff-d4b3-4db7-80bc-e7e688420ad8\", \"_id\": \"27cfd0ff-d4b3-4db7-80bc-e7e688420ad8\"}, \"actual_cash\": 0.0, \"gross_sale\": 0.0, \"banking\": 0.0, \"difference\": 0.0, \"paid_out\": 0.0, \"paid_in\": 0.0, \"company_id\": \"0949dccd-a18d-4e3a-9f59-ad6d93d2e4cc\", \"starting_cash\": 0.0, \"refunds\": 0.0, \"pnl_snapshot\": null, \"expected_cash\": 0.0, \"close_time\": null, \"created_at\": \"2026-06-07T06:59:19.192090+00:00\", \"snapshot_status\": null, \"operational_snapshot\": null, \"location_id\": \"fa5a0e45-9159-4816-971c-512ea9a1ec85\", \"actual_fund\": 0.0, \"cash_refund\": 0.0, \"terminal_id\": \"3ba8e0da-4e54-4bd6-b380-68858bdef60b\", \"id\": \"eb644897-a426-4f74-9c93-a65b230b71bb\"}]}"
+  },
+  {
+    "kind": "response",
+    "type": "xhr",
+    "method": "GET",
+    "url": "https://platform-apis.onexeos.com/pos/terminals?location_id=",
+    "status": 200,
+    "bodySnippet": "{\"total\": 1, \"page\": 0, \"limit\": 20, \"items\": [{\"name\": \"POS\", \"location_id\": \"fa5a0e45-9159-4816-971c-512ea9a1ec85\", \"updated_at\": \"2026-06-04T02:53:54.552374Z\", \"company_id\": \"0949dccd-a18d-4e3a-9f59-ad6d93d2e4cc\", \"created_at\": \"2026-06-04T02:53:54.552374Z\", \"user\": null, \"id\": \"3ba8e0da-4e54-4bd6-b380-68858bdef60b\"}]}"
+  },
+  {
+    "kind": "request",
+    "type": "fetch",
+    "method": "GET",
+    "url": "https://fnb-pos.onexeos.com/pos?_rsc=1xsnb",
+    "postData": null
+  },
+  {
+    "kind": "request",
+    "type": "xhr",
+    "method": "POST",
+    "url": "https://platform-apis.onexeos.com/pos/shifts/eb644897-a426-4f74-9c93-a65b230b71bb/join",
+    "postData": null
+  },
+  {
+    "kind": "response",
+    "type": "fetch",
+    "method": "GET",
+    "url": "https://fnb-pos.onexeos.com/pos?_rsc=1xsnb",
+    "status": 200,
+    "bodySnippet": "2:I[19107,[],\"ClientPageRoot\"]\n3:I[65455,[\"6137\",\"static/chunks/6137-4dc78bf963e49844.js\",\"8452\",\"static/chunks/8452-4e851665e7d9bdb3.js\",\"9930\",\"static/chunks/9930-29d236f0c180abb0.js\",\"1632\",\"static/chunks/1632-c6de7cb38ce42881.js\",\"208\",\"static/chunks/208-11c9cece74618fe3.js\",\"8840\",\"static/chunks/8840-3e555231fe82a2be.js\",\"2566\",\"static/chunks/2566-283e8ffee2164f69.js\",\"1561\",\"static/chunks/1561-0e61015279fd6f19.js\",\"4438\",\"static/chunks/4438-9b35a765225e775e.js\",\"600\",\"static/chunks/600-c7ed1ed48125fd5c.js\",\"1200\",\"static/chunks/1200-9e6cf3b1b41ffd4b.js\",\"3034\",\"static/chunks/3034-26d0b433f3a51bad.js\",\"1739\",\"static/chunks/1739-a8659afa5f2aaf45.js\",\"1061\",\"static/chunks/1061-091035a99485fcc9.js\",\"8865\",\"static/chunks/8865-e9ddf4a2baab5182.js\",\"5664\",\"static/chunks/app/pos/page-4f854644982e5e70.js\"],\"default\",1]\n4:I[53711,[\"6137\",\"static/chunks/6137-4dc78bf963e49844.js\",\"8452\",\"static/chunks/8452-4e851665e7d9bdb3.js\",\"9930\",\"static/chunks/9930-29d236f0c180abb0.js\",\"1632\",\"static/chunks/1632-c6de7cb38ce42881.js\",\"208\",\"static/chunks/208-11c9cece74618fe3.js\",\"8840\",\"static/chunks/8840-3e555231fe82a2be.js\",\"2566\",\"static/chunks/2566-283e8ffee2164f69.js\",\"6008\",\"static/chunks/6008-d704a12e26c23b65.js\",\"1561\",\"static/chunks/1561-0e61015279fd6f19.js\",\"5059\",\"static/chunks/5059-7a4365135f6446a4.js\",\"1739\",\"static/chunks/1739-a8659afa5f2aaf45.js\",\"1259\",\"static/chunks/1259-390f409b67e23293.js\",\"7626\",\"static/chunks/app/pos/layout-483008d8d7a9e1c3.js\"],\"SidebarNav\"]\n5:I[4707,[],\"\"]\n6:I[36423,[],\"\"]\n7:I[76510,[\"6137\",\"static/chunks/6137-4dc78bf963e49844.js\",\"8452\",\"static/chunks/8452-4e851665e7d9bdb3.js\",\"9930\",\"static/chunks/9930-29d236f0c180abb0.js\",\"1632\",\"static/chunks/1632-c6de7cb38ce42881.js\",\"208\",\"static/chunks/208-11c9cece74618fe3.js\",\"8840\",\"static/chunks/8840-3e555231fe82a2be.js\",\"2566\",\"static/chunks/2566-283e8ffee2164f69.js\",\"6008\",\"static/chunks/6008-d704a12e26c23b65.js\",\"1561\",\"static/chunks/1561-0e61015279fd6f19.js\",\"5059\",\"static/chunks/5059-7a4365135f6446a4.js\",\"1739\",\"static/chunks/1739-a8659afa5f2aaf45.js\",\"1259\",\"static/chunks/1259-390f409b67e23293.js\",\"7626\",\"static/chunks/app/pos/layout-483008d8d7a9e1c3.js\"],\"BottomNav\"]\n0:[\"pflaNMEtYdIOn7B1ZoyW8\",[[\"children\",\"pos\",[\"pos\",{\"children\":[\"__PAGE__\",{}]},\"$undefined\",\"$undefined\",true],[\"pos\",{\"children\":[\"__PAGE__\",{},[[\"$L1\",[\"$\",\"$L2\",null,{\"props\":{\"params\":{},\"searchParams\":{}},\"Component\":\"$3\"}],null],null],null]},[[null,[\"$\",\"div\",null,{\"className\":\"flex min-h-dvh w-full overflow-x-hidden\",\"data-onex-source\":\"src/app/pos/layout.tsx:6:5\",\"children\":[[\"$\",\"$L4\",null,{\"data-onex-source\":\"src/app/pos/layout.tsx:7:7\"}],[\"$\",\"div\",null,{\"className\":\"flex min-w-0 flex-1 flex-col\",\"data-onex-source\":\"src/app/pos/layout.tsx:8:7\",\"children\":[\"$\",\"$L5\",null,{\"parallelRouterKey\":\"children\",\"segmentPath\":[\"children\",\"pos\",\"children\"],\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L6\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":\"$undefined\",\"notFoundStyles\":\"$undefined\"}]}],[\"$\",\"$L7\",null,{\"data-onex-source\":\"src/app/pos/layout.tsx:11:7\"}]]}]],null],null],[\"$L8\",null]]]]\n8:[[\"$\",\"meta\",\"0\",{\"name\":\"viewport\",\"content\":\"width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover, user-scalable=no\"}],[\"$\",\"meta\",\"1\",{\"name\":\"theme-color\",\"content\":\"#F59E0B\"}],[\"$\",\"meta\",\"2\",{\"charSet\":\"utf-8\"}],[\"$\",\"title\",\"3\",{\"children\":\"F&B Staff POS\"}],[\"$\",\"meta\",\"4\",{\"name\":\"description\",\"content\":\"Restaurant staff POS and kitchen management\"}],[\"$\",\"link\",\"5\",{\"rel\":\"manifest\",\"href\":\"/manifest.json\",\"crossOrigin\":\"use-credentials\"}],[\"$\",\"meta\",\"6\",{\"name\":\"apple-mobile-web-app-capable\",\"content\":\"yes\"}],[\"$\",\"meta\",\"7\",{\"name\":\"apple-mobile-web-app-title\",\"content\":\"F&B POS\"}],[\"$\",\"meta\",\"8\",{\"name\":\"apple-mobile-web-app-status-bar-style\",\"content\":\"default\"}],[\"$\",\"meta\",\"9\",{\"name\":\"next-size-adjust\"}]]\n1:null\n"
+  },
+  {
+    "kind": "response",
+    "type": "xhr",
+    "method": "POST",
+    "url": "https://platform-apis.onexeos.com/pos/shifts/eb644897-a426-4f74-9c93-a65b230b71bb/join",
+    "status": 200,
+    "bodySnippet": "{\"shift_id\": \"eb644897-a426-4f74-9c93-a65b230b71bb\", \"user_id\": \"27cfd0ff-d4b3-4db7-80bc-e7e688420ad8\", \"staff_activity\": {\"27cfd0ff-d4b3-4db7-80bc-e7e688420ad8\": \"2026-06-07T07:33:51.543837Z\"}}"
+  },
+  {
+    "kind": "request",
+    "type": "xhr",
+    "method": "POST",
+    "url": "https://fnb-pos.onexeos.com/cdn-cgi/rum?",
+    "postData": "{\"resources\":[],\"referrer\":\"https://fnb-pos.onexeos.com/setup/location\",\"eventType\":1,\"firstPaint\":4924,\"firstContentfulPaint\":4972,\"startTime\":1780817616291,\"versions\":{\"fl\":\"2024.11.0\",\"js\":\"2026.5.0\",\"timings\":1},\"pageloadId\":\"830169a7-53b4-4e8f-bd50-551bf3e09d1b\",\"location\":\"https://fnb-pos.onexeos.com/setup/shift\",\"nt\":\"navigate\",\"timingsV2\":{\"nextHopProtocol\":\"h2\",\"transferSize\":17824,\"decodedBodySize\":54962},\"dt\":\"\",\"siteToken\":\"0e39a69c42f34724b67776eed796fd46\",\"st\":2}"
+  },
+  {
+    "kind": "request",
+    "type": "xhr",
+    "method": "GET",
+    "url": "https://platform-apis.onexeos.com/notification/notifications/list_by_user_id?sort_created_at=desc&limit=20&page=0",
+    "postData": null
+  },
+  {
+    "kind": "request",
+    "type": "xhr",
+    "method": "GET",
+    "url": "https://platform-apis.onexeos.com/product/categories",
+    "postData": null
+  },
+  {
+    "kind": "request",
+    "type": "xhr",
+    "method": "GET",
+    "url": "https://platform-apis.onexeos.com/product/variants?location_id=fa5a0e45-9159-4816-971c-512ea9a1ec85&product_type=FINISHED_GOOD&is_public=true&limit=20&page=0",
+    "postData": null
+  },
+  {
+    "kind": "request",
+    "type": "xhr",
+    "method": "GET",
+    "url": "https://platform-apis.onexeos.com/actor/customers?is_company=false&page=0&limit=20",
+    "postData": null
+  },
+  {
+    "kind": "request",
+    "type": "xhr",
+    "method": "GET",
+    "url": "https://platform-apis.onexeos.com/settings/public/0949dccd-a18d-4e3a-9f59-ad6d93d2e4cc/settings/vat_rates",
+    "postData": null
+  },
+  {
+    "kind": "request",
+    "type": "fetch",
+    "method": "GET",
+    "url": "https://fnb-pos.onexeos.com/tables?_rsc=34srg",
+    "postData": null
+  },
+  {
+    "kind": "request",
+    "type": "fetch",
+    "method": "GET",
+    "url": "https://fnb-pos.onexeos.com/orders?_rsc=34srg",
+    "postData": null
+  },
+  {
+    "kind": "request",
+    "type": "fetch",
+    "method": "GET",
+    "url": "https://fnb-pos.onexeos.com/kds?_rsc=34srg",
+    "postData": null
+  },
+  {
+    "kind": "request",
+    "type": "fetch",
+    "method": "GET",
+    "url": "https://fnb-pos.onexeos.com/customers?_rsc=34srg",
+    "postData": null
+  },
+  {
+    "kind": "request",
+    "type": "fetch",
+    "method": "GET",
+    "url": "https://fnb-pos.onexeos.com/reservations?_rsc=34srg",
+    "postData": null
+  },
+  {
+    "kind": "response",
+    "type": "xhr",
+    "method": "POST",
+    "url": "https://fnb-pos.onexeos.com/cdn-cgi/rum?",
+    "status": 204,
+    "bodySnippet": ""
+  },
+  {
+    "kind": "request",
+    "type": "fetch",
+    "method": "GET",
+    "url": "https://fnb-pos.onexeos.com/reports/shift?_rsc=34srg",
+    "postData": null
+  },
+  {
+    "kind": "request",
+    "type": "fetch",
+    "method": "GET",
+    "url": "https://fnb-pos.onexeos.com/settings?_rsc=34srg",
+    "postData": null
+  },
+  {
+    "kind": "response",
+    "type": "fetch",
+    "method": "GET",
+    "url": "https://fnb-pos.onexeos.com/tables?_rsc=34srg",
+    "status": 200,
+    "bodySnippet": "0:[\"pflaNMEtYdIOn7B1ZoyW8\",[[\"children\",\"tables\",[\"tables\",{\"children\":[\"__PAGE__\",{}]},\"$undefined\",\"$undefined\",true],null,null]]]\n"
+  },
+  {
+    "kind": "response",
+    "type": "fetch",
+    "method": "GET",
+    "url": "https://fnb-pos.onexeos.com/customers?_rsc=34srg",
+    "status": 200,
+    "bodySnippet": "0:[\"pflaNMEtYdIOn7B1ZoyW8\",[[\"children\",\"customers\",[\"customers\",{\"children\":[\"__PAGE__\",{}]},\"$undefined\",\"$undefined\",true],null,null]]]\n"
+  },
+  {
+    "kind": "response",
+    "type": "fetch",
+    "method": "GET",
+    "url": "https://fnb-pos.onexeos.com/orders?_rsc=34srg",
+    "status": 200,
+    "bodySnippet": ""
+  },
+  {
+    "kind": "response",
+    "type": "fetch",
+    "method": "GET",
+    "url": "https://fnb-pos.onexeos.com/kds?_rsc=34srg",
+    "status": 200,
+    "bodySnippet": ""
+  },
+  {
+    "kind": "response",
+    "type": "fetch",
+    "method": "GET",
+    "url": "https://fnb-pos.onexeos.com/reservations?_rsc=34srg",
+    "status": 200,
+    "bodySnippet": "0:[\"pflaNMEtYdIOn7B1ZoyW8\",[[\"children\",\"reservations\",[\"reservations\",{\"children\":[\"__PAGE__\",{}]},\"$undefined\",\"$undefined\",true],null,null]]]\n"
+  },
+  {
+    "kind": "response",
+    "type": "xhr",
+    "method": "GET",
+    "url": "https://platform-apis.onexeos.com/product/variants?location_id=fa5a0e45-9159-4816-971c-512ea9a1ec85&product_type=FINISHED_GOOD&is_public=true&limit=20&page=0",
+    "status": 200,
+    "bodySnippet": "{\"total\": 10, \"page\": 0, \"limit\": 20, \"items\": [{\"is_for_buy\": false, \"slug\": \"ma-heo-nuong-nam-chim-cheo-sp01001\", \"locale_data\": null, \"created_at\": \"2026-06-04T05:40:55.981450+00:00\", \"base_uom_id\": null, \"barcode\": null, \"measurements\": null, \"location_id\": null, \"updated_at\": \"2026-06-04T10:27:38.196981+00:00\", \"optionTitle1\": \"Attribute 1\", \"name\": \"M\\u00e1 heo n\\u01b0\\u1edbng Nam Chim Cheo\", \"sku\": \"SP01001\", \"specifications\": null, \"scrap_rate\": null, \"status\": null, \"optionTitle2\": null, \"unit\": {\"locale_data\": null, \"name\": \"ph\\u1ea7n\", \"root_unit_id\": null, \"ratio\": 1.0, \"id\": \"27b45885-430f-44e9-a244-5ad623b8c27d\", \"_id\": \"27b45885-430f-44e9-a244-5ad623b8c27d\"}, \"inventories\": [{\"name\": \"M\\u00e1 heo n\\u01b0\\u1edbng Nam Chim Cheo\", \"on_hand\": 498.0, \"variant_id\": \"cc52f36f-65a2-4b5d-91ba-a17453329043\", \"max_value\": null, \"max_cost\": null, \"available\": 453.0, \"product_id\": \"dc9f732b-1822-4463-ab51-e02dc4b4d618\", \"min_value\": null, \"last_transaction\": \"0c069a96-42d8-49e1-9192-d535ec28ab1c\", \"updated_at\": \"2026-06-04T10:45:19.394526+00:00\", \"returning\": 0.0, \"cost\": 0.0, \"user\": null, \"location_name\": \"Default\", \"company_id\": \"0949dccd-a18d-4e3a-9f59-ad6d93d2e4cc\", \"shipping\": 0.0, \"min_cost\": null, \"sku\": \"SP01001\", \"manufacturing_reserved\": 0.0, \"version\": 0, \"created_at\": \"2026-06-04T05:42:13.473025+00:00\", \"rented\": 0.0, \"location_id\": \"fa5a0e45-9159-4816-971c-512ea9a1ec85\", \"incoming\": 0.0, \"packing\": 45.0, \"company_location\": \"eJwty0EKwkAMBdCrlKwNNG3STryMfJIUCrbjwo2Id9eF+/feFP144Hzd9qTrQKOrZ0QypCVrzWDfzBm5pM85lUbQZaB7Dzz3fv7bBsNYauzyw9pkYV8l2GQqOKSiGX2+87MfDQ==\", \"id\": \"SP01001\"}], \"tracking_mode\": \"SKU_ONLY\", \"product_id\": \"dc9f732b-1822-4463-ab51-e02dc4b4d618\", \"uom_conversions\": null, \"is_for_sell\": true, \"option1\": \"Default\", \"option3\": null, \"images\": null, \"original_sku\": \"SP01001\", \"product_type\": \"FINISHED_GOOD\", \"optionTitle3\": null, \"user\": null, \"prices\": [{\"price_group\": {\"name\": \"COST\", \"id\": \"995067de-2101-4306-8c93-5f1576fa9494\", \"_id\": \"995067de-2101-4306-8c93-5f1576fa9494\"}, \"price\": 137155}, {\"price_group\": {\"name\": \"RETAILS\", \"id\": \"3f3b3142-6928-41b3-a716-7a592c344fc3\", \"_id\": \"3f3b3142-6928-41b3-a716-7a592c344fc3\"}, \"price\": 199000}], \"category\": {\"meta_data\": null, \"slug\": \"mon-an\", \"locale_data\": null, \"name\": \"M\\u00f3n \\u0103n\", \"description\": null, \"parent_category_id\": null, \"image\": null, \"kind\": \"FOOD\", \"external_id\": null, \"has_children\": false, \"external_source\": null, \"id\": \"cb0ce5c3-cd3a-40d5-aad6-270c73e3c189\", \"_id\": \"cb0ce5c3-cd3a-40d5-aad6-270c73e3c189\"}, \"is_for_rent\": false, \"option2\": null, \"brand\": null, \"company_id\": \"0949dccd-a18d-4e3a-9f59-ad6d93d2e4cc\", \"base_variant_id\": null, \"id\": \"cc52f36f-65a2-4b5d-91ba-a17453329043\"}, {\"is_for_buy\": false, \"slug\": \"cha-gio-hai-san-sau-rieng-sp02001\", \"locale_data\": null, \"created_at\": \"2026-06-04T05:40:56.779163+00:00\", \"base_uom_id\": null, \"barcode\": null, \"measurements\": null, \"location_id\": null, \"updated_at\": \"2026-06-04T10:27:39.541716+00:00\", \"optionTitle1\": \"Attribute 1\", \"name\": \"Ch\\u1ea3 gi\\u00f2 H\\u1ea3i s\\u1ea3n - S\\u1ea7u ri\\u00eang\", \"sku\": \"SP02001\", \"specifications\": null, \"scrap_rate\": null, \"status\": null, \"optionTitle2\": null, \"unit\": {\"locale_data\": null, \"name\": \"ph\\u1ea7n\", \"root_unit_id\": null, \"ratio\": 1.0, \"id\": \"27b45885-430f-44e9-a244-5ad623b8c27d\", \"_id\": \"27b45885-430f-44e9-a244-5ad623b8c27d\"}, \"inventories\": [{\"reserved_by_mo\": null, \"min_cost\": null, \"max_value\": null, \"created_at\": \"2026-06-04T05:42:19.535908+00:00\", \"on_hand\": 500.0, \"tracking_mode\": \"SKU_ONLY\", \"name\": \"Ch\\u1ea3 gi\\u00f2 H\\u1ea3i s\\u1ea3n - S\\u1ea7u ri\\u00eang\", \"rented\": 0.0, \"max_cost\": null, \"available\": 471.0, \"returning\": 0.0, \"incoming\": 0.0, \"version\": 0, \"sku\": \"SP02001\", \"company_id\": \"0949dccd-a18d-4e3a-9f59-ad6d93d2e4cc\", \"user\": null, \"packing\": 29.0, \"shipping\": 0.0, \"last_transaction\": \"416b9260-8540-43e1-84a6-987343ef4319\", \"product_id\": \"f2255c02-973b-4a56-af02-167b87feb9c4\", \"location_name\": \"Default\", \"cost\": 0.0,"
+  },
+  {
+    "kind": "response",
+    "type": "xhr",
+    "method": "GET",
+    "url": "https://platform-apis.onexeos.com/product/categories",
+    "status": 200,
+    "bodySnippet": "{\"total\": 2, \"page\": 0, \"limit\": 20, \"items\": [{\"meta_data\": null, \"slug\": \"mon-an\", \"updated_at\": \"2026-06-04T07:08:53.191544+00:00\", \"locale_data\": null, \"name\": \"M\\u00f3n \\u0103n\", \"description\": null, \"parent_category_id\": null, \"image\": null, \"created_at\": \"2026-06-04T07:08:53.191544+00:00\", \"external_id\": null, \"kind\": \"FOOD\", \"user\": {\"name\": \"FnB 50 \\u0111\\u01a1n\", \"picture\": \"\", \"name_staff\": \"FnB_50\", \"id\": \"27cfd0ff-d4b3-4db7-80bc-e7e688420ad8\", \"_id\": \"27cfd0ff-d4b3-4db7-80bc-e7e688420ad8\"}, \"company_id\": \"0949dccd-a18d-4e3a-9f59-ad6d93d2e4cc\", \"has_children\": false, \"external_source\": null, \"id\": \"cb0ce5c3-cd3a-40d5-aad6-270c73e3c189\", \"product_count\": 0}, {\"meta_data\": null, \"slug\": \"do-uong-co-con\", \"updated_at\": \"2026-06-04T10:40:22.130132+00:00\", \"locale_data\": {\"en\": {\"image\": null, \"meta_data\": null, \"name\": \"\\u0110\\u1ed3 u\\u1ed1ng c\\u00f3 c\\u1ed3n\", \"description\": null}}, \"name\": \"\\u0110\\u1ed3 u\\u1ed1ng c\\u00f3 c\\u1ed3n\", \"description\": null, \"parent_category_id\": \"\", \"image\": null, \"created_at\": \"2026-06-04T07:08:54.341400+00:00\", \"external_id\": null, \"kind\": \"BEVERAGE\", \"user\": {\"name\": \"FnB 50 \\u0111\\u01a1n\", \"picture\": \"\", \"name_staff\": \"FnB_50\", \"id\": \"27cfd0ff-d4b3-4db7-80bc-e7e688420ad8\", \"_id\": \"27cfd0ff-d4b3-4db7-80bc-e7e688420ad8\"}, \"company_id\": \"0949dccd-a18d-4e3a-9f59-ad6d93d2e4cc\", \"has_children\": false, \"external_source\": null, \"id\": \"f49efda0-5432-4937-8dbe-36c2ca8b22d6\", \"product_count\": 0}]}"
+  },
+  {
+    "kind": "response",
+    "type": "fetch",
+    "method": "GET",
+    "url": "https://fnb-pos.onexeos.com/settings?_rsc=34srg",
+    "status": 200,
+    "bodySnippet": "0:[\"pflaNMEtYdIOn7B1ZoyW8\",[[\"children\",\"settings\",[\"settings\",{\"children\":[\"__PAGE__\",{}]},\"$undefined\",\"$undefined\",true],null,null]]]\n"
+  },
+  {
+    "kind": "response",
+    "type": "fetch",
+    "method": "GET",
+    "url": "https://fnb-pos.onexeos.com/reports/shift?_rsc=34srg",
+    "status": 200,
+    "bodySnippet": "0:[\"pflaNMEtYdIOn7B1ZoyW8\",[[\"children\",\"reports\",[\"reports\",{\"children\":[\"shift\",{\"children\":[\"__PAGE__\",{}]}]},\"$undefined\",\"$undefined\",true],null,null]]]\n"
+  },
+  {
+    "kind": "response",
+    "type": "xhr",
+    "method": "GET",
+    "url": "https://platform-apis.onexeos.com/settings/public/0949dccd-a18d-4e3a-9f59-ad6d93d2e4cc/settings/vat_rates",
+    "status": 200,
+    "bodySnippet": "{\"setting_value\": {\"ORDER\": {\"default\": 8, \"exceptions\": {\"f49efda0-5432-4937-8dbe-36c2ca8b22d6\": 10}}, \"RENTAL\": 0, \"COMMON\": 0, \"UTILITY\": 0, \"CONTRACT_DEPOSIT\": 0, \"CONTRACT_CUSTOM_FEE\": 0}, \"setting_name\": \"default_vat_rates\", \"user\": {\"id\": \"27cfd0ff-d4b3-4db7-80bc-e7e688420ad8\", \"name\": \"FnB 50 \\u0111\\u01a1n\", \"name_staff\": \"FnB_50\", \"picture\": \"\"}, \"created_at\": \"2026-06-04T08:59:50.116251+00:00\", \"company_id\": \"0949dccd-a18d-4e3a-9f59-ad6d93d2e4cc\", \"id\": \"620b7bf3-3895-40e3-b0b1-dc9363f1ae56\", \"updated_at\": \"2026-06-04T08:59:50.116251+00:00\"}"
+  },
+  {
+    "kind": "response",
+    "type": "xhr",
+    "method": "GET",
+    "url": "https://platform-apis.onexeos.com/notification/notifications/list_by_user_id?sort_created_at=desc&limit=20&page=0",
+    "status": 200,
+    "bodySnippet": "{\"total\": 0, \"page\": 0, \"limit\": 20, \"items\": [], \"notifications_read_at\": null}"
+  },
+  {
+    "kind": "response",
+    "type": "xhr",
+    "method": "GET",
+    "url": "https://platform-apis.onexeos.com/actor/customers?is_company=false&page=0&limit=20",
+    "status": 200,
+    "bodySnippet": "{\"total\": 2, \"page\": 0, \"limit\": 20, \"items\": [{\"tax_identification\": null, \"sub\": \"NONE\", \"user_customer\": null, \"emergency_contact_phone\": null, \"updated_at\": \"2026-06-04T09:47:41.139149+00:00\", \"representative_id\": null, \"addresses\": null, \"emergency_contact_name\": null, \"branches\": null, \"emails\": null, \"last_name\": \"l\\u1ebb\", \"tags\": null, \"nationality\": null, \"company_name\": null, \"representative_name\": null, \"birthday\": null, \"histories\": null, \"has_account\": false, \"source\": null, \"monthly_income\": 0, \"identification_image\": null, \"customer_code\": null, \"created_at\": \"2026-06-04T09:43:48.037255+00:00\", \"account\": null, \"sale_order\": {\"purchased_order\": 0, \"total_spent\": \"0\", \"net_quantity\": \"0\", \"last_order_on\": null, \"returned_item_quantity\": \"0\"}, \"job_title\": null, \"status\": \"ACTIVE\", \"gender\": null, \"loyal_customer\": null, \"billing_address\": null, \"identification_type\": null, \"phone\": \"0900000000\", \"customer_group\": null, \"metadata\": null, \"username\": null, \"website\": null, \"contact_informations\": null, \"first_name\": \"Kh\\u00e1ch\", \"email\": null, \"company_id\": \"0949dccd-a18d-4e3a-9f59-ad6d93d2e4cc\", \"external_id\": \"unknown\", \"customer_type\": \"STANDARD\", \"user\": null, \"phones\": null, \"sync_record_id\": null, \"logo\": null, \"identification_number\": null, \"is_company\": false, \"image\": null, \"id\": \"eJyrVirIyM9LVbJSUDKwNIACpVoATkIF3g==\", \"branch_names\": [], \"is_new\": true}, {\"created_at\": \"2026-06-07T07:12:30.822271+00:00\", \"first_name\": null, \"has_account\": false, \"sync_record_id\": null, \"company_id\": \"0949dccd-a18d-4e3a-9f59-ad6d93d2e4cc\", \"tax_identification\": null, \"nationality\": null, \"sale_order\": {\"purchased_order\": 0, \"total_spent\": \"0\", \"net_quantity\": \"0\", \"last_order_on\": null, \"returned_item_quantity\": \"0\"}, \"website\": null, \"phones\": null, \"monthly_income\": 0, \"contact_informations\": null, \"emails\": null, \"user\": null, \"metadata\": null, \"user_customer\": null, \"addresses\": null, \"billing_address\": null, \"updated_at\": \"2026-06-07T07:12:30.822271+00:00\", \"account\": null, \"sub\": \"NONE\", \"loyal_customer\": null, \"histories\": null, \"identification_image\": null, \"company_name\": null, \"gender\": null, \"identification_type\": null, \"identification_number\": null, \"external_id\": \"unknown\", \"status\": \"ACTIVE\", \"last_name\": null, \"username\": null, \"representative_id\": null, \"birthday\": null, \"branches\": null, \"is_company\": false, \"representative_name\": null, \"phone\": \"unknown\", \"emergency_contact_name\": null, \"source\": null, \"job_title\": null, \"emergency_contact_phone\": null, \"email\": null, \"customer_group\": null, \"logo\": null, \"image\": null, \"customer_type\": \"STANDARD\", \"customer_code\": null, \"tags\": null, \"id\": \"eJyrVkrNTczMUbJSyCvNydFRUCrIyM9LRXDTMouKS+LzEnORxHISMYSSMnNyMvPS4xNTUopSi4uhErUAzUAgCg==\", \"branch_names\": [], \"is_new\": true}]}"
+  },
+  {
+    "kind": "request",
+    "type": "document",
+    "method": "GET",
+    "url": "https://fnb-pos.onexeos.com/orders/61157229-7363-4b3f-8807-0201fd4da846",
+    "postData": null
+  },
+  {
+    "kind": "request",
+    "type": "xhr",
+    "method": "POST",
+    "url": "https://fnb-pos.onexeos.com/cdn-cgi/rum?",
+    "postData": "{\"resources\":[],\"referrer\":\"https://fnb-pos.onexeos.com/setup/shift\",\"eventType\":1,\"firstPaint\":4924,\"firstContentfulPaint\":4972,\"startTime\":1780817616291,\"versions\":{\"fl\":\"2024.11.0\",\"js\":\"2026.5.0\",\"timings\":1},\"pageloadId\":\"026475ea-5ecb-4dc5-ab4b-573520bae086\",\"location\":\"https://fnb-pos.onexeos.com/pos\",\"nt\":\"navigate\",\"timingsV2\":{\"nextHopProtocol\":\"h2\",\"transferSize\":17824,\"decodedBodySize\":54962},\"dt\":\"\",\"siteToken\":\"0e39a69c42f34724b67776eed796fd46\",\"st\":2}"
+  },
+  {
+    "kind": "response",
+    "type": "document",
+    "method": "GET",
+    "url": "https://fnb-pos.onexeos.com/orders/61157229-7363-4b3f-8807-0201fd4da846",
+    "status": 200,
+    "bodySnippet": "<!DOCTYPE html><html lang=\"vi\" data-onex-source=\"src/app/layout.tsx:44:5\"><head data-onex-source=\"src/app/layout.tsx:45:7\"><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover, user-scalable=no\"/><link rel=\"stylesheet\" href=\"/_next/static/css/718602c2f4db5b98.css\" data-precedence=\"next\"/><link rel=\"stylesheet\" href=\"/_next/static/css/756b2273536df4ef.css\" data-precedence=\"next\"/><link rel=\"preload\" as=\"script\" fetchPriority=\"low\" href=\"/_next/static/chunks/webpack-1efea120498999d8.js\"/><script src=\"/_next/static/chunks/fd9d1056-84b865790237b486.js\" async=\"\"></script><script src=\"/_next/static/chunks/2117-146874c363b52fd1.js\" async=\"\"></script><script src=\"/_next/static/chunks/main-app-5294d1645fe5526e.js\" async=\"\"></script><script src=\"/_next/static/chunks/6137-4dc78bf963e49844.js\" async=\"\"></script><script src=\"/_next/static/chunks/8452-4e851665e7d9bdb3.js\" async=\"\"></script><script src=\"/_next/static/chunks/9930-29d236f0c180abb0.js\" async=\"\"></script><script src=\"/_next/static/chunks/1632-c6de7cb38ce42881.js\" async=\"\"></script><script src=\"/_next/static/chunks/208-11c9cece74618fe3.js\" async=\"\"></script><script src=\"/_next/static/chunks/8840-3e555231fe82a2be.js\" async=\"\"></script><script src=\"/_next/static/chunks/2566-283e8ffee2164f69.js\" async=\"\"></script><script src=\"/_next/static/chunks/6008-d704a12e26c23b65.js\" async=\"\"></script><script src=\"/_next/static/chunks/1561-0e61015279fd6f19.js\" async=\"\"></script><script src=\"/_next/static/chunks/4438-9b35a765225e775e.js\" async=\"\"></script><script src=\"/_next/static/chunks/7568-5ef1fd334ed656f3.js\" async=\"\"></script><script src=\"/_next/static/chunks/1739-a8659afa5f2aaf45.js\" async=\"\"></script><script src=\"/_next/static/chunks/950-4eb5027671a85412.js\" async=\"\"></script><script src=\"/_next/static/chunks/7953-ec29d429e91b007c.js\" async=\"\"></script><script src=\"/_next/static/chunks/1061-091035a99485fcc9.js\" async=\"\"></script><script src=\"/_next/static/chunks/8865-e9ddf4a2baab5182.js\" async=\"\"></script><script src=\"/_next/static/chunks/app/orders/%5BorderId%5D/page-c255a16f3505cac6.js\" async=\"\"></script><script src=\"/_next/static/chunks/5059-7a4365135f6446a4.js\" async=\"\"></script><script src=\"/_next/static/chunks/1259-390f409b67e23293.js\" async=\"\"></script><script src=\"/_next/static/chunks/app/orders/layout-ebb5bbd3254cecf8.js\" async=\"\"></script><script src=\"/_next/static/chunks/app/layout-c58d4a1b72838278.js\" async=\"\"></script><script src=\"/_next/static/chunks/app/error-81aae8ab915ce0bb.js\" async=\"\"></script><link rel=\"apple-touch-icon\" href=\"/icons/apple-touch-icon.png\" data-onex-source=\"src/app/layout.tsx:46:9\"/><meta name=\"theme-color\" content=\"#F59E0B\"/><title>F&amp;B Staff POS</title><meta name=\"description\" content=\"Restaurant staff POS and kitchen management\"/><link rel=\"manifest\" href=\"/manifest.json\" crossorigin=\"use-credentials\"/><meta name=\"apple-mobile-web-app-capable\" content=\"yes\"/><meta name=\"apple-mobile-web-app-title\" content=\"F&amp;B POS\"/><meta name=\"apple-mobile-web-app-status-bar-style\" content=\"default\"/><meta name=\"next-size-adjust\"/><script src=\"/_next/static/chunks/polyfills-42372ed130431b0a.js\" noModule=\"\"></script></head><body class=\"__variable_53f134 font-sans antialiased\" data-onex-source=\"src/app/layout.tsx:48:7\"><script>((e,t,n,a,r,i,o,s)=>{let c=document.documentElement,l=[\"light\",\"dark\"];function u(t){(Array.isArray(e)?e:[e]).forEach(e=>{let n=\"class\"===e,a=n&&i?r.map(e=>i[e]||e):r;n?(c.classList.remove(...a),c.classList.add(i&&i[t]?i[t]:t)):c.setAttribute(e,t)}),s&&l.includes(t)&&(c.style.colorScheme=t)}if(a)u(a);else try{let e=localStorage.getItem(t)||n,a=o&&\"system\"===e?window.matchMedia(\"(prefers-color-scheme: dark)\").matches?\"dark\":\"light\":e;u(a)}catch(e){}})(\"class\",\"theme\",\"system\",null,[\"light\",\"dark\"],null,true,true)</script><div class=\"flex min-h-dvh\" data-onex-source=\"src/app/orders/layout.tsx:6:5\"><aside class=\"hidden md:flex flex-col border-r bg-card h-dvh sticky to"
+  },
+  {
+    "kind": "request",
+    "type": "xhr",
+    "method": "POST",
+    "url": "https://fnb-pos.onexeos.com/cdn-cgi/rum?",
+    "postData": "{\"memory\":{\"totalJSHeapSize\":10000000,\"usedJSHeapSize\":10000000,\"jsHeapSizeLimit\":3760000000},\"resources\":[],\"referrer\":\"\",\"eventType\":1,\"firstPaint\":140,\"firstContentfulPaint\":140,\"startTime\":1780817635067.2,\"versions\":{\"fl\":\"2024.11.0\",\"js\":\"2026.5.0\",\"timings\":2},\"pageloadId\":\"ffbac7ba-223d-4eaf-9a5c-01c381a64c5f\",\"location\":\"https://fnb-pos.onexeos.com/orders/61157229-7363-4b3f-8807-0201fd4da846\",\"nt\":\"navigate\",\"timingsV2\":{\"nextHopProtocol\":\"h3\",\"domainLookupStart\":0.7000000476837158,\"domainLookupEnd\":0.7000000476837158,\"connectStart\":0.7000000476837158,\"connectEnd\":0.7000000476837158,\"requestStart\":2,\"responseStart\":97.80000001192093,\"responseEnd\":131,\"domInteractive\":141.5,\"domComplete\":235.5,\"loadEventStart\":235.80000001192093,\"loadEventEnd\":235.9000000357628,\"finalResponseHeadersStart\":97.80000001192093,\"firstInterimResponseStart\":0,\"transferSize\":18934,\"decodedBodySize\":62694},\"dt\":\"\",\"siteToken\":\"0e39a69c42f34724b67776eed796fd46\",\"st\":2}"
+  },
+  {
+    "kind": "request",
+    "type": "xhr",
+    "method": "POST",
+    "url": "https://platform-apis.onexeos.com/pos/shifts/eb644897-a426-4f74-9c93-a65b230b71bb/join",
+    "postData": null
+  },
+  {
+    "kind": "request",
+    "type": "xhr",
+    "method": "GET",
+    "url": "https://platform-apis.onexeos.com/user/v2/role/permissions",
+    "postData": null
+  },
+  {
+    "kind": "request",
+    "type": "xhr",
+    "method": "GET",
+    "url": "https://platform-apis.onexeos.com/auth/user_info",
+    "postData": null
+  },
+  {
+    "kind": "request",
+    "type": "xhr",
+    "method": "GET",
+    "url": "https://platform-apis.onexeos.com/notification/notifications/list_by_user_id?sort_created_at=desc&limit=20&page=0",
+    "postData": null
+  },
+  {
+    "kind": "request",
+    "type": "xhr",
+    "method": "GET",
+    "url": "https://platform-apis.onexeos.com/order/orders/61157229-7363-4b3f-8807-0201fd4da846",
+    "postData": null
+  },
+  {
+    "kind": "request",
+    "type": "xhr",
+    "method": "GET",
+    "url": "https://platform-apis.onexeos.com/invoice/invoices?source_id=61157229-7363-4b3f-8807-0201fd4da846&invoice_type=ORDER",
+    "postData": null
+  },
+  {
+    "kind": "request",
+    "type": "xhr",
+    "method": "GET",
+    "url": "https://platform-apis.onexeos.com/kds/tickets?order_id=61157229-7363-4b3f-8807-0201fd4da846&sort_created_at=desc&limit=1000",
+    "postData": null
+  },
+  {
+    "kind": "request",
+    "type": "xhr",
+    "method": "GET",
+    "url": "https://platform-apis.onexeos.com/settings/public/0949dccd-a18d-4e3a-9f59-ad6d93d2e4cc/settings/vat_rates",
+    "postData": null
+  },
+  {
+    "kind": "response",
+    "type": "xhr",
+    "method": "POST",
+    "url": "https://fnb-pos.onexeos.com/cdn-cgi/rum?",
+    "status": 204,
+    "bodySnippet": ""
+  },
+  {
+    "kind": "response",
+    "type": "xhr",
+    "method": "GET",
+    "url": "https://platform-apis.onexeos.com/user/v2/role/permissions",
+    "status": 200,
+    "bodySnippet": "{\"success\": true, \"message\": \"Role permissions retrieved successfully\", \"data\": {\"permissions\": {\"CREATE_ORDER\": {\"is_enabled\": true, \"module\": \"ORDER\", \"group\": \"ORDER\"}, \"GET_ORDER\": {\"is_enabled\": true, \"module\": \"ORDER\", \"group\": \"ORDER\"}, \"LIST_ORDER\": {\"is_enabled\": true, \"module\": \"ORDER\", \"group\": \"ORDER\"}, \"UPDATE_ORDER\": {\"is_enabled\": true, \"module\": \"ORDER\", \"group\": \"ORDER\"}, \"DELETE_ORDER\": {\"is_enabled\": true, \"module\": \"ORDER\", \"group\": \"ORDER\"}, \"CONFIRM_ORDER\": {\"is_enabled\": true, \"module\": \"ORDER\", \"group\": \"ORDER\"}, \"PAY_ORDER\": {\"is_enabled\": true, \"module\": \"ORDER\", \"group\": \"ORDER\"}, \"CANCEL_ORDER\": {\"is_enabled\": true, \"module\": \"ORDER\", \"group\": \"ORDER\"}, \"COMPLETE_ORDER\": {\"is_enabled\": true, \"module\": \"ORDER\", \"group\": \"ORDER\"}, \"PACK_ORDER\": {\"is_enabled\": true, \"module\": \"ORDER\", \"group\": \"ORDER\"}, \"CREATE_PRODUCT\": {\"is_enabled\": true, \"module\": \"PRODUCT\", \"group\": \"PRODUCT\"}, \"GET_PRODUCT\": {\"is_enabled\": true, \"module\": \"PRODUCT\", \"group\": \"PRODUCT\"}, \"LIST_PRODUCT\": {\"is_enabled\": true, \"module\": \"PRODUCT\", \"group\": \"PRODUCT\"}, \"UPDATE_PRODUCT\": {\"is_enabled\": true, \"module\": \"PRODUCT\", \"group\": \"PRODUCT\"}, \"DELETE_PRODUCT\": {\"is_enabled\": true, \"module\": \"PRODUCT\", \"group\": \"PRODUCT\"}, \"PUBLISH_PRODUCT\": {\"is_enabled\": true, \"module\": \"PRODUCT\", \"group\": \"PRODUCT\"}, \"CREATE_LOCATION\": {\"is_enabled\": false, \"module\": \"BRANCH\", \"group\": \"INVENTORY\"}, \"GET_LOCATION\": {\"is_enabled\": false, \"module\": \"BRANCH\", \"group\": \"INVENTORY\"}, \"UPDATE_LOCATION\": {\"is_enabled\": false, \"module\": \"BRANCH\", \"group\": \"INVENTORY\"}, \"DELETE_LOCATION\": {\"is_enabled\": false, \"module\": \"BRANCH\", \"group\": \"INVENTORY\"}, \"CREATE_CUSTOMER\": {\"is_enabled\": true, \"module\": \"CUSTOMER\", \"group\": \"CUSTOMERS\"}, \"GET_CUSTOMER\": {\"is_enabled\": true, \"module\": \"CUSTOMER\", \"group\": \"CUSTOMERS\"}, \"LIST_CUSTOMER\": {\"is_enabled\": true, \"module\": \"CUSTOMER\", \"group\": \"CUSTOMERS\"}, \"UPDATE_CUSTOMER\": {\"is_enabled\": true, \"module\": \"CUSTOMER\", \"group\": \"CUSTOMERS\"}, \"DELETE_CUSTOMER\": {\"is_enabled\": true, \"module\": \"CUSTOMER\", \"group\": \"CUSTOMERS\"}, \"DEACTIVATE_CUSTOMER\": {\"is_enabled\": true, \"module\": \"CUSTOMER\", \"group\": \"CUSTOMERS\"}, \"ACTIVATE_CUSTOMER\": {\"is_enabled\": true, \"module\": \"CUSTOMER\", \"group\": \"CUSTOMERS\"}, \"CREATE_DEPARTMENT\": {\"is_enabled\": false, \"module\": \"DEPARTMENT\", \"group\": \"VIRTUAL_STAFF\"}, \"GET_DEPARTMENT\": {\"is_enabled\": false, \"module\": \"DEPARTMENT\", \"group\": \"VIRTUAL_STAFF\"}, \"LIST_DEPARTMENT\": {\"is_enabled\": false, \"module\": \"DEPARTMENT\", \"group\": \"VIRTUAL_STAFF\"}, \"UPDATE_DEPARTMENT\": {\"is_enabled\": false, \"module\": \"DEPARTMENT\", \"group\": \"VIRTUAL_STAFF\"}, \"DELETE_DEPARTMENT\": {\"is_enabled\": false, \"module\": \"DEPARTMENT\", \"group\": \"VIRTUAL_STAFF\"}, \"CREATE_STAFF\": {\"is_enabled\": false, \"module\": \"STAFF\", \"group\": \"VIRTUAL_STAFF\"}, \"GET_STAFF\": {\"is_enabled\": false, \"module\": \"STAFF\", \"group\": \"VIRTUAL_STAFF\"}, \"LIST_STAFF\": {\"is_enabled\": false, \"module\": \"STAFF\", \"group\": \"VIRTUAL_STAFF\"}, \"UPDATE_STAFF\": {\"is_enabled\": false, \"module\": \"STAFF\", \"group\": \"VIRTUAL_STAFF\"}, \"DELETE_STAFF\": {\"is_enabled\": false, \"module\": \"STAFF\", \"group\": \"VIRTUAL_STAFF\"}, \"CREATE_KNOWLEDGE\": {\"is_enabled\": false, \"module\": \"KNOWLEDGE\", \"group\": \"VIRTUAL_STAFF\"}, \"GET_KNOWLEDGE\": {\"is_enabled\": false, \"module\": \"KNOWLEDGE\", \"group\": \"VIRTUAL_STAFF\"}, \"UPDATE_KNOWLEDGE\": {\"is_enabled\": false, \"module\": \"KNOWLEDGE\", \"group\": \"VIRTUAL_STAFF\"}, \"DELETE_KNOWLEDGE\": {\"is_enabled\": false, \"module\": \"KNOWLEDGE\", \"group\": \"VIRTUAL_STAFF\"}, \"CREATE_TASK\": {\"is_enabled\": false, \"module\": \"TASK\", \"group\": \"VIRTUAL_STAFF\"}, \"GET_TASK\": {\"is_enabled\": false, \"module\": \"TASK\", \"group\": \"VIRTUAL_STAFF\"}, \"LIST_TASK\": {\"is_enabled\": false, \"module\": \"TASK\", \"group\": \"VIRTUAL_STAFF\"}, \"UPDATE_TASK\": {\"is_enabled\": false, \"module\": \"TASK\", \"group\": \"VIRTUAL_STAFF\"}, \"DELETE_TASK\": {\"is_enabled\": false, \"module\": \"TASK\", \"group\": \"VIRTUAL_STAFF\"}, \"LIST_MESSAGE\": {\"is_enabled\": false, \"module\": \"CONVERSATION\", \"group\": \"VIRTUAL_STAFF\"}, \"CREATE_"
+  },
+  {
+    "kind": "response",
+    "type": "xhr",
+    "method": "GET",
+    "url": "https://platform-apis.onexeos.com/invoice/invoices?source_id=61157229-7363-4b3f-8807-0201fd4da846&invoice_type=ORDER",
+    "status": 200,
+    "bodySnippet": "{\"total\": 1, \"page\": 0, \"limit\": 20, \"items\": [{\"invoice_number\": \"INV-ORD-20260607-B3FAAF63\", \"invoice_type\": \"ORDER\", \"direction\": \"RECEIVABLE\", \"source_id\": \"61157229-7363-4b3f-8807-0201fd4da846\", \"customer\": {\"emergency_contact_name\": null, \"user_customer\": null, \"loyal_customer\": null, \"billing_address\": null, \"contact_informations\": null, \"histories\": null, \"tax_identification\": null, \"emails\": null, \"is_company\": false, \"external_id\": \"unknown\", \"customer_code\": null, \"birthday\": null, \"source\": null, \"branches\": null, \"tags\": null, \"first_name\": null, \"phone\": \"unknown\", \"sync_record_id\": null, \"status\": \"ACTIVE\", \"company_name\": null, \"image\": null, \"customer_group\": null, \"phones\": null, \"representative_name\": null, \"last_name\": null, \"representative_id\": null, \"identification_number\": null, \"metadata\": null, \"job_title\": null, \"account\": null, \"logo\": null, \"gender\": null, \"username\": null, \"addresses\": null, \"company_id\": \"0949dccd-a18d-4e3a-9f59-ad6d93d2e4cc\", \"has_account\": false, \"email\": null, \"sub\": \"NONE\", \"customer_type\": \"STANDARD\", \"monthly_income\": 0, \"identification_type\": null, \"identification_image\": null, \"nationality\": null, \"emergency_contact_phone\": null, \"website\": null, \"sale_order\": null, \"_id\": \"eJyrVkrNTczMUbJSyCvNydFRUCrIyM9LRXDTMouKS+LzEnORxHISMYSSMnNyMvPS4xNTUopSi4uhErUAzUAgCg==\", \"id\": \"eJyrVkrNTczMUbJSyCvNydFRUCrIyM9LRXDTMouKS+LzEnORxHISMYSSMnNyMvPS4xNTUopSi4uhErUAzUAgCg==\"}, \"line_items\": [{\"description\": \"M\\u00e1 heo n\\u01b0\\u1edbng Nam Chim Cheo\", \"quantity\": 1.0, \"unit_price\": 199000.0, \"amount\": 214920.0, \"tax\": 15920.0, \"tax_rate\": 8.0, \"item_code\": \"SP01001\", \"source_data\": {\"order_item_id\": \"089a441d-c556-4a6d-8846-64a284d68117\", \"sku\": \"SP01001\", \"product_id\": \"dc9f732b-1822-4463-ab51-e02dc4b4d618\", \"product_name\": \"M\\u00e1 heo n\\u01b0\\u1edbng Nam Chim Cheo\"}, \"id\": \"58c9ba20-e495-4286-a814-74de1856d00e\", \"_id\": \"58c9ba20-e495-4286-a814-74de1856d00e\"}, {\"description\": \"M\\u00e1 heo n\\u01b0\\u1edbng Nam Chim Cheo\", \"quantity\": 1.0, \"unit_price\": 199000.0, \"amount\": 214920.0, \"tax\": 15920.0, \"tax_rate\": 8.0, \"item_code\": \"SP01001\", \"source_data\": {\"order_item_id\": \"a32709d7-4fd8-4d0e-9c60-6129f69f30b2\", \"sku\": \"SP01001\", \"product_id\": \"dc9f732b-1822-4463-ab51-e02dc4b4d618\", \"product_name\": \"M\\u00e1 heo n\\u01b0\\u1edbng Nam Chim Cheo\"}, \"id\": \"0a69a739-57ed-40d9-95f7-bcef142d879e\", \"_id\": \"0a69a739-57ed-40d9-95f7-bcef142d879e\"}, {\"description\": \"Tiger b\\u1ea1c\", \"quantity\": 1.0, \"unit_price\": 35000.0, \"amount\": 38500.0, \"tax\": 3500.0, \"tax_rate\": 10.0, \"item_code\": \"AL001\", \"source_data\": {\"order_item_id\": \"81698c42-8579-4456-ad4f-9b25e3f7630e\", \"sku\": \"AL001\", \"product_id\": \"32158a94-2879-44da-9a65-1fb5f1cdddba\", \"product_name\": \"Tiger b\\u1ea1c\"}, \"id\": \"3ab87ef5-dfea-42be-a814-9e6e761a1d99\", \"_id\": \"3ab87ef5-dfea-42be-a814-9e6e761a1d99\"}, {\"description\": \"Tiger b\\u1ea1c\", \"quantity\": 1.0, \"unit_price\": 35000.0, \"amount\": 38500.0, \"tax\": 3500.0, \"tax_rate\": 10.0, \"item_code\": \"AL001\", \"source_data\": {\"order_item_id\": \"8aae1adf-33c8-447f-9053-fb25ea492d53\", \"sku\": \"AL001\", \"product_id\": \"32158a94-2879-44da-9a65-1fb5f1cdddba\", \"product_name\": \"Tiger b\\u1ea1c\"}, \"id\": \"8a9a3a78-239a-4060-948d-1c332cc868d9\", \"_id\": \"8a9a3a78-239a-4060-948d-1c332cc868d9\"}, {\"description\": \"Tiger b\\u1ea1c\", \"quantity\": 1.0, \"unit_price\": 35000.0, \"amount\": 38500.0, \"tax\": 3500.0, \"tax_rate\": 10.0, \"item_code\": \"AL001\", \"source_data\": {\"order_item_id\": \"24eafe1d-d1c0-4497-8df2-ceb1e4407f39\", \"sku\": \"AL001\", \"product_id\": \"32158a94-2879-44da-9a65-1fb5f1cdddba\", \"product_name\": \"Tiger b\\u1ea1c\"}, \"id\": \"27048c65-4f26-4297-8fd0-976c4831cd07\", \"_id\": \"27048c65-4f26-4297-8fd0-976c4831cd07\"}], \"sub_total\": 503000.0, \"total\": 545340.0, \"tax\": 42340.0, \"tax_rate\": 0.0, \"discount\": 0.0, \"status\": \"ISSUED\", \"issue_date\": \"2026-06-07T07:12:30.847790+00:00\", \"due_date\": \"2026-07-07T07:12:30.847790+00:00\", \"created_at\": \"2026-06-07T07:12:30.847790+00:00\", \"updated_at\": \"2026-06-07T07:12:36.418362Z\", \"order_pnl_snapshot\":"
+  },
+  {
+    "kind": "response",
+    "type": "xhr",
+    "method": "GET",
+    "url": "https://platform-apis.onexeos.com/settings/public/0949dccd-a18d-4e3a-9f59-ad6d93d2e4cc/settings/vat_rates",
+    "status": 200,
+    "bodySnippet": "{\"setting_value\": {\"ORDER\": {\"default\": 8, \"exceptions\": {\"f49efda0-5432-4937-8dbe-36c2ca8b22d6\": 10}}, \"RENTAL\": 0, \"COMMON\": 0, \"UTILITY\": 0, \"CONTRACT_DEPOSIT\": 0, \"CONTRACT_CUSTOM_FEE\": 0}, \"setting_name\": \"default_vat_rates\", \"user\": {\"id\": \"27cfd0ff-d4b3-4db7-80bc-e7e688420ad8\", \"name\": \"FnB 50 \\u0111\\u01a1n\", \"name_staff\": \"FnB_50\", \"picture\": \"\"}, \"created_at\": \"2026-06-04T08:59:50.116251+00:00\", \"company_id\": \"0949dccd-a18d-4e3a-9f59-ad6d93d2e4cc\", \"id\": \"620b7bf3-3895-40e3-b0b1-dc9363f1ae56\", \"updated_at\": \"2026-06-04T08:59:50.116251+00:00\"}"
+  },
+  {
+    "kind": "response",
+    "type": "xhr",
+    "method": "GET",
+    "url": "https://platform-apis.onexeos.com/notification/notifications/list_by_user_id?sort_created_at=desc&limit=20&page=0",
+    "status": 200,
+    "bodySnippet": "{\"total\": 0, \"page\": 0, \"limit\": 20, \"items\": [], \"notifications_read_at\": null}"
+  },
+  {
+    "kind": "request",
+    "type": "xhr",
+    "method": "GET",
+    "url": "https://platform-apis.onexeos.com/fnb/sessions/52a30c59-2351-4951-bc32-d6ba6f59be20",
+    "postData": null
+  },
+  {
+    "kind": "request",
+    "type": "xhr",
+    "method": "GET",
+    "url": "https://platform-apis.onexeos.com/actor/customers/eJyrVkrNTczMUbJSyCvNydFRUCrIyM9LRXDTMouKS+LzEnORxHISMYSSMnNyMvPS4xNTUopSi4uhErUAzUAgCg==",
+    "postData": null
+  },
+  {
+    "kind": "response",
+    "type": "xhr",
+    "method": "GET",
+    "url": "https://platform-apis.onexeos.com/order/orders/61157229-7363-4b3f-8807-0201fd4da846",
+    "status": 200,
+    "bodySnippet": "{\"staff\": null, \"created_at\": \"2026-06-07T07:12:30.847790+00:00\", \"sub_total\": \"503000.0\", \"session_id\": \"52a30c59-2351-4951-bc32-d6ba6f59be20\", \"sync_record_id\": null, \"company_id\": \"0949dccd-a18d-4e3a-9f59-ad6d93d2e4cc\", \"returns\": null, \"payment_histories\": null, \"net_revenue\": null, \"vouchers\": null, \"loyalty_program\": null, \"note\": null, \"loyal_point\": null, \"cancels\": null, \"external_link\": null, \"total_revenue_add\": null, \"discount\": \"0.0\", \"user\": {\"name_staff\": \"FnB_50\", \"name\": \"FnB 50 \\u0111\\u01a1n\", \"id\": \"27cfd0ff-d4b3-4db7-80bc-e7e688420ad8\", \"picture\": \"\"}, \"redeem_point\": null, \"sub_voucher_total\": null, \"payment_method\": null, \"shipping_method\": null, \"dining_type\": \"TAKEAWAY\", \"delivered_at\": null, \"table_name\": null, \"external_status\": null, \"fees\": null, \"promotions\": null, \"billing_address\": null, \"payment_status\": \"UNPAID\", \"voucher_code\": null, \"updated_at\": \"2026-06-07T07:12:39.086195+00:00\", \"table_id\": null, \"histories\": [{\"note\": null, \"staff\": {\"name_staff\": \"FnB_50\", \"name\": \"FnB 50 \\u0111\\u01a1n\", \"id\": \"27cfd0ff-d4b3-4db7-80bc-e7e688420ad8\", \"picture\": \"\"}, \"updated_at\": \"2026-06-07T07:12:30.871143+00:00\", \"status\": \"DRAFT\"}], \"total_operating_expense\": null, \"voucher_id\": null, \"tax_rate\": \"0.0\", \"discount_by_customer_group\": null, \"status\": \"PENDING\", \"external_id\": \"61157229-7363-4b3f-8807-0201fd4da846\", \"tax\": \"42340.0\", \"is_public\": false, \"packages\": [], \"number\": \"SOO00000169\", \"source_synced_at\": null, \"invoice_id\": \"20764ed3-0549-4a56-ab58-4bf95b8ddae2\", \"redeem_money\": null, \"total_charged_to_customer\": null, \"source\": {\"channel_name\": \"optiwarehouse\", \"logo\": null, \"id\": \"OPTIWAREHOUSE\", \"origin_id\": null, \"origin\": null, \"name\": null}, \"adjustments\": null, \"total_received_by_merchant\": null, \"location\": {\"name\": \"Default\", \"id\": \"fa5a0e45-9159-4816-971c-512ea9a1ec85\"}, \"priority\": null, \"discount_id\": null, \"total_contra_revenue\": null, \"external_source\": null, \"shipping_address\": null, \"payments\": null, \"order_line_items\": [{\"added_by_name\": null, \"added_by_id\": null, \"voided_by\": null, \"option3\": null, \"last_received_quantity\": null, \"option2\": null, \"note\": null, \"cost_method\": \"INVENTORY\", \"image_url\": null, \"locale_data\": null, \"name\": \"M\\u00e1 heo n\\u01b0\\u1edbng Nam Chim Cheo\", \"void_reason\": null, \"uom_name\": \"ph\\u1ea7n\", \"return_price\": null, \"brand\": null, \"tracking_mode\": \"SKU_ONLY\", \"variant_name\": \"M\\u00e1 heo n\\u01b0\\u1edbng Nam Chim Cheo\", \"price_group_id\": null, \"custom\": false, \"optionTitle1\": \"Attribute 1\", \"product_id\": \"dc9f732b-1822-4463-ab51-e02dc4b4d618\", \"request_quantity\": \"1.0\", \"tax_rate\": \"8.0\", \"modifiers\": null, \"tracking_details\": null, \"variant_id\": \"cc52f36f-65a2-4b5d-91ba-a17453329043\", \"quantity\": \"1.0\", \"tax\": \"15920.0\", \"voided_at\": null, \"unit_price\": \"199000.0\", \"sale_price\": \"199000.0\", \"category\": {\"name\": \"M\\u00f3n \\u0103n\", \"id\": \"cb0ce5c3-cd3a-40d5-aad6-270c73e3c189\"}, \"cost_resolved_at\": \"2026-06-07T07:12:39.041558Z\", \"price\": \"214920.0\", \"cost_snapshot\": \"137155.0\", \"unit_id\": \"27b45885-430f-44e9-a244-5ad623b8c27d\", \"location\": {\"name\": \"Default\", \"id\": \"fa5a0e45-9159-4816-971c-512ea9a1ec85\"}, \"sku\": \"SP01001\", \"optionTitle2\": null, \"received_quantity\": null, \"id\": \"089a441d-c556-4a6d-8846-64a284d68117\", \"optionTitle3\": null, \"course\": null, \"option1\": \"Default\", \"is_voided\": false, \"uom_ratio\": \"1.0\", \"discount\": \"0.0\", \"confirm_quantity\": null}, {\"added_by_name\": null, \"added_by_id\": null, \"voided_by\": null, \"option3\": null, \"last_received_quantity\": null, \"option2\": null, \"note\": null, \"cost_method\": \"INVENTORY\", \"image_url\": null, \"locale_data\": null, \"name\": \"M\\u00e1 heo n\\u01b0\\u1edbng Nam Chim Cheo\", \"void_reason\": null, \"uom_name\": \"ph\\u1ea7n\", \"return_price\": null, \"brand\": null, \"tracking_mode\": \"SKU_ONLY\", \"variant_name\": \"M\\u00e1 heo n\\u01b0\\u1edbng Nam Chim Cheo\", \"price_group_id\": null, \"custom\": false, \"optionTitle1\": \"Attribute 1\", \"product_id\": \"dc9f732b-1822-4463-ab51-e02dc4b4d618\", \"request_quantity\": \"1.0\", \"tax_rate\": "
+  },
+  {
+    "kind": "response",
+    "type": "xhr",
+    "method": "GET",
+    "url": "https://platform-apis.onexeos.com/auth/user_info",
+    "status": 200,
+    "bodySnippet": "{\"Username\": \"FnB_50\", \"UserAttributes\": [{\"Name\": \"email\", \"Value\": \"nganhanguyendang+46@gmail.com\"}, {\"Name\": \"email_verified\", \"Value\": \"true\"}, {\"Name\": \"name\", \"Value\": \"FnB 50 \\u0111\\u01a1n\"}, {\"Name\": \"picture\", \"Value\": \"\"}, {\"Name\": \"phone_number\", \"Value\": \"\"}, {\"Name\": \"birthdate\", \"Value\": \"\"}, {\"Name\": \"address\", \"Value\": \"\"}, {\"Name\": \"custom:is_init\", \"Value\": \"DONE\"}, {\"Name\": \"custom:onboarding\", \"Value\": \"COMPLETED\"}, {\"Name\": \"custom:role\", \"Value\": \"Admin\"}, {\"Name\": \"custom:company_id\", \"Value\": \"0949dccd-a18d-4e3a-9f59-ad6d93d2e4cc\"}, {\"Name\": \"sub\", \"Value\": \"27cfd0ff-d4b3-4db7-80bc-e7e688420ad8\"}, {\"Name\": \"gender\", \"Value\": \"\"}], \"Groups\": [\"0949dccd-a18d-4e3a-9f59-ad6d93d2e4cc-Customer\", \"0949dccd-a18d-4e3a-9f59-ad6d93d2e4cc-User\", \"0949dccd-a18d-4e3a-9f59-ad6d93d2e4cc-Admin\"], \"IsSuperAdmin\": false}"
+  },
+  {
+    "kind": "request",
+    "type": "fetch",
+    "method": "GET",
+    "url": "https://fnb-pos.onexeos.com/pos?_rsc=x8yen",
+    "postData": null
+  },
+  {
+    "kind": "request",
+    "type": "fetch",
+    "method": "GET",
+    "url": "https://fnb-pos.onexeos.com/tables?_rsc=x8yen",
+    "postData": null
+  },
+  {
+    "kind": "request",
+    "type": "fetch",
+    "method": "GET",
+    "url": "https://fnb-pos.onexeos.com/orders?_rsc=x8yen",
+    "postData": null
+  },
+  {
+    "kind": "request",
+    "type": "fetch",
+    "method": "GET",
+    "url": "https://fnb-pos.onexeos.com/kds?_rsc=x8yen",
+    "postData": null
+  },
+  {
+    "kind": "request",
+    "type": "fetch",
+    "method": "GET",
+    "url": "https://fnb-pos.onexeos.com/customers?_rsc=x8yen",
+    "postData": null
+  },
+  {
+    "kind": "response",
+    "type": "xhr",
+    "method": "GET",
+    "url": "https://platform-apis.onexeos.com/kds/tickets?order_id=61157229-7363-4b3f-8807-0201fd4da846&sort_created_at=desc&limit=1000",
+    "status": 200,
+    "bodySnippet": "{\"total\": 1, \"page\": 0, \"limit\": 1000, \"items\": [{\"note\": null, \"updated_at\": \"2026-06-07T07:28:41.441536+00:00\", \"voided_at\": null, \"station_name\": \"ch\\u1ebf bi\\u1ebfn\", \"user\": {\"name\": \"FnB 50 \\u0111\\u01a1n\", \"name_staff\": \"FnB_50\", \"picture\": \"\", \"id\": \"27cfd0ff-d4b3-4db7-80bc-e7e688420ad8\", \"_id\": \"27cfd0ff-d4b3-4db7-80bc-e7e688420ad8\"}, \"status\": \"SERVED\", \"created_at_ts\": 1780816359, \"shift_id\": \"eb644897-a426-4f74-9c93-a65b230b71bb\", \"recalled_at\": null, \"priority\": 2, \"course\": null, \"completed_at\": \"2026-06-07T07:19:01.425374Z\", \"items\": [{\"order_line_item_id\": \"089a441d-c556-4a6d-8846-64a284d68117\", \"variant_id\": \"cc52f36f-65a2-4b5d-91ba-a17453329043\", \"name\": \"M\\u00e1 heo n\\u01b0\\u1edbng Nam Chim Cheo\", \"quantity\": 1.0, \"status\": \"SERVED\"}, {\"order_line_item_id\": \"a32709d7-4fd8-4d0e-9c60-6129f69f30b2\", \"variant_id\": \"cc52f36f-65a2-4b5d-91ba-a17453329043\", \"name\": \"M\\u00e1 heo n\\u01b0\\u1edbng Nam Chim Cheo\", \"quantity\": 1.0, \"status\": \"SERVED\"}, {\"order_line_item_id\": \"81698c42-8579-4456-ad4f-9b25e3f7630e\", \"variant_id\": \"be16b98f-db97-4165-8f46-b0b4106b617d\", \"name\": \"Tiger b\\u1ea1c\", \"quantity\": 1.0, \"status\": \"SERVED\"}, {\"order_line_item_id\": \"8aae1adf-33c8-447f-9053-fb25ea492d53\", \"variant_id\": \"be16b98f-db97-4165-8f46-b0b4106b617d\", \"name\": \"Tiger b\\u1ea1c\", \"quantity\": 1.0, \"status\": \"SERVED\"}, {\"order_line_item_id\": \"24eafe1d-d1c0-4497-8df2-ceb1e4407f39\", \"variant_id\": \"be16b98f-db97-4165-8f46-b0b4106b617d\", \"name\": \"Tiger b\\u1ea1c\", \"quantity\": 1.0, \"status\": \"SERVED\"}], \"started_at\": \"2026-06-07T07:17:41.288992Z\", \"company_id\": \"0949dccd-a18d-4e3a-9f59-ad6d93d2e4cc\", \"order_number\": \"SOO00000169\", \"order_id\": \"61157229-7363-4b3f-8807-0201fd4da846\", \"station_id\": \"4f285647-5572-4f3b-bffc-aeb274088f19\", \"dining_type\": \"TAKEAWAY\", \"session_id\": \"52a30c59-2351-4951-bc32-d6ba6f59be20\", \"created_at\": \"2026-06-07T07:12:39.120149+00:00\", \"table_name\": null, \"served_at\": \"2026-06-07T07:28:41.441504Z\", \"id\": \"a4dda89f-cfcc-49af-98e1-561298cfb35a\"}]}"
+  },
+  {
+    "kind": "response",
+    "type": "xhr",
+    "method": "POST",
+    "url": "https://platform-apis.onexeos.com/pos/shifts/eb644897-a426-4f74-9c93-a65b230b71bb/join",
+    "status": 200,
+    "bodySnippet": "{\"shift_id\": \"eb644897-a426-4f74-9c93-a65b230b71bb\", \"user_id\": \"27cfd0ff-d4b3-4db7-80bc-e7e688420ad8\", \"staff_activity\": {\"27cfd0ff-d4b3-4db7-80bc-e7e688420ad8\": \"2026-06-07T07:33:55.960984Z\"}}"
+  },
+  {
+    "kind": "request",
+    "type": "fetch",
+    "method": "GET",
+    "url": "https://fnb-pos.onexeos.com/reservations?_rsc=x8yen",
+    "postData": null
+  },
+  {
+    "kind": "response",
+    "type": "fetch",
+    "method": "GET",
+    "url": "https://fnb-pos.onexeos.com/pos?_rsc=x8yen",
+    "status": 200,
+    "bodySnippet": "0:[\"pflaNMEtYdIOn7B1ZoyW8\",[[\"children\",\"pos\",[\"pos\",{\"children\":[\"__PAGE__\",{}]},\"$undefined\",\"$undefined\",true],null,null]]]\n"
+  },
+  {
+    "kind": "request",
+    "type": "fetch",
+    "method": "GET",
+    "url": "https://fnb-pos.onexeos.com/reports/shift?_rsc=x8yen",
+    "postData": null
+  },
+  {
+    "kind": "request",
+    "type": "fetch",
+    "method": "GET",
+    "url": "https://fnb-pos.onexeos.com/settings?_rsc=x8yen",
+    "postData": null
+  },
+  {
+    "kind": "response",
+    "type": "fetch",
+    "method": "GET",
+    "url": "https://fnb-pos.onexeos.com/kds?_rsc=x8yen",
+    "status": 200,
+    "bodySnippet": "0:[\"pflaNMEtYdIOn7B1ZoyW8\",[[\"children\",\"kds\",[\"kds\",{\"children\":[\"__PAGE__\",{}]},\"$undefined\",\"$undefined\",true],null,null]]]\n"
+  },
+  {
+    "kind": "request",
+    "type": "fetch",
+    "method": "GET",
+    "url": "https://fnb-pos.onexeos.com/pos/payment?orderId=61157229-7363-4b3f-8807-0201fd4da846&_rsc=x8yen",
+    "postData": null
+  },
+  {
+    "kind": "response",
+    "type": "fetch",
+    "method": "GET",
+    "url": "https://fnb-pos.onexeos.com/orders?_rsc=x8yen",
+    "status": 200,
+    "bodySnippet": ""
+  },
+  {
+    "kind": "response",
+    "type": "fetch",
+    "method": "GET",
+    "url": "https://fnb-pos.onexeos.com/tables?_rsc=x8yen",
+    "status": 200,
+    "bodySnippet": "0:[\"pflaNMEtYdIOn7B1ZoyW8\",[[\"children\",\"tables\",[\"tables\",{\"children\":[\"__PAGE__\",{}]},\"$undefined\",\"$undefined\",true],null,null]]]\n"
+  },
+  {
+    "kind": "response",
+    "type": "fetch",
+    "method": "GET",
+    "url": "https://fnb-pos.onexeos.com/customers?_rsc=x8yen",
+    "status": 200,
+    "bodySnippet": "0:[\"pflaNMEtYdIOn7B1ZoyW8\",[[\"children\",\"customers\",[\"customers\",{\"children\":[\"__PAGE__\",{}]},\"$undefined\",\"$undefined\",true],null,null]]]\n"
+  },
+  {
+    "kind": "response",
+    "type": "xhr",
+    "method": "GET",
+    "url": "https://platform-apis.onexeos.com/actor/customers/eJyrVkrNTczMUbJSyCvNydFRUCrIyM9LRXDTMouKS+LzEnORxHISMYSSMnNyMvPS4xNTUopSi4uhErUAzUAgCg==",
+    "status": 200,
+    "bodySnippet": "{\"emergency_contact_name\": null, \"user_customer\": null, \"loyal_customer\": null, \"billing_address\": null, \"contact_informations\": null, \"histories\": null, \"tax_identification\": null, \"emails\": null, \"is_company\": false, \"external_id\": \"unknown\", \"customer_code\": null, \"birthday\": null, \"updated_at\": \"2026-06-07T07:12:30.822271+00:00\", \"source\": null, \"branches\": null, \"tags\": null, \"first_name\": null, \"phone\": \"unknown\", \"user\": null, \"sync_record_id\": null, \"company_name\": null, \"image\": null, \"customer_group\": null, \"id\": \"eJyrVkrNTczMUbJSyCvNydFRUCrIyM9LRXDTMouKS+LzEnORxHISMYSSMnNyMvPS4xNTUopSi4uhErUAzUAgCg==\", \"status\": \"ACTIVE\", \"phones\": null, \"representative_name\": null, \"last_name\": null, \"representative_id\": null, \"identification_number\": null, \"metadata\": null, \"job_title\": null, \"account\": null, \"logo\": null, \"gender\": null, \"username\": null, \"addresses\": null, \"company_id\": \"0949dccd-a18d-4e3a-9f59-ad6d93d2e4cc\", \"has_account\": false, \"email\": null, \"sub\": \"NONE\", \"customer_type\": \"STANDARD\", \"monthly_income\": 0, \"identification_type\": null, \"identification_image\": null, \"nationality\": null, \"created_at\": \"2026-06-07T07:12:30.822271+00:00\", \"emergency_contact_phone\": null, \"website\": null, \"sale_order\": {\"purchased_order\": 0, \"total_spent\": \"0\", \"net_quantity\": \"0\", \"last_order_on\": null, \"returned_item_quantity\": \"0\"}, \"branch_locations\": [], \"is_new\": true}"
+  },
+  {
+    "kind": "response",
+    "type": "fetch",
+    "method": "GET",
+    "url": "https://fnb-pos.onexeos.com/reservations?_rsc=x8yen",
+    "status": 200,
+    "bodySnippet": "0:[\"pflaNMEtYdIOn7B1ZoyW8\",[[\"children\",\"reservations\",[\"reservations\",{\"children\":[\"__PAGE__\",{}]},\"$undefined\",\"$undefined\",true],null,null]]]\n"
+  },
+  {
+    "kind": "response",
+    "type": "fetch",
+    "method": "GET",
+    "url": "https://fnb-pos.onexeos.com/reports/shift?_rsc=x8yen",
+    "status": 200,
+    "bodySnippet": "0:[\"pflaNMEtYdIOn7B1ZoyW8\",[[\"children\",\"reports\",[\"reports\",{\"children\":[\"shift\",{\"children\":[\"__PAGE__\",{}]}]},\"$undefined\",\"$undefined\",true],null,null]]]\n"
+  },
+  {
+    "kind": "response",
+    "type": "xhr",
+    "method": "GET",
+    "url": "https://platform-apis.onexeos.com/fnb/sessions/52a30c59-2351-4951-bc32-d6ba6f59be20",
+    "status": 200,
+    "bodySnippet": "{\"courses\": [{\"sent_at\": \"2026-06-07T07:12:39.113644Z\", \"item_ids\": [\"089a441d-c556-4a6d-8846-64a284d68117\", \"a32709d7-4fd8-4d0e-9c60-6129f69f30b2\", \"81698c42-8579-4456-ad4f-9b25e3f7630e\", \"8aae1adf-33c8-447f-9053-fb25ea492d53\", \"24eafe1d-d1c0-4497-8df2-ceb1e4407f39\"], \"variant_ids\": [\"cc52f36f-65a2-4b5d-91ba-a17453329043\", \"cc52f36f-65a2-4b5d-91ba-a17453329043\", \"be16b98f-db97-4165-8f46-b0b4106b617d\", \"be16b98f-db97-4165-8f46-b0b4106b617d\", \"be16b98f-db97-4165-8f46-b0b4106b617d\"]}], \"dining_type\": \"TAKEAWAY\", \"opened_at\": \"2026-06-07T07:12:35.361448Z\", \"guest_count\": 1, \"closed_at\": null, \"user\": {\"id\": \"27cfd0ff-d4b3-4db7-80bc-e7e688420ad8\", \"name\": \"FnB 50 \\u0111\\u01a1n\", \"name_staff\": \"FnB_50\", \"picture\": \"\"}, \"created_at\": \"2026-06-07T07:12:35.361829+00:00\", \"table_id\": null, \"company_id\": \"0949dccd-a18d-4e3a-9f59-ad6d93d2e4cc\", \"table_name\": null, \"id\": \"52a30c59-2351-4951-bc32-d6ba6f59be20\", \"shift_id\": \"eb644897-a426-4f74-9c93-a65b230b71bb\", \"staff\": {\"name\": \"FnB 50 \\u0111\\u01a1n\", \"id\": \"27cfd0ff-d4b3-4db7-80bc-e7e688420ad8\"}, \"status\": \"ORDERED\", \"note\": null, \"participants\": null, \"order_id\": \"61157229-7363-4b3f-8807-0201fd4da846\", \"updated_at\": \"2026-06-07T07:12:39.113697+00:00\"}"
+  },
+  {
+    "kind": "response",
+    "type": "fetch",
+    "method": "GET",
+    "url": "https://fnb-pos.onexeos.com/settings?_rsc=x8yen",
+    "status": 200,
+    "bodySnippet": ""
+  },
+  {
+    "kind": "response",
+    "type": "fetch",
+    "method": "GET",
+    "url": "https://fnb-pos.onexeos.com/pos/payment?orderId=61157229-7363-4b3f-8807-0201fd4da846&_rsc=x8yen",
+    "status": 200,
+    "bodySnippet": "0:[\"pflaNMEtYdIOn7B1ZoyW8\",[[\"children\",\"pos\",[\"pos\",{\"children\":[\"payment\",{\"children\":[\"__PAGE__?{\\\"orderId\\\":\\\"61157229-7363-4b3f-8807-0201fd4da846\\\"}\",{}]}]},\"$undefined\",\"$undefined\",true],null,null]]]\n"
+  },
+  {
+    "kind": "request",
+    "type": "fetch",
+    "method": "GET",
+    "url": "https://fnb-pos.onexeos.com/pos/payment?orderId=61157229-7363-4b3f-8807-0201fd4da846&_rsc=9tghv",
+    "postData": null
+  },
+  {
+    "kind": "response",
+    "type": "fetch",
+    "method": "GET",
+    "url": "https://fnb-pos.onexeos.com/pos/payment?orderId=61157229-7363-4b3f-8807-0201fd4da846&_rsc=9tghv",
+    "status": 200,
+    "bodySnippet": "2:I[19107,[],\"ClientPageRoot\"]\n3:I[27861,[\"6137\",\"static/chunks/6137-4dc78bf963e49844.js\",\"8452\",\"static/chunks/8452-4e851665e7d9bdb3.js\",\"9930\",\"static/chunks/9930-29d236f0c180abb0.js\",\"1632\",\"static/chunks/1632-c6de7cb38ce42881.js\",\"208\",\"static/chunks/208-11c9cece74618fe3.js\",\"8840\",\"static/chunks/8840-3e555231fe82a2be.js\",\"2566\",\"static/chunks/2566-283e8ffee2164f69.js\",\"1561\",\"static/chunks/1561-0e61015279fd6f19.js\",\"4438\",\"static/chunks/4438-9b35a765225e775e.js\",\"1739\",\"static/chunks/1739-a8659afa5f2aaf45.js\",\"1061\",\"static/chunks/1061-091035a99485fcc9.js\",\"8865\",\"static/chunks/8865-e9ddf4a2baab5182.js\",\"8488\",\"static/chunks/app/pos/payment/page-64ae5d7ce184371f.js\"],\"default\",1]\n4:I[4707,[],\"\"]\n5:I[36423,[],\"\"]\n6:I[53711,[\"6137\",\"static/chunks/6137-4dc78bf963e49844.js\",\"8452\",\"static/chunks/8452-4e851665e7d9bdb3.js\",\"9930\",\"static/chunks/9930-29d236f0c180abb0.js\",\"1632\",\"static/chunks/1632-c6de7cb38ce42881.js\",\"208\",\"static/chunks/208-11c9cece74618fe3.js\",\"8840\",\"static/chunks/8840-3e555231fe82a2be.js\",\"2566\",\"static/chunks/2566-283e8ffee2164f69.js\",\"6008\",\"static/chunks/6008-d704a12e26c23b65.js\",\"1561\",\"static/chunks/1561-0e61015279fd6f19.js\",\"5059\",\"static/chunks/5059-7a4365135f6446a4.js\",\"1739\",\"static/chunks/1739-a8659afa5f2aaf45.js\",\"1259\",\"static/chunks/1259-390f409b67e23293.js\",\"7626\",\"static/chunks/app/pos/layout-483008d8d7a9e1c3.js\"],\"SidebarNav\"]\n7:I[76510,[\"6137\",\"static/chunks/6137-4dc78bf963e49844.js\",\"8452\",\"static/chunks/8452-4e851665e7d9bdb3.js\",\"9930\",\"static/chunks/9930-29d236f0c180abb0.js\",\"1632\",\"static/chunks/1632-c6de7cb38ce42881.js\",\"208\",\"static/chunks/208-11c9cece74618fe3.js\",\"8840\",\"static/chunks/8840-3e555231fe82a2be.js\",\"2566\",\"static/chunks/2566-283e8ffee2164f69.js\",\"6008\",\"static/chunks/6008-d704a12e26c23b65.js\",\"1561\",\"static/chunks/1561-0e61015279fd6f19.js\",\"5059\",\"static/chunks/5059-7a4365135f6446a4.js\",\"1739\",\"static/chunks/1739-a8659afa5f2aaf45.js\",\"1259\",\"static/chunks/1259-390f409b67e23293.js\",\"7626\",\"static/chunks/app/pos/layout-483008d8d7a9e1c3.js\"],\"BottomNav\"]\n0:[\"pflaNMEtYdIOn7B1ZoyW8\",[[\"children\",\"pos\",[\"pos\",{\"children\":[\"payment\",{\"children\":[\"__PAGE__?{\\\"orderId\\\":\\\"61157229-7363-4b3f-8807-0201fd4da846\\\"}\",{}]}]},\"$undefined\",\"$undefined\",true],[\"pos\",{\"children\":[\"payment\",{\"children\":[\"__PAGE__\",{},[[\"$L1\",[\"$\",\"$L2\",null,{\"props\":{\"params\":{},\"searchParams\":{\"orderId\":\"61157229-7363-4b3f-8807-0201fd4da846\"}},\"Component\":\"$3\"}],null],null],null]},[null,[\"$\",\"$L4\",null,{\"parallelRouterKey\":\"children\",\"segmentPath\":[\"children\",\"pos\",\"children\",\"payment\",\"children\"],\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L5\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":\"$undefined\",\"notFoundStyles\":\"$undefined\"}]],null]},[[null,[\"$\",\"div\",null,{\"className\":\"flex min-h-dvh w-full overflow-x-hidden\",\"data-onex-source\":\"src/app/pos/layout.tsx:6:5\",\"children\":[[\"$\",\"$L6\",null,{\"data-onex-source\":\"src/app/pos/layout.tsx:7:7\"}],[\"$\",\"div\",null,{\"className\":\"flex min-w-0 flex-1 flex-col\",\"data-onex-source\":\"src/app/pos/layout.tsx:8:7\",\"children\":[\"$\",\"$L4\",null,{\"parallelRouterKey\":\"children\",\"segmentPath\":[\"children\",\"pos\",\"children\"],\"error\":\"$undefined\",\"errorStyles\":\"$undefined\",\"errorScripts\":\"$undefined\",\"template\":[\"$\",\"$L5\",null,{}],\"templateStyles\":\"$undefined\",\"templateScripts\":\"$undefined\",\"notFound\":\"$undefined\",\"notFoundStyles\":\"$undefined\"}]}],[\"$\",\"$L7\",null,{\"data-onex-source\":\"src/app/pos/layout.tsx:11:7\"}]]}]],null],null],[\"$L8\",null]]]]\n8:[[\"$\",\"meta\",\"0\",{\"name\":\"viewport\",\"content\":\"width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover, user-scalable=no\"}],[\"$\",\"meta\",\"1\",{\"name\":\"theme-color\",\"content\":\"#F59E0B\"}],[\"$\",\"meta\",\"2\",{\"charSet\":\"utf-8\"}],[\"$\",\"title\",\"3\",{\"children\":\"F&B Staff POS\"}],[\"$\",\"meta\",\"4\",{\"name\":\"description\",\"content\":\"Restaurant staff POS and kitchen management\"}],[\"$\",\"link\",\"5\",{\"rel\":\"manifest\",\"href\":\"/manifest.json\",\"crossOrigin\":\"use-cre"
+  },
+  {
+    "kind": "request",
+    "type": "xhr",
+    "method": "GET",
+    "url": "https://platform-apis.onexeos.com/finance/payment_methods?account.type=BANK",
+    "postData": null
+  },
+  {
+    "kind": "request",
+    "type": "xhr",
+    "method": "GET",
+    "url": "https://platform-apis.onexeos.com/settings/template_print?template_type=BILL&size=K80",
+    "postData": null
+  },
+  {
+    "kind": "request",
+    "type": "xhr",
+    "method": "GET",
+    "url": "https://platform-apis.onexeos.com/finance/payment_methods?account.type=CASH",
+    "postData": null
+  },
+  {
+    "kind": "response",
+    "type": "xhr",
+    "method": "GET",
+    "url": "https://platform-apis.onexeos.com/finance/payment_methods?account.type=CASH",
+    "status": 200,
+    "bodySnippet": "{\"total\": 0, \"page\": 0, \"limit\": 20, \"items\": []}"
+  },
+  {
+    "kind": "response",
+    "type": "xhr",
+    "method": "GET",
+    "url": "https://platform-apis.onexeos.com/finance/payment_methods?account.type=BANK",
+    "status": 200,
+    "bodySnippet": "{\"total\": 0, \"page\": 0, \"limit\": 20, \"items\": []}"
+  },
+  {
+    "kind": "response",
+    "type": "xhr",
+    "method": "GET",
+    "url": "https://platform-apis.onexeos.com/settings/template_print?template_type=BILL&size=K80",
+    "status": 200,
+    "bodySnippet": "{\"total\": 0, \"page\": 0, \"limit\": 20, \"items\": []}"
+  }
+]

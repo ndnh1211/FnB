@@ -1,0 +1,80 @@
+{
+  "created": [],
+  "skipped": [
+    {
+      "sku": "SP01001",
+      "reason": "Inventory already sufficient"
+    },
+    {
+      "sku": "SP02001",
+      "reason": "Inventory already sufficient"
+    },
+    {
+      "sku": "SP02003",
+      "reason": "Inventory already sufficient"
+    },
+    {
+      "sku": "SP08004",
+      "reason": "Inventory already sufficient"
+    },
+    {
+      "sku": "SP09006",
+      "reason": "Inventory already sufficient"
+    },
+    {
+      "sku": "SP11001",
+      "reason": "Inventory already sufficient"
+    }
+  ],
+  "failed": [],
+  "inventory": [
+    {
+      "sku": "SP01001",
+      "demandQty": 2,
+      "available": 2,
+      "onHand": 2,
+      "cost": 139811,
+      "enoughForOrders": true
+    },
+    {
+      "sku": "SP02001",
+      "demandQty": 3,
+      "available": 3,
+      "onHand": 3,
+      "cost": 20384,
+      "enoughForOrders": true
+    },
+    {
+      "sku": "SP02003",
+      "demandQty": 1,
+      "available": 1,
+      "onHand": 1,
+      "cost": 38905,
+      "enoughForOrders": true
+    },
+    {
+      "sku": "SP08004",
+      "demandQty": 4,
+      "available": 4,
+      "onHand": 4,
+      "cost": 3873,
+      "enoughForOrders": true
+    },
+    {
+      "sku": "SP09006",
+      "demandQty": 1,
+      "available": 1,
+      "onHand": 1,
+      "cost": 4833,
+      "enoughForOrders": true
+    },
+    {
+      "sku": "SP11001",
+      "demandQty": 2,
+      "available": 2,
+      "onHand": 2,
+      "cost": 190597,
+      "enoughForOrders": true
+    }
+  ]
+}

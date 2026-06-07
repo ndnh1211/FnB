@@ -1,0 +1,50 @@
+All branches
+CRM
+Product
+Order
+Purchase Order
+F&B
+POS
+Inventory
+Manufactory
+Customers
+Financial
+Approval
+Toggle Sidebar
+Manufactory
+BoM
+BoM Detail
+F
+BoM Details
+#BOM00000017
+Active
+BoM Name / Title:
+—
+Variant:
+Má heo nướng Nam Chim Cheo
+Unit:
+—
+Product Type:
+Finished Good
+Version:
+2
+Note:
+
+—
+
+Effective Date:
+03/06/2026
+Material Components
+Process
+Material / Component	Unit	Scrap rate	Quantity	Cost Price	Total	Require full
+
+BTP_Má heo nướng
+SKU: BTP00015
+	—	0%	550	$0.00	$0.00	
+
+Xốt ướp thịt nướng
+SKU: BTP00074
+	—	0%	90	$0.00	$0.00	
+Deactivate
+Create manufacturing order
+Edit

@@ -1,0 +1,44 @@
+{
+  "source": {
+    "orders": 30,
+    "revenue": 15485664,
+    "vat": 1224264
+  },
+  "erp_orders": {
+    "orders": 30,
+    "paid": 30,
+    "pending": 30,
+    "draft": 0,
+    "revenue": 15485659.95,
+    "vat": 1224259.95
+  },
+  "shift_report": {
+    "orders": 30,
+    "revenue": 15485659.95,
+    "gross_sale": 15030000,
+    "cash": 15485659.95
+  },
+  "pnl": {
+    "orders": 25,
+    "revenue_net": 11774200,
+    "revenue_gross_inclusive": 12786303.98,
+    "tax": 1012103.98,
+    "cogs": 9629450.564766873,
+    "gross_profit": 2144749.435233128,
+    "margin_pct": 18.22
+  },
+  "diff": {
+    "order_revenue": -4.05,
+    "order_vat": -4.05,
+    "pnl_missing_orders": 5,
+    "pnl_missing_revenue_vs_excel": -2699360.02,
+    "pnl_missing_vat_vs_excel": -212160.02
+  },
+  "status": {
+    "orders": "PASS",
+    "payments": "PASS",
+    "draft": "PASS",
+    "pending": "FAIL",
+    "pnl_match": "FAIL"
+  }
+}

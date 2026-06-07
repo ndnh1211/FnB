@@ -1,0 +1,50 @@
+F&B POS
+POS
+Bàn
+Đơn hàng
+Bếp
+Khách hàng
+Đặt bàn
+Báo cáo
+Cài đặt
+Tải lại trang
+Thông báo
+Đăng xuất
+Lịch sử đơn
+#SOO00000008
+Mang đi
+
+34m
+
+Nháp
+Chưa thanh toán
+Hủy đơn
+
+Xác nhận đơn trước khi gửi bếp
+
+Danh sách món
+Thêm món
+Sửa
+1.0×
+Hủ Tiếu Hải Sản (Pad Thái Hải Sản)
+165.000 đ
+VAT 8% · 13.200 đ
+178.200 đ
+1.0×
+Hủ Tiếu Hải Sản (Pad Thái Hải Sản)
+165.000 đ
+VAT 8% · 13.200 đ
+178.200 đ
+1.0×
+Tiger bạc
+39.000 đ
+VAT 10% · 3.900 đ
+42.900 đ
+1.0×
+Tiger bạc
+39.000 đ
+VAT 10% · 3.900 đ
+42.900 đ
+Tổng cộng
+442.200 đ
+Xác nhận đơn

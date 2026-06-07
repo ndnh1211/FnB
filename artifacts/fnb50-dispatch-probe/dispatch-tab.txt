@@ -1,0 +1,72 @@
+F&B POS
+POS
+Bàn
+Đơn hàng
+Bếp
+Khách hàng
+Đặt bàn
+Báo cáo
+Cài đặt
+Tải lại trang
+Thông báo
+Đăng xuất
+chế biến
+2 phiếu
+Bếp
+Điều phối
+chế biến
+Mới
+0
+Đang làm
+0
+Sẵn sàng
+2
+#SOO00000168
+MĐ
+4083:46
+1× Chả giò Hải sản - Sầu riêng
+Gọi lại
+#SOO00000169
+MĐ
+13:00
+1× Má heo nướng Nam Chim Cheo
+1× Má heo nướng Nam Chim Cheo
+1× Tiger bạc
+1× Tiger bạc
+1× Tiger bạc
+Gọi lại
+Cấu hình KDS
+
+Áp dụng cho chi nhánh đang chọn. Thay đổi có hiệu lực cho mọi bếp của chi nhánh.
+
+Tự nhận phiếu sau
+phút
+
+0 = tắt; số phút >0 sẽ tự chuyển phiếu Mới sang Đang làm.
+
+Cảnh báo (vàng)
+phút
+
+Phiếu vượt mốc này sẽ tô vàng.
+
+Khẩn (đỏ)
+phút
+
+Phiếu vượt mốc này sẽ tô đỏ.
+
+Tự định tuyến theo danh mục
+
+Phiếu sẽ tự về bếp khớp với danh mục món; tắt nếu staff tự gán.
+
+Bếp mặc định
+— Không chọn —
+
+Phiếu không khớp danh mục nào sẽ về bếp này.
+
+Bật phục vụ theo course
+
+Cho phép gom món theo course (khai vị, món chính, tráng miệng…).
+
+Hủy
+Lưu
+Close

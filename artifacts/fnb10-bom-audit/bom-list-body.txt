@@ -1,0 +1,156 @@
+All branches
+CRM
+Product
+Order
+Purchase Order
+F&B
+POS
+Inventory
+Manufactory
+Customers
+Financial
+Approval
+Toggle Sidebar
+Manufactory
+BoM
+F
+BoM
+Add
+Refresh
+Type
+Status
+Clear
+All
+	
+BoM Code
+	
+BoM Name
+	
+Product
+	
+Version
+	
+Status
+	
+Updated At
+	
+
+
+	BOM00000022	
+	
+Lẩu Tomyum Hải Sản
+	2	Active	33 second ago	
+
+
+	BOM00000021	
+	
+Cơm Chiên Mắm Ruốc
+	2	Active	34 second ago	
+
+
+	BOM00000020	
+	
+Hủ Tiếu Hải Sản (Pad Thái Hải Sản)
+	2	Active	34 second ago	
+
+
+	BOM00000019	
+	
+Chả Cá Chiên
+	2	Active	35 second ago	
+
+
+	BOM00000018	
+	
+Chả giò Hải sản - Sầu riêng
+	2	Active	36 second ago	
+
+
+	BOM00000017	
+	
+Má heo nướng Nam Chim Cheo
+	2	Active	37 second ago	
+
+
+	BOM00000016	
+	
+Lẩu Tomyum Hải Sản
+	1	Active	17 minute ago	
+
+
+	BOM00000015	
+	
+Cơm Chiên Mắm Ruốc
+	1	Active	17 minute ago	
+
+
+	BOM00000014	
+	
+Hủ Tiếu Hải Sản (Pad Thái Hải Sản)
+	1	Active	17 minute ago	
+
+
+	BOM00000013	
+	
+Chả Cá Chiên
+	1	Active	17 minute ago	
+
+
+	BOM00000012	
+	
+Chả giò Hải sản - Sầu riêng
+	1	Active	17 minute ago	
+
+
+	BOM00000011	
+	
+Má heo nướng Nam Chim Cheo
+	1	Active	18 minute ago	
+
+
+	BOM00000010	
+	
+Nước Lẩu Tomyum
+	1	Active	18 minute ago	
+
+
+	BOM00000009	
+	
+Xốt XO
+	1	Active	18 minute ago	
+
+
+	BOM00000008	
+	
+Nhân Chả Cá Thái
+	1	Active	18 minute ago	
+
+
+	BOM00000007	
+	
+Xốt ướp thịt nướng
+	1	Active	18 minute ago	
+
+
+	BOM00000006	
+	
+Xốt Pad Thái
+	1	Active	18 minute ago	
+
+
+	BOM00000005	
+	
+Nhân Chả Giò Hải
+	1	Active	18 minute ago	
+
+
+	BOM00000004	
+	
+BTP_Má heo nướng
+	4	Active	21 minute ago	
+Rows per page
+20
+1 to 19 row(s) of a total of 19
+Previous
+1
+Next

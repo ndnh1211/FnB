@@ -1,0 +1,388 @@
+{
+  "unresolved": [
+    {
+      "code": "BTP00098",
+      "quantity": 43.48
+    }
+  ],
+  "created": [],
+  "skipped": [
+    {
+      "code": "NL010002",
+      "reason": "Inventory already present at expected cost"
+    },
+    {
+      "code": "NL010004",
+      "reason": "Inventory already present at expected cost"
+    },
+    {
+      "code": "NL010007",
+      "reason": "Inventory already present at expected cost"
+    },
+    {
+      "code": "NL010025",
+      "reason": "Inventory already present at expected cost"
+    },
+    {
+      "code": "NL010026",
+      "reason": "Inventory already present at expected cost"
+    },
+    {
+      "code": "NL010064",
+      "reason": "Inventory already present at expected cost"
+    },
+    {
+      "code": "NL010069",
+      "reason": "Inventory already present at expected cost"
+    },
+    {
+      "code": "NL010070",
+      "reason": "Inventory already present at expected cost"
+    },
+    {
+      "code": "NL010073",
+      "reason": "Inventory already present at expected cost"
+    },
+    {
+      "code": "NL010080",
+      "reason": "Inventory already present at expected cost"
+    },
+    {
+      "code": "NL010091",
+      "reason": "Inventory already present at expected cost"
+    },
+    {
+      "code": "NL010094",
+      "reason": "Inventory already present at expected cost"
+    },
+    {
+      "code": "NL040001",
+      "reason": "Inventory quantity already sufficient, current cost 260134.57694870088"
+    },
+    {
+      "code": "NL050011",
+      "reason": "Inventory already present at expected cost"
+    },
+    {
+      "code": "NL060001",
+      "reason": "Inventory already present at expected cost"
+    },
+    {
+      "code": "NL070002",
+      "reason": "Inventory already present at expected cost"
+    },
+    {
+      "code": "NL070005",
+      "reason": "Inventory already present at expected cost"
+    },
+    {
+      "code": "NL070010",
+      "reason": "Inventory already present at expected cost"
+    },
+    {
+      "code": "NL070011",
+      "reason": "Inventory already present at expected cost"
+    },
+    {
+      "code": "NL070019",
+      "reason": "Inventory already present at expected cost"
+    },
+    {
+      "code": "NL080025",
+      "reason": "Inventory already present at expected cost"
+    },
+    {
+      "code": "NL080026",
+      "reason": "Inventory already present at expected cost"
+    },
+    {
+      "code": "NL080030",
+      "reason": "Inventory already present at expected cost"
+    },
+    {
+      "code": "NL080031",
+      "reason": "Inventory already present at expected cost"
+    },
+    {
+      "code": "NL080035",
+      "reason": "Inventory already present at expected cost"
+    },
+    {
+      "code": "NL080038",
+      "reason": "Inventory already present at expected cost"
+    },
+    {
+      "code": "NL080046",
+      "reason": "Inventory already present at expected cost"
+    },
+    {
+      "code": "NL080053",
+      "reason": "Inventory already present at expected cost"
+    },
+    {
+      "code": "NL080063",
+      "reason": "Inventory already present at expected cost"
+    },
+    {
+      "code": "NL080074",
+      "reason": "Inventory already present at expected cost"
+    },
+    {
+      "code": "NL080078",
+      "reason": "Inventory already present at expected cost"
+    },
+    {
+      "code": "NL080087",
+      "reason": "Inventory already present at expected cost"
+    },
+    {
+      "code": "NL080098",
+      "reason": "Inventory already present at expected cost"
+    },
+    {
+      "code": "NL080125",
+      "reason": "Inventory already present at expected cost"
+    }
+  ],
+  "failed": [],
+  "finalInventory": [
+    {
+      "code": "NL010002",
+      "required": 180,
+      "on_hand": 360,
+      "available": 360,
+      "cost": 29167
+    },
+    {
+      "code": "NL010004",
+      "required": 42.36,
+      "on_hand": 42.36,
+      "available": 42.36,
+      "cost": 17753
+    },
+    {
+      "code": "NL010007",
+      "required": 42.36,
+      "on_hand": 42.36,
+      "available": 42.36,
+      "cost": 41171
+    },
+    {
+      "code": "NL010025",
+      "required": 90.36,
+      "on_hand": 90.36,
+      "available": 90.36,
+      "cost": 19965
+    },
+    {
+      "code": "NL010026",
+      "required": 12,
+      "on_hand": 12,
+      "available": 12,
+      "cost": 61750
+    },
+    {
+      "code": "NL010064",
+      "required": 240,
+      "on_hand": 240,
+      "available": 240,
+      "cost": 152250
+    },
+    {
+      "code": "NL010069",
+      "required": 60,
+      "on_hand": 60,
+      "available": 60,
+      "cost": 40700
+    },
+    {
+      "code": "NL010070",
+      "required": 36,
+      "on_hand": 36,
+      "available": 36,
+      "cost": 66641
+    },
+    {
+      "code": "NL010073",
+      "required": 12,
+      "on_hand": 12,
+      "available": 12,
+      "cost": 47000
+    },
+    {
+      "code": "NL010080",
+      "required": 60,
+      "on_hand": 60,
+      "available": 60,
+      "cost": 27700
+    },
+    {
+      "code": "NL010091",
+      "required": 60,
+      "on_hand": 60,
+      "available": 60,
+      "cost": 14600
+    },
+    {
+      "code": "NL010094",
+      "required": 12,
+      "on_hand": 12,
+      "available": 12,
+      "cost": 40824
+    },
+    {
+      "code": "NL040001",
+      "required": 1500,
+      "on_hand": 1501,
+      "available": 1501,
+      "cost": 260134.57694870088
+    },
+    {
+      "code": "NL050011",
+      "required": 178.56,
+      "on_hand": 178.56,
+      "available": 178.56,
+      "cost": 142809
+    },
+    {
+      "code": "NL060001",
+      "required": 45.16,
+      "on_hand": 45.16,
+      "available": 45.16,
+      "cost": 332949
+    },
+    {
+      "code": "NL070002",
+      "required": 84.72,
+      "on_hand": 84.72,
+      "available": 84.72,
+      "cost": 214023
+    },
+    {
+      "code": "NL070005",
+      "required": 84.72,
+      "on_hand": 84.72,
+      "available": 84.72,
+      "cost": 149811
+    },
+    {
+      "code": "NL070010",
+      "required": 178.56,
+      "on_hand": 178.56,
+      "available": 178.56,
+      "cost": 109207
+    },
+    {
+      "code": "NL070011",
+      "required": 357.15,
+      "on_hand": 357.15,
+      "available": 357.15,
+      "cost": 168000
+    },
+    {
+      "code": "NL070019",
+      "required": 12,
+      "on_hand": 12,
+      "available": 12,
+      "cost": 625000
+    },
+    {
+      "code": "NL080025",
+      "required": 2.67,
+      "on_hand": 2.67,
+      "available": 2.67,
+      "cost": 32710
+    },
+    {
+      "code": "NL080026",
+      "required": 69.56,
+      "on_hand": 69.56,
+      "available": 69.56,
+      "cost": 100058
+    },
+    {
+      "code": "NL080030",
+      "required": 17.4,
+      "on_hand": 17.4,
+      "available": 17.4,
+      "cost": 57011
+    },
+    {
+      "code": "NL080031",
+      "required": 8.68,
+      "on_hand": 8.68,
+      "available": 8.68,
+      "cost": 166820
+    },
+    {
+      "code": "NL080035",
+      "required": 2.67,
+      "on_hand": 2.67,
+      "available": 2.67,
+      "cost": 142857
+    },
+    {
+      "code": "NL080038",
+      "required": 12,
+      "on_hand": 12,
+      "available": 12,
+      "cost": 275000
+    },
+    {
+      "code": "NL080046",
+      "required": 0.84,
+      "on_hand": 0.84,
+      "available": 0.84,
+      "cost": 10417
+    },
+    {
+      "code": "NL080053",
+      "required": 184.5,
+      "on_hand": 184.5,
+      "available": 184.5,
+      "cost": 25545
+    },
+    {
+      "code": "NL080063",
+      "required": 118.6,
+      "on_hand": 118.6,
+      "available": 118.6,
+      "cost": 86678
+    },
+    {
+      "code": "NL080074",
+      "required": 24,
+      "on_hand": 24,
+      "available": 24,
+      "cost": 225000
+    },
+    {
+      "code": "NL080078",
+      "required": 20.88,
+      "on_hand": 20.88,
+      "available": 20.88,
+      "cost": 47701
+    },
+    {
+      "code": "NL080087",
+      "required": 17.85,
+      "on_hand": 17.85,
+      "available": 17.85,
+      "cost": 117647
+    },
+    {
+      "code": "NL080098",
+      "required": 12.51,
+      "on_hand": 12.51,
+      "available": 12.51,
+      "cost": 287770
+    },
+    {
+      "code": "NL080125",
+      "required": 900,
+      "on_hand": 900,
+      "available": 900,
+      "cost": 62080
+    }
+  ]
+}

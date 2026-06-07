@@ -1,0 +1,15 @@
+{
+  "totalFoodProducts": 6,
+  "totalDrinkProducts": 4,
+  "totalSourceProducts": 10,
+  "totalErpSellableProducts": 10,
+  "missingProductsFound": [],
+  "missingDrinkProductsFound": [],
+  "missingProductsCreated": [
+    "AL001",
+    "AL002",
+    "AL003",
+    "AL004"
+  ],
+  "finalReconciliationStatus": "MATCH"
+}

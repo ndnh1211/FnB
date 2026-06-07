@@ -1,0 +1,47 @@
+All branches
+CRM
+Product
+Order
+Purchase Order
+F&B
+POS
+Inventory
+Manufactory
+Customers
+Financial
+Approval
+Toggle Sidebar
+Manufactory
+BoM
+F
+BoM
+Add
+Refresh
+Type
+Status
+Clear
+All
+	
+BoM Code
+	
+BoM Name
+	
+Product
+	
+Version
+	
+Status
+	
+Updated At
+	
+
+
+
+Nothing in here
+
+Add
+Rows per page
+20
+Previous
+1
+Next

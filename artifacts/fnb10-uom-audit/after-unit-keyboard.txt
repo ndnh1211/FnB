@@ -1,0 +1,169 @@
+Tất cả chi nhánh
+CRM
+Sản phẩm
+Đơn hàng
+Đơn mua hàng
+F&B
+POS
+Kho hàng
+Sản xuất
+Khách hàng
+Tài chính
+Phê duyệt
+Toggle Sidebar
+Sản phẩm
+Danh sách sản phẩm
+Chỉnh sửa sản phẩm
+F
+Tiếng Việt
+Tiếng Anh
+Thông tin cơ bản
+Hình ảnh
+Kéo và thả ảnh hoặc
+Tải lên
+Tổng dung lượng: 0.00MB / 2MB
+Tên
+*
+
+18/250
+
+Mô tả
+
+
+
+
+Mô tả ngắn
+Thương hiệu
+Chọn thương hiệu
+Danh mục
+*
+Món ăn
+Mã SKU
+*
+Thẻ
+
+0/10
+
+Theo dõi Lô/Serial
+Chỉ theo dõi SKU
+
+Theo dõi tổng số lượng sản phẩm theo SKU (mặc định)
+
+Phù hợp cho: Sản phẩm tiêu dùng hàng loạt (nước uống, văn phòng phẩm, mỹ phẩm)
+
+Theo dõi theo Lô
+
+Theo dõi theo số lô sản xuất/nhập khẩu (hàng loạt, cùng tính chất)
+
+Phù hợp cho: Thực phẩm, dược phẩm, hóa chất (cần quản lý HSD, xuất kho FEFO)
+
+Theo dõi theo Serial
+
+Theo dõi từng đơn vị sản phẩm riêng biệt (số serial duy nhất)
+
+Phù hợp cho: Thiết bị điện tử, ô tô, bất động sản (cần bảo hành, lịch sử riêng)
+
+Lô + Serial
+
+Mỗi đơn vị có serial riêng, thuộc về một lô sản xuất. Truy xuất đầy đủ nhất
+
+Phù hợp cho: Thuốc, linh kiện ô tô, thiết bị y tế (thu hồi theo lô + truy xuất từng serial)
+
+Loại sản phẩm
+Nguyên vật liệu
+Thành phẩm
+Bán thành phẩm
+Phương pháp tính giá
+WAC
+WAC
+FIFO
+SPECIFIC
+Tài khoản kho (GL)
+Tự động (155)
+Tự động (155)
+152
+153
+154
+155
+156
+Thông tin đặt hàng
+Số lượng mua
+Không
+Có
+Đặt trước
+Không
+Có
+
+Tôi sẽ giao hàng trong vòng 2 - 3 ngày (không tính ngày lễ, Tết và những ngày đơn vị vận chuyển không hoạt động).
+
+Tùy chọn sản phẩm
+Tạo biến thể khi sản phẩm có nhiều lựa chọn, chẳng hạn như kích cỡ hoặc màu sắc.1/3 tùy chọn
+Tùy chọn sản phẩm (1/3)
+Sản xuất
+Default
+%
+Áp dụng
+Product
+%
+Giá sản phẩm
+Default	SKU	
+$
+Áp dụng
+
+
+Product
+Cái
+	
+	
+$
+Đơn vị đóng gói
+Thiết lập đơn vị gốc và quy đổi cho từng biến thể
+Lẩu Tomyum Hải Sản - Product
+
+SKU: SP11001
+
+Cái
+Thêm Quy Đổi
+Kích Thước
+g
+cm
+cm
+cm
+Áp dụng
+Default	SKU	Cân nặng	Chiều cao	Chiều rộng	Chiều dài
+
+Product
+Cái
+	SP11001	
+g
+	
+cm
+	
+cm
+	
+cm
+Thông số kỹ thuật
+Product
+SP11001
++
+Thêm thông số
+Thông tin SEO
+Tiêu đề Meta
+Mô tả Meta
+Từ khóa Meta
+Ảnh SEO
+Kéo và thả ảnh hoặc
+Tải lên
+Tổng dung lượng: 0.00MB / 2MB
+Mục Lục
+Thông tin cơ bản
+Tùy chọn sản phẩm
+Sản xuất
+Giá sản phẩm
+Đơn vị đóng gói
+Kích Thước
+Thông số kỹ thuật
+Thông tin đặt hàng
+Thông tin SEO
+Hủy
+Cập nhật

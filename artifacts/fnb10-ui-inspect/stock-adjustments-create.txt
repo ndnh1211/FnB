@@ -1,0 +1,35 @@
+All branches
+CRM
+Product
+Order
+Purchase Order
+F&B
+POS
+Inventory
+Manufactory
+Customers
+Financial
+Approval
+Toggle Sidebar
+Inventory
+Stock Adjustment List
+New Stock Adjustment
+F
+Product
+Select product
+Product List	Quantity	Reason	Note	Tracking	
+
+
+No products in the order.
+
+Add product
+Location Name
+*
+Select Location
+Creating Staff
+*
+Select User
+Note
+Tags
+Cancel
+Add

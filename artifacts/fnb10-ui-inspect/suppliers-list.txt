@@ -1,0 +1,52 @@
+All branches
+CRM
+Product
+Order
+Purchase Order
+F&B
+POS
+Inventory
+Manufactory
+Customers
+Financial
+Approval
+Toggle Sidebar
+Purchase Order
+Supplier List
+F
+Suppliers
+Add
+Refresh
+Created At
+Updated At
+Clear
+All
+Supplier
+	
+Company Name
+	
+Email
+	
+Phone
+	
+Created At
+	
+Updated At
+	
+
+
+Default
+	
+Default F&B Supplier
+	
+fnb-supplier@example.com
+	
+0900000000
+	6 minute ago	6 minute ago	
+Open menu
+Rows per page
+20
+1 to 1 row(s) of a total of 1
+Previous
+1
+Next

@@ -1,0 +1,61 @@
+F&B POS
+POS
+Bàn
+Đơn hàng
+Bếp
+Khách hàng
+Đặt bàn
+Báo cáo
+Cài đặt
+Tải lại trang
+Thông báo
+Đăng xuất
+Lịch sử đơn
+#SOO00000169
+Mang đi
+
+1m
+
+Chờ xử lý
+Chưa thanh toán
+Danh sách món
+1.0×
+Má heo nướng Nam Chim Cheo
+Đã gửi
+Chờ xử lý
+199.000 đ
+VAT 8% · 15.920 đ
+214.920 đ
+1.0×
+Má heo nướng Nam Chim Cheo
+Đã gửi
+Chờ xử lý
+199.000 đ
+VAT 8% · 15.920 đ
+214.920 đ
+1.0×
+Tiger bạc
+Đã gửi
+Chờ xử lý
+35.000 đ
+VAT 10% · 3.500 đ
+38.500 đ
+1.0×
+Tiger bạc
+Đã gửi
+Chờ xử lý
+35.000 đ
+VAT 10% · 3.500 đ
+38.500 đ
+1.0×
+Tiger bạc
+Đã gửi
+Chờ xử lý
+35.000 đ
+VAT 10% · 3.500 đ
+38.500 đ
+Tổng cộng
+545.340 đ
+Thanh toán · 545.340 đ
+
+Đợi bếp hoàn thành các món trước khi thanh toán.

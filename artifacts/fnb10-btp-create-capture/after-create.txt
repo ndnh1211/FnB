@@ -1,0 +1,73 @@
+All branches
+CRM
+Product
+Order
+Purchase Order
+F&B
+POS
+Inventory
+Manufactory
+Customers
+Financial
+Approval
+Toggle Sidebar
+Product
+Product List
+Product Detail
+F
+Vietnamese
+BTP TEST 001
+
+Category:
+Nguyên liệu
+Brand:
+Created at:
+6/4/2026, 1:08:46 AM
+Lot/Serial Tracking:
+By SKU
+Product Type:
+Semi-Finished
+Description:
+Variants
+BTP TEST 001
+SKU code: BTPTEST001
+Variant details
+BT
+Name:
+BTP TEST 001
+SKU code:
+BTPTEST001
+Default:
+Product
+Weight:
+0.0 g
+Height:
+0.0 cm
+Width:
+0.0 cm
+Length:
+0.0 cm
+Scrap Rate:
+---
+Prices
+
+No prices available
+
+Supplier Pricing
+Add
+
+No supplier pricing found
+
+Inventory
+History
+
+No matching result found
+
+Purchase History
+
+No purchase history found
+
+Publish
+Delete
+Edit
+Product created

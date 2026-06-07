@@ -1,0 +1,46 @@
+All branches
+CRM
+Product
+Order
+Purchase Order
+F&B
+POS
+Inventory
+Manufactory
+Customers
+Financial
+Approval
+Toggle Sidebar
+Purchase Order
+Purchase Order List
+F
+Purchase Orders
+pages.purchaseOrders.import.button
+Add
+Refresh
+Location
+Order status
+Clear
+All
+Number
+	
+Supplier
+	
+Last Updated
+	
+Status
+	
+Payment Status
+	
+
+
+
+No data
+
+No data found.
+
+Rows per page
+20
+Previous
+1
+Next

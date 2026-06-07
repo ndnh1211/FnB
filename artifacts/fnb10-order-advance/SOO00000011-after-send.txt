@@ -1,0 +1,57 @@
+F&B POS
+POS
+Bàn
+Đơn hàng
+Bếp
+Khách hàng
+Đặt bàn
+Báo cáo
+Cài đặt
+Tải lại trang
+Thông báo
+Đăng xuất
+Lịch sử đơn
+#SOO00000011
+Mang đi
+
+34m
+
+Nháp
+Chưa thanh toán
+Hủy đơn
+
+Xác nhận đơn trước khi gửi bếp
+
+Danh sách món
+Thêm món
+Sửa
+1.0×
+Chả giò Hải sản - Sầu riêng
+159.000 đ
+VAT 8% · 12.281 đ
+165.799 đ
+1.0×
+Chả giò Hải sản - Sầu riêng
+159.000 đ
+VAT 8% · 12.281 đ
+165.799 đ
+1.0×
+Tiger bạc
+39.000 đ
+VAT 10% · 3.766 đ
+41.421 đ
+1.0×
+Tiger bạc
+39.000 đ
+VAT 10% · 3.766 đ
+41.421 đ
+1.0×
+Tiger bạc
+39.000 đ
+VAT 10% · 3.766 đ
+41.421 đ
+Giảm đơn hàng
+-15.000 đ
+Tổng cộng
+455.859 đ
+Xác nhận đơn

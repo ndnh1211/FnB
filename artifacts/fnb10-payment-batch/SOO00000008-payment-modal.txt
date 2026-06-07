@@ -1,0 +1,41 @@
+F&B POS
+POS
+Bàn
+Đơn hàng
+Bếp
+Khách hàng
+Đặt bàn
+Báo cáo
+Cài đặt
+Tải lại trang
+Thông báo
+Đăng xuất
+Quay lại
+#SOO00000008
+
+SỐ TIỀN CẦN THANH TOÁN
+
+442.200 đ
+
+Đã xuất hóa đơn
+
+Đã xuất
+
+Số hóa đơn INV-ORD-20260604-27AB063D
+
+Chia bill theo món
+
+Phương thức
+
+Tiền mặt
+Thẻ / Chuyển khoản
+
+Khách đưa
+
+đ
+100.000 đ
+200.000 đ
+300.000 đ
+500.000 đ
+Đúng · 442.200 đ
+Hoàn tất thanh toán · 442.200 đ

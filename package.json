@@ -1,0 +1,22 @@
+{
+  "name": "onex-fnb-pos-framework",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup-erp": "playwright test tests/erp-setup.spec.ts",
+    "create-orders-only": "cross-env AUDIT_MODE=create-only playwright test tests/order-seeder.spec.ts",
+    "seed-orders": "cross-env AUDIT_MODE=seed playwright test tests/order-seeder.spec.ts",
+    "validate-pnl": "cross-env AUDIT_MODE=validate playwright test tests/order-seeder.spec.ts",
+    "full-audit": "cross-env AUDIT_MODE=full playwright test tests/order-seeder.spec.ts",
+    "build": "tsc --noEmit"
+  },
+  "dependencies": {
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^24.0.1",
+    "cross-env": "^7.0.3",
+    "typescript": "^5.8.3"
+  }
+}

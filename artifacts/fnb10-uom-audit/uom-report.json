@@ -1,0 +1,1086 @@
+{
+  "workbook": "C:\\Users\\Admin\\Downloads\\PnL FnB (1).xlsx",
+  "generatedAt": "2026-06-04T02:17:01.985Z",
+  "units": [
+    {
+      "id": "1b6824b3-7dea-410a-8ed3-571a46432abf",
+      "name": "Cái"
+    },
+    {
+      "id": "97474f9d-3341-4cfb-9d7e-61cac3faf4c7",
+      "name": "kg"
+    },
+    {
+      "id": "defde97c-1c1e-4f2a-97ef-8f3b22bbcbf8",
+      "name": "Lít"
+    },
+    {
+      "id": "f91ec423-e800-4059-a7e8-2fe0bf493332",
+      "name": "m"
+    },
+    {
+      "id": "ec674f2e-fe61-480b-90d9-293468eef3e4",
+      "name": "g"
+    }
+  ],
+  "sku_rows": [
+    {
+      "sku": "AL001",
+      "product_type": "FINISHED_GOOD",
+      "expected_uom": "Cái",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "AL002",
+      "product_type": "FINISHED_GOOD",
+      "expected_uom": "Cái",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "AL003",
+      "product_type": "FINISHED_GOOD",
+      "expected_uom": "Cái",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "AL004",
+      "product_type": "FINISHED_GOOD",
+      "expected_uom": "Cái",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "BTP00015",
+      "product_type": "SEMI_FINISHED",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "BTP00026",
+      "product_type": "SEMI_FINISHED",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "BTP00069",
+      "product_type": "SEMI_FINISHED",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "BTP00074",
+      "product_type": "SEMI_FINISHED",
+      "expected_uom": "g",
+      "actual_uom": "g",
+      "status": "OK"
+    },
+    {
+      "sku": "BTP00098",
+      "product_type": "SEMI_FINISHED",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "BTP00111",
+      "product_type": "SEMI_FINISHED",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "BTP00112",
+      "product_type": "SEMI_FINISHED",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "BTP00121",
+      "product_type": "SEMI_FINISHED",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "NL010002",
+      "product_type": "RAW_MATERIAL",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "NL010004",
+      "product_type": "RAW_MATERIAL",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "NL010007",
+      "product_type": "RAW_MATERIAL",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "NL010025",
+      "product_type": "RAW_MATERIAL",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "NL010026",
+      "product_type": "RAW_MATERIAL",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "NL010064",
+      "product_type": "RAW_MATERIAL",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "NL010069",
+      "product_type": "RAW_MATERIAL",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "NL010070",
+      "product_type": "RAW_MATERIAL",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "NL010073",
+      "product_type": "RAW_MATERIAL",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "NL010074",
+      "product_type": "RAW_MATERIAL",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "NL010080",
+      "product_type": "RAW_MATERIAL",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "NL010090",
+      "product_type": "RAW_MATERIAL",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "NL010091",
+      "product_type": "RAW_MATERIAL",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "NL010094",
+      "product_type": "RAW_MATERIAL",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "NL040001",
+      "product_type": "RAW_MATERIAL",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "NL050011",
+      "product_type": "RAW_MATERIAL",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "NL060001",
+      "product_type": "RAW_MATERIAL",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "NL070002",
+      "product_type": "RAW_MATERIAL",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "NL070005",
+      "product_type": "RAW_MATERIAL",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "NL070010",
+      "product_type": "RAW_MATERIAL",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "NL070011",
+      "product_type": "RAW_MATERIAL",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "NL070019",
+      "product_type": "RAW_MATERIAL",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "NL080012",
+      "product_type": "RAW_MATERIAL",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "NL080020",
+      "product_type": "RAW_MATERIAL",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "NL080025",
+      "product_type": "RAW_MATERIAL",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "NL080026",
+      "product_type": "RAW_MATERIAL",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "NL080030",
+      "product_type": "RAW_MATERIAL",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "NL080031",
+      "product_type": "RAW_MATERIAL",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "NL080035",
+      "product_type": "RAW_MATERIAL",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "NL080038",
+      "product_type": "RAW_MATERIAL",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "NL080041",
+      "product_type": "RAW_MATERIAL",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "NL080046",
+      "product_type": "RAW_MATERIAL",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "NL080053",
+      "product_type": "RAW_MATERIAL",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "NL080057",
+      "product_type": "RAW_MATERIAL",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "NL080063",
+      "product_type": "RAW_MATERIAL",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "NL080064",
+      "product_type": "RAW_MATERIAL",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "NL080071",
+      "product_type": "RAW_MATERIAL",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "NL080074",
+      "product_type": "RAW_MATERIAL",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "NL080078",
+      "product_type": "RAW_MATERIAL",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "NL080087",
+      "product_type": "RAW_MATERIAL",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "NL080098",
+      "product_type": "RAW_MATERIAL",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "NL080125",
+      "product_type": "RAW_MATERIAL",
+      "expected_uom": "g",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "SP01001",
+      "product_type": "FINISHED_GOOD",
+      "expected_uom": "Cái",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "SP02001",
+      "product_type": "FINISHED_GOOD",
+      "expected_uom": "Cái",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "SP02003",
+      "product_type": "FINISHED_GOOD",
+      "expected_uom": "Cái",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "SP08004",
+      "product_type": "FINISHED_GOOD",
+      "expected_uom": "Cái",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "SP09006",
+      "product_type": "FINISHED_GOOD",
+      "expected_uom": "Cái",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    },
+    {
+      "sku": "SP11001",
+      "product_type": "FINISHED_GOOD",
+      "expected_uom": "Cái",
+      "actual_uom": "",
+      "status": "MISSING_OR_MISMATCH"
+    }
+  ],
+  "bom_rows": [
+    {
+      "sku": "BTP00015",
+      "product_type": "BOM_HEADER_BTP",
+      "expected_uom": "g",
+      "actual_uom": "Portion",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "6db23b3a-e49e-4d9f-a57b-9ea9653256db",
+      "version": 4
+    },
+    {
+      "sku": "BTP00015",
+      "product_type": "BOM_LINE -> NL040001",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "6db23b3a-e49e-4d9f-a57b-9ea9653256db",
+      "version": 4
+    },
+    {
+      "sku": "BTP00074",
+      "product_type": "BOM_HEADER_BTP",
+      "expected_uom": "g",
+      "actual_uom": "Portion",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "3ea106e6-88d5-4370-8eed-13ad73ee9adb",
+      "version": 1
+    },
+    {
+      "sku": "BTP00074",
+      "product_type": "BOM_LINE -> NL010094",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "3ea106e6-88d5-4370-8eed-13ad73ee9adb",
+      "version": 1
+    },
+    {
+      "sku": "BTP00074",
+      "product_type": "BOM_LINE -> NL080038",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "3ea106e6-88d5-4370-8eed-13ad73ee9adb",
+      "version": 1
+    },
+    {
+      "sku": "BTP00074",
+      "product_type": "BOM_LINE -> NL010074",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "3ea106e6-88d5-4370-8eed-13ad73ee9adb",
+      "version": 1
+    },
+    {
+      "sku": "BTP00074",
+      "product_type": "BOM_LINE -> NL010070",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "3ea106e6-88d5-4370-8eed-13ad73ee9adb",
+      "version": 1
+    },
+    {
+      "sku": "BTP00074",
+      "product_type": "BOM_LINE -> NL010090",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "3ea106e6-88d5-4370-8eed-13ad73ee9adb",
+      "version": 1
+    },
+    {
+      "sku": "BTP00074",
+      "product_type": "BOM_LINE -> NL080053",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "3ea106e6-88d5-4370-8eed-13ad73ee9adb",
+      "version": 1
+    },
+    {
+      "sku": "BTP00074",
+      "product_type": "BOM_LINE -> NL080071",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "3ea106e6-88d5-4370-8eed-13ad73ee9adb",
+      "version": 1
+    },
+    {
+      "sku": "BTP00074",
+      "product_type": "BOM_LINE -> NL080046",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "3ea106e6-88d5-4370-8eed-13ad73ee9adb",
+      "version": 1
+    },
+    {
+      "sku": "BTP00074",
+      "product_type": "BOM_LINE -> NL080064",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "3ea106e6-88d5-4370-8eed-13ad73ee9adb",
+      "version": 1
+    },
+    {
+      "sku": "BTP00074",
+      "product_type": "BOM_LINE -> NL080057",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "3ea106e6-88d5-4370-8eed-13ad73ee9adb",
+      "version": 1
+    },
+    {
+      "sku": "BTP00074",
+      "product_type": "BOM_LINE -> NL080020",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "3ea106e6-88d5-4370-8eed-13ad73ee9adb",
+      "version": 1
+    },
+    {
+      "sku": "BTP00074",
+      "product_type": "BOM_LINE -> NL080035",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "3ea106e6-88d5-4370-8eed-13ad73ee9adb",
+      "version": 1
+    },
+    {
+      "sku": "BTP00074",
+      "product_type": "BOM_LINE -> NL080041",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "3ea106e6-88d5-4370-8eed-13ad73ee9adb",
+      "version": 1
+    },
+    {
+      "sku": "BTP00074",
+      "product_type": "BOM_LINE -> NL080012",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "3ea106e6-88d5-4370-8eed-13ad73ee9adb",
+      "version": 1
+    },
+    {
+      "sku": "BTP00074",
+      "product_type": "BOM_LINE -> NL080025",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "3ea106e6-88d5-4370-8eed-13ad73ee9adb",
+      "version": 1
+    },
+    {
+      "sku": "BTP00111",
+      "product_type": "BOM_HEADER_BTP",
+      "expected_uom": "g",
+      "actual_uom": "Portion",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "cbda47f4-9b2b-4fa4-8616-8866acc02566",
+      "version": 1
+    },
+    {
+      "sku": "BTP00111",
+      "product_type": "BOM_LINE -> NL070011",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "cbda47f4-9b2b-4fa4-8616-8866acc02566",
+      "version": 1
+    },
+    {
+      "sku": "BTP00111",
+      "product_type": "BOM_LINE -> NL070010",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "cbda47f4-9b2b-4fa4-8616-8866acc02566",
+      "version": 1
+    },
+    {
+      "sku": "BTP00111",
+      "product_type": "BOM_LINE -> NL050011",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "cbda47f4-9b2b-4fa4-8616-8866acc02566",
+      "version": 1
+    },
+    {
+      "sku": "BTP00111",
+      "product_type": "BOM_LINE -> NL080087",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "cbda47f4-9b2b-4fa4-8616-8866acc02566",
+      "version": 1
+    },
+    {
+      "sku": "BTP00111",
+      "product_type": "BOM_LINE -> NL080098",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "cbda47f4-9b2b-4fa4-8616-8866acc02566",
+      "version": 1
+    },
+    {
+      "sku": "BTP00111",
+      "product_type": "BOM_LINE -> NL080025",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "cbda47f4-9b2b-4fa4-8616-8866acc02566",
+      "version": 1
+    },
+    {
+      "sku": "BTP00111",
+      "product_type": "BOM_LINE -> NL080035",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "cbda47f4-9b2b-4fa4-8616-8866acc02566",
+      "version": 1
+    },
+    {
+      "sku": "BTP00112",
+      "product_type": "BOM_HEADER_BTP",
+      "expected_uom": "g",
+      "actual_uom": "Portion",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "75fdd4db-1c35-48f8-b84d-76827acf307e",
+      "version": 1
+    },
+    {
+      "sku": "BTP00112",
+      "product_type": "BOM_LINE -> NL080074",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "75fdd4db-1c35-48f8-b84d-76827acf307e",
+      "version": 1
+    },
+    {
+      "sku": "BTP00112",
+      "product_type": "BOM_LINE -> NL070019",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "75fdd4db-1c35-48f8-b84d-76827acf307e",
+      "version": 1
+    },
+    {
+      "sku": "BTP00112",
+      "product_type": "BOM_LINE -> NL010094",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "75fdd4db-1c35-48f8-b84d-76827acf307e",
+      "version": 1
+    },
+    {
+      "sku": "BTP00112",
+      "product_type": "BOM_LINE -> NL010026",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "75fdd4db-1c35-48f8-b84d-76827acf307e",
+      "version": 1
+    },
+    {
+      "sku": "BTP00121",
+      "product_type": "BOM_HEADER_BTP",
+      "expected_uom": "g",
+      "actual_uom": "Portion",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "7a0c7920-6ee5-4c41-940b-d5fdf4341538",
+      "version": 1
+    },
+    {
+      "sku": "BTP00121",
+      "product_type": "BOM_LINE -> NL010091",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "7a0c7920-6ee5-4c41-940b-d5fdf4341538",
+      "version": 1
+    },
+    {
+      "sku": "BTP00121",
+      "product_type": "BOM_LINE -> NL010070",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "7a0c7920-6ee5-4c41-940b-d5fdf4341538",
+      "version": 1
+    },
+    {
+      "sku": "BTP00121",
+      "product_type": "BOM_LINE -> NL010080",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "7a0c7920-6ee5-4c41-940b-d5fdf4341538",
+      "version": 1
+    },
+    {
+      "sku": "BTP00121",
+      "product_type": "BOM_LINE -> NL080038",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "7a0c7920-6ee5-4c41-940b-d5fdf4341538",
+      "version": 1
+    },
+    {
+      "sku": "BTP00121",
+      "product_type": "BOM_LINE -> NL010002",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "7a0c7920-6ee5-4c41-940b-d5fdf4341538",
+      "version": 1
+    },
+    {
+      "sku": "BTP00121",
+      "product_type": "BOM_LINE -> NL010073",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "7a0c7920-6ee5-4c41-940b-d5fdf4341538",
+      "version": 1
+    },
+    {
+      "sku": "BTP00121",
+      "product_type": "BOM_LINE -> NL010064",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "7a0c7920-6ee5-4c41-940b-d5fdf4341538",
+      "version": 1
+    },
+    {
+      "sku": "BTP00121",
+      "product_type": "BOM_LINE -> NL010069",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "7a0c7920-6ee5-4c41-940b-d5fdf4341538",
+      "version": 1
+    },
+    {
+      "sku": "BTP00121",
+      "product_type": "BOM_LINE -> NL080125",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "7a0c7920-6ee5-4c41-940b-d5fdf4341538",
+      "version": 1
+    },
+    {
+      "sku": "BTP00069",
+      "product_type": "BOM_HEADER_BTP",
+      "expected_uom": "g",
+      "actual_uom": "Portion",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "4f08c163-82ea-41b2-8074-c1dd8cb68b3b",
+      "version": 1
+    },
+    {
+      "sku": "BTP00069",
+      "product_type": "BOM_LINE -> NL080053",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "4f08c163-82ea-41b2-8074-c1dd8cb68b3b",
+      "version": 1
+    },
+    {
+      "sku": "BTP00069",
+      "product_type": "BOM_LINE -> NL080026",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "4f08c163-82ea-41b2-8074-c1dd8cb68b3b",
+      "version": 1
+    },
+    {
+      "sku": "BTP00069",
+      "product_type": "BOM_LINE -> NL080078",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "4f08c163-82ea-41b2-8074-c1dd8cb68b3b",
+      "version": 1
+    },
+    {
+      "sku": "BTP00069",
+      "product_type": "BOM_LINE -> BTP00098",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "4f08c163-82ea-41b2-8074-c1dd8cb68b3b",
+      "version": 1
+    },
+    {
+      "sku": "BTP00069",
+      "product_type": "BOM_LINE -> NL080030",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "4f08c163-82ea-41b2-8074-c1dd8cb68b3b",
+      "version": 1
+    },
+    {
+      "sku": "BTP00069",
+      "product_type": "BOM_LINE -> NL080031",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "4f08c163-82ea-41b2-8074-c1dd8cb68b3b",
+      "version": 1
+    },
+    {
+      "sku": "BTP00026",
+      "product_type": "BOM_HEADER_BTP",
+      "expected_uom": "g",
+      "actual_uom": "Portion",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "cb2d10d7-c9a9-4afe-949c-88ef2fbaf467",
+      "version": 1
+    },
+    {
+      "sku": "BTP00026",
+      "product_type": "BOM_LINE -> NL070002",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "cb2d10d7-c9a9-4afe-949c-88ef2fbaf467",
+      "version": 1
+    },
+    {
+      "sku": "BTP00026",
+      "product_type": "BOM_LINE -> NL080063",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "cb2d10d7-c9a9-4afe-949c-88ef2fbaf467",
+      "version": 1
+    },
+    {
+      "sku": "BTP00026",
+      "product_type": "BOM_LINE -> NL070005",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "cb2d10d7-c9a9-4afe-949c-88ef2fbaf467",
+      "version": 1
+    },
+    {
+      "sku": "BTP00026",
+      "product_type": "BOM_LINE -> NL010025",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "cb2d10d7-c9a9-4afe-949c-88ef2fbaf467",
+      "version": 1
+    },
+    {
+      "sku": "BTP00026",
+      "product_type": "BOM_LINE -> NL010007",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "cb2d10d7-c9a9-4afe-949c-88ef2fbaf467",
+      "version": 1
+    },
+    {
+      "sku": "BTP00026",
+      "product_type": "BOM_LINE -> NL060001",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "cb2d10d7-c9a9-4afe-949c-88ef2fbaf467",
+      "version": 1
+    },
+    {
+      "sku": "BTP00026",
+      "product_type": "BOM_LINE -> NL010004",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "cb2d10d7-c9a9-4afe-949c-88ef2fbaf467",
+      "version": 1
+    },
+    {
+      "sku": "BTP00026",
+      "product_type": "BOM_LINE -> NL080046",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "cb2d10d7-c9a9-4afe-949c-88ef2fbaf467",
+      "version": 1
+    },
+    {
+      "sku": "SP02003",
+      "product_type": "BOM_HEADER_SP",
+      "expected_uom": "Cái",
+      "actual_uom": "Portion",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "4dc069c4-974f-4d52-a890-ca9d20577574",
+      "version": 3
+    },
+    {
+      "sku": "SP02003",
+      "product_type": "BOM_LINE -> BTP00111",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "4dc069c4-974f-4d52-a890-ca9d20577574",
+      "version": 3
+    },
+    {
+      "sku": "SP08004",
+      "product_type": "BOM_HEADER_SP",
+      "expected_uom": "Cái",
+      "actual_uom": "Portion",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "016393ee-87d7-4c9a-86dd-9858d43633fd",
+      "version": 3
+    },
+    {
+      "sku": "SP08004",
+      "product_type": "BOM_LINE -> BTP00069",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "016393ee-87d7-4c9a-86dd-9858d43633fd",
+      "version": 3
+    },
+    {
+      "sku": "SP02001",
+      "product_type": "BOM_HEADER_SP",
+      "expected_uom": "Cái",
+      "actual_uom": "Portion",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "caa8b60c-b075-41c0-88a5-a6696571affa",
+      "version": 3
+    },
+    {
+      "sku": "SP02001",
+      "product_type": "BOM_LINE -> BTP00026",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "caa8b60c-b075-41c0-88a5-a6696571affa",
+      "version": 3
+    },
+    {
+      "sku": "SP01001",
+      "product_type": "BOM_HEADER_SP",
+      "expected_uom": "Cái",
+      "actual_uom": "Portion",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "3d5178ab-6931-4e75-b6a4-c8a3c55729e2",
+      "version": 3
+    },
+    {
+      "sku": "SP01001",
+      "product_type": "BOM_LINE -> BTP00015",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "3d5178ab-6931-4e75-b6a4-c8a3c55729e2",
+      "version": 3
+    },
+    {
+      "sku": "SP01001",
+      "product_type": "BOM_LINE -> BTP00074",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "3d5178ab-6931-4e75-b6a4-c8a3c55729e2",
+      "version": 3
+    },
+    {
+      "sku": "SP09006",
+      "product_type": "BOM_HEADER_SP",
+      "expected_uom": "Cái",
+      "actual_uom": "Portion",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "9974f7cb-d6bc-49fa-8439-e704842a158b",
+      "version": 2
+    },
+    {
+      "sku": "SP09006",
+      "product_type": "BOM_LINE -> BTP00112",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "9974f7cb-d6bc-49fa-8439-e704842a158b",
+      "version": 2
+    },
+    {
+      "sku": "SP11001",
+      "product_type": "BOM_HEADER_SP",
+      "expected_uom": "Cái",
+      "actual_uom": "Portion",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "f0010ae2-94b1-4ff7-850b-b60d4a51a531",
+      "version": 2
+    },
+    {
+      "sku": "SP11001",
+      "product_type": "BOM_LINE -> BTP00121",
+      "expected_uom": "g",
+      "actual_uom": "Gram",
+      "status": "MISSING_OR_MISMATCH",
+      "bom_id": "f0010ae2-94b1-4ff7-850b-b60d4a51a531",
+      "version": 2
+    }
+  ],
+  "summary": {
+    "sku_ok": 1,
+    "sku_mismatch": 59,
+    "bom_ok": 0,
+    "bom_mismatch": 70
+  }
+}

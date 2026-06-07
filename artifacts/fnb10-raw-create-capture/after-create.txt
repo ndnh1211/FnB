@@ -1,0 +1,73 @@
+All branches
+CRM
+Product
+Order
+Purchase Order
+F&B
+POS
+Inventory
+Manufactory
+Customers
+Financial
+Approval
+Toggle Sidebar
+Product
+Product List
+Product Detail
+F
+Vietnamese
+NL010002 Cà Chua Bi
+
+Category:
+Nguyên liệu
+Brand:
+Created at:
+6/4/2026, 1:06:25 AM
+Lot/Serial Tracking:
+By SKU
+Product Type:
+Finished Good
+Description:
+Variants
+NL010002 Cà Chua Bi
+SKU code: NL010002
+Variant details
+NL
+Name:
+NL010002 Cà Chua Bi
+SKU code:
+NL010002
+Default:
+Product
+Weight:
+0.0 g
+Height:
+0.0 cm
+Width:
+0.0 cm
+Length:
+0.0 cm
+Scrap Rate:
+---
+Prices
+
+No prices available
+
+Supplier Pricing
+Add
+
+No supplier pricing found
+
+Inventory
+History
+
+No matching result found
+
+Purchase History
+
+No purchase history found
+
+Publish
+Delete
+Edit
+Product created

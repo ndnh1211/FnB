@@ -1,0 +1,143 @@
+All branches
+CRM
+Product
+Order
+Purchase Order
+F&B
+POS
+Inventory
+Manufactory
+Customers
+Financial
+Approval
+Toggle Sidebar
+Product
+Product List
+Add product
+F
+Vietnamese
+English
+Basic information
+Images
+Drag and drop an image or
+Upload
+Total Size: 0.00MB / 2MB
+Name
+*
+
+0/250
+
+Description
+
+
+
+
+Short Description
+Brand
+Select brand
+Category
+*
+Select category
+SKU
+*
+Tags
+
+0/10
+
+Lot/Serial Tracking
+SKU only tracking
+
+Track total quantity by SKU (default)
+
+Best for: One-time products or consumables
+
+LOT tracking
+
+Track by production or import number (batch production or same characteristics)
+
+Best for: Food, pharmaceutical, chemical substances (requires expiration date management)
+
+Serial tracking
+
+Track by individual product unit (unique serial number)
+
+Best for: Electronic devices, cars, real estate (requires warranty and history management)
+
+Lot + Serial
+
+Each unit has a serial number belonging to a production lot. Most complete traceability
+
+Best for: Pharmaceuticals, auto parts, medical devices (lot recall + individual serial tracking)
+
+Product Type
+Raw Material
+Finished Good
+Semi-Finished
+Phương pháp tính giá
+WAC
+WAC
+FIFO
+SPECIFIC
+Tài khoản kho (GL)
+Tự động theo loại sản phẩm
+Tự động theo loại sản phẩm
+152
+153
+154
+155
+156
+Order information
+Purchase quantity
+No
+Yes
+Pre-Order
+No
+Yes
+
+I will ship the order within 2 - 3 days (excluding public holidays, Tet holidays, and days when the shipping carrier is not operating).
+
+Product options
+Create variants when there is more than one option, such as different sizes or colors.0/3 option
+Product options (0/3)
+Manufacturing
+Variants
+%
+Apply
+Add product options to get started
+Product prices
+Retail price
+Wholesale price
+Cost price
+Color	SKU	
+$
+Apply
+Packing units
+Set up base units and conversions for each variant
+Measurements
+g
+cm
+cm
+cm
+Apply
+Color	SKU	Weight	Height	Width	Length
+Specifications
+SEO Metadata
+Meta Title
+Meta Description
+Meta Keywords
+SEO Image
+Drag and drop an image or
+Upload
+Total Size: 0.00MB / 2MB
+On this page
+Basic information
+Product options
+Manufacturing
+Product prices
+Packing units
+Measurements
+Specifications
+Order information
+SEO Metadata
+Cancel
+Add

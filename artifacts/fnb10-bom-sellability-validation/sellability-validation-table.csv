@@ -1,0 +1,11 @@
+sku,product_name,product_type,public,active,pos_visible,selling_price_assigned,vat_configured,category_assigned,variant_is_for_sell,status
+SP01001,Má heo nướng Nam Chim Cheo,FINISHED_GOOD,true,true,false,false,false,true,true,FAIL
+SP02001,Chả giò Hải sản - Sầu riêng,FINISHED_GOOD,true,true,false,false,false,true,true,FAIL
+SP02003,Chả Cá Chiên,FINISHED_GOOD,true,true,false,false,false,true,true,FAIL
+SP08004,Hủ Tiếu Hải Sản (Pad Thái Hải Sản),FINISHED_GOOD,true,false,false,false,false,true,,FAIL - Detail fetch 429
+SP09006,Cơm Chiên Mắm Ruốc,FINISHED_GOOD,true,false,false,false,false,true,,FAIL - Detail fetch 429
+SP11001,Lẩu Tomyum Hải Sản,FINISHED_GOOD,true,false,false,false,false,true,,FAIL - Detail fetch 429
+AL001,Tiger bạc,FINISHED_GOOD,true,false,false,false,false,true,,FAIL - Detail fetch 429
+AL002,Heineken,FINISHED_GOOD,true,false,false,false,false,true,,FAIL - Detail fetch 429
+AL003,Strongbow,FINISHED_GOOD,true,false,false,false,false,true,,FAIL - Detail fetch 429
+AL004,Soju Jinro,FINISHED_GOOD,true,false,false,false,false,true,,FAIL - Detail fetch 429

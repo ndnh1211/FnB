@@ -1,0 +1,51 @@
+Tất cả chi nhánh
+CRM
+Sản phẩm
+Đơn hàng
+Đơn mua hàng
+F&B
+POS
+Kho hàng
+Sản xuất
+Khách hàng
+Tài chính
+Phê duyệt
+Toggle Sidebar
+Sản xuất
+Lệnh sản xuất
+F
+Tiêu chuẩn
+Tùy chỉnh
+Thêm
+Refresh
+Trạng thái
+Xóa
+Tất cả
+Mã lệnh sản xuất
+	
+Tên lệnh sản xuất
+	
+Mã tham chiếu
+	
+Tên sản phẩm
+	
+Số lượng
+	
+Ngày kế hoạch
+	
+Trạng thái
+	
+Cập nhật lúc
+	
+
+
+
+Không có dữ liệu
+
+Không tìm thấy kết quả phù hợp.
+
+Số hàng trên trang
+20
+Trước
+1
+Tiếp

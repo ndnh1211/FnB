@@ -1,0 +1,313 @@
+{
+  "units": {
+    "created": [],
+    "reused": [],
+    "failed": []
+  },
+  "products": {
+    "updated": [],
+    "unchanged": [],
+    "failed": [
+      {
+        "sku": "AL001",
+        "reason": "Verify failed: expected Cái, got "
+      },
+      {
+        "sku": "AL002",
+        "reason": "Verify failed: expected Cái, got "
+      },
+      {
+        "sku": "AL003",
+        "reason": "Verify failed: expected Cái, got "
+      },
+      {
+        "sku": "AL004",
+        "reason": "Verify failed: expected Cái, got "
+      },
+      {
+        "sku": "BTP00015",
+        "reason": "Verify failed: expected Gr, got "
+      },
+      {
+        "sku": "BTP00026",
+        "reason": "Verify failed: expected Gr, got "
+      },
+      {
+        "sku": "BTP00069",
+        "reason": "Verify failed: expected Gr, got "
+      },
+      {
+        "sku": "BTP00074",
+        "reason": "Verify failed: expected Gr, got "
+      },
+      {
+        "sku": "BTP00098",
+        "reason": "Verify failed: expected Gr, got "
+      },
+      {
+        "sku": "BTP00111",
+        "reason": "Verify failed: expected Gr, got "
+      },
+      {
+        "sku": "BTP00112",
+        "reason": "Verify failed: expected Gr, got "
+      },
+      {
+        "sku": "BTP00121",
+        "reason": "Verify failed: expected Gr, got "
+      },
+      {
+        "sku": "NL010002",
+        "reason": "Verify failed: expected Gr, got "
+      },
+      {
+        "sku": "NL010004",
+        "reason": "Verify failed: expected Gr, got "
+      },
+      {
+        "sku": "NL010007",
+        "reason": "Verify failed: expected Gr, got "
+      },
+      {
+        "sku": "NL010025",
+        "reason": "Verify failed: expected Gr, got "
+      },
+      {
+        "sku": "NL010026",
+        "reason": "Verify failed: expected Gr, got "
+      },
+      {
+        "sku": "NL010064",
+        "reason": "Verify failed: expected Gr, got "
+      },
+      {
+        "sku": "NL010069",
+        "reason": "Verify failed: expected Gr, got "
+      },
+      {
+        "sku": "NL010070",
+        "reason": "Verify failed: expected Gr, got "
+      },
+      {
+        "sku": "NL010073",
+        "reason": "Verify failed: expected Gr, got "
+      },
+      {
+        "sku": "NL010074",
+        "reason": "Verify failed: expected Gr, got "
+      },
+      {
+        "sku": "NL010080",
+        "reason": "Verify failed: expected Gr, got "
+      },
+      {
+        "sku": "NL010090",
+        "reason": "Verify failed: expected Gr, got "
+      },
+      {
+        "sku": "NL010091",
+        "reason": "Verify failed: expected Gr, got "
+      },
+      {
+        "sku": "NL010094",
+        "reason": "Verify failed: expected Gr, got "
+      },
+      {
+        "sku": "NL040001",
+        "reason": "Verify failed: expected Gr, got "
+      },
+      {
+        "sku": "NL050011",
+        "reason": "Verify failed: expected Gr, got "
+      },
+      {
+        "sku": "NL060001",
+        "reason": "Verify failed: expected Gr, got "
+      },
+      {
+        "sku": "NL070002",
+        "reason": "Verify failed: expected Gr, got "
+      },
+      {
+        "sku": "NL070005",
+        "reason": "Verify failed: expected Gr, got "
+      },
+      {
+        "sku": "NL070010",
+        "reason": "Verify failed: expected Gr, got "
+      },
+      {
+        "sku": "NL070011",
+        "reason": "Verify failed: expected Gr, got "
+      },
+      {
+        "sku": "NL070019",
+        "reason": "Verify failed: expected Gr, got "
+      },
+      {
+        "sku": "NL080012",
+        "reason": "Verify failed: expected Gr, got "
+      },
+      {
+        "sku": "NL080020",
+        "reason": "Verify failed: expected Gr, got "
+      },
+      {
+        "sku": "NL080025",
+        "reason": "Verify failed: expected Gr, got "
+      },
+      {
+        "sku": "NL080026",
+        "reason": "Verify failed: expected Gr, got "
+      },
+      {
+        "sku": "NL080030",
+        "reason": "Verify failed: expected Gr, got "
+      },
+      {
+        "sku": "NL080031",
+        "reason": "Verify failed: expected Gr, got "
+      },
+      {
+        "sku": "NL080035",
+        "reason": "Verify failed: expected Gr, got "
+      },
+      {
+        "sku": "NL080038",
+        "reason": "Verify failed: expected Gr, got "
+      },
+      {
+        "sku": "NL080041",
+        "reason": "Verify failed: expected Gr, got "
+      },
+      {
+        "sku": "NL080046",
+        "reason": "Verify failed: expected Gr, got "
+      },
+      {
+        "sku": "NL080053",
+        "reason": "Verify failed: expected Gr, got "
+      },
+      {
+        "sku": "NL080057",
+        "reason": "Verify failed: expected Gr, got "
+      },
+      {
+        "sku": "NL080063",
+        "reason": "Detail fetch failed: 429"
+      },
+      {
+        "sku": "NL080064",
+        "reason": "Detail fetch failed: 429"
+      },
+      {
+        "sku": "NL080071",
+        "reason": "Detail fetch failed: 429"
+      },
+      {
+        "sku": "NL080074",
+        "reason": "Detail fetch failed: 429"
+      },
+      {
+        "sku": "NL080078",
+        "reason": "Detail fetch failed: 429"
+      },
+      {
+        "sku": "NL080087",
+        "reason": "Detail fetch failed: 429"
+      },
+      {
+        "sku": "NL080098",
+        "reason": "Detail fetch failed: 429"
+      },
+      {
+        "sku": "NL080125",
+        "reason": "Detail fetch failed: 429"
+      },
+      {
+        "sku": "SP01001",
+        "reason": "Verify failed: expected Phần, got "
+      },
+      {
+        "sku": "SP02001",
+        "reason": "Detail fetch failed: 429"
+      },
+      {
+        "sku": "SP02003",
+        "reason": "Detail fetch failed: 429"
+      },
+      {
+        "sku": "SP08004",
+        "reason": "Detail fetch failed: 429"
+      },
+      {
+        "sku": "SP09006",
+        "reason": "Detail fetch failed: 429"
+      },
+      {
+        "sku": "SP11001",
+        "reason": "Detail fetch failed: 429"
+      }
+    ]
+  },
+  "boms": {
+    "updated": [],
+    "unchanged": [],
+    "failed": [
+      {
+        "bom_id": "6db23b3a-e49e-4d9f-a57b-9ea9653256db",
+        "reason": "Detail fetch failed: 429"
+      },
+      {
+        "sku": "BTP00074",
+        "bom_id": "3ea106e6-88d5-4370-8eed-13ad73ee9adb",
+        "reason": "Create failed: 429 {\"error\":\"Too Many Requests\",\"detail\":\"Rate limit exceeded for IP 58.186.64.47. Try again in 1 seconds.\",\"limit\":200,\"current\":200,\"reset_in_seconds\":1}"
+      },
+      {
+        "bom_id": "cbda47f4-9b2b-4fa4-8616-8866acc02566",
+        "reason": "Detail fetch failed: 429"
+      },
+      {
+        "bom_id": "75fdd4db-1c35-48f8-b84d-76827acf307e",
+        "reason": "Detail fetch failed: 429"
+      },
+      {
+        "bom_id": "7a0c7920-6ee5-4c41-940b-d5fdf4341538",
+        "reason": "Detail fetch failed: 429"
+      },
+      {
+        "bom_id": "4f08c163-82ea-41b2-8074-c1dd8cb68b3b",
+        "reason": "Detail fetch failed: 429"
+      },
+      {
+        "bom_id": "cb2d10d7-c9a9-4afe-949c-88ef2fbaf467",
+        "reason": "Detail fetch failed: 429"
+      },
+      {
+        "bom_id": "4dc069c4-974f-4d52-a890-ca9d20577574",
+        "reason": "Detail fetch failed: 429"
+      },
+      {
+        "sku": "SP08004",
+        "bom_id": "016393ee-87d7-4c9a-86dd-9858d43633fd",
+        "reason": "Create failed: 429 {\"error\":\"Too Many Requests\",\"detail\":\"Rate limit exceeded for IP 58.186.64.47. Try again in 1 seconds.\",\"limit\":200,\"current\":200,\"reset_in_seconds\":1}"
+      },
+      {
+        "bom_id": "caa8b60c-b075-41c0-88a5-a6696571affa",
+        "reason": "Detail fetch failed: 429"
+      },
+      {
+        "bom_id": "3d5178ab-6931-4e75-b6a4-c8a3c55729e2",
+        "reason": "Detail fetch failed: 429"
+      },
+      {
+        "bom_id": "9974f7cb-d6bc-49fa-8439-e704842a158b",
+        "reason": "Detail fetch failed: 429"
+      },
+      {
+        "bom_id": "f0010ae2-94b1-4ff7-850b-b60d4a51a531",
+        "reason": "Detail fetch failed: 429"
+      }
+    ]
+  }
+}

@@ -1,0 +1,69 @@
+F&B POS
+POS
+Bàn
+Đơn hàng
+Bếp
+Khách hàng
+Đặt bàn
+Báo cáo
+Cài đặt
+Tải lại trang
+Thông báo
+Đăng xuất
+Mang đi
+Giao hàng
+Tất cả
+Nguyên liệu
+Bán thành phẩm
+Món ăn
+Đồ uống có cồn
+T
+Tiger bạc
+39.000 đ
+S
+Soju Jinro
+95.000 đ
+S
+Strongbow
+45.000 đ
+H
+Heineken
+39.000 đ
+M
+Má heo nướng Nam Chim Cheo
+199.000 đ
+C
+Chả giò Hải sản - Sầu riêng
+159.000 đ
+C
+Chả Cá Chiên
+179.000 đ
+H
+Hủ Tiếu Hải Sản (Pad Thái Hải Sản)
+165.000 đ
+C
+Cơm Chiên Mắm Ruốc
+145.000 đ
+L
+Lẩu Tomyum Hải Sản - Product
+219.000 đ
+Đơn hàng hiện tại
+Má heo nướng Nam Chim Cheo
+
+199.000 đ
+
+214.920 đ
+VAT 8% · 15.920 đ
+Thêm ghi chú
+1
+Tạm tính
+214.920 đ
+đ
+%
+đ
+Hủy
+Lưu
+Tổng cộng
+214.920 đ
+Khách hàng
+Lưu vào đơn

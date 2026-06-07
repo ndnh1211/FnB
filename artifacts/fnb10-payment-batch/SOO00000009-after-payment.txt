@@ -1,0 +1,23 @@
+F&B POS
+POS
+Bàn
+Đơn hàng
+Bếp
+Khách hàng
+Đặt bàn
+Báo cáo
+Cài đặt
+Tải lại trang
+Thông báo
+Đăng xuất
+Thanh toán thành công
+
+Đơn hàng đã được thanh toán
+
+Đơn #SOO00000009
+Cash
+Số tiền cần thanh toán
+493.974 đ
+In hóa đơn
+Đơn mới
+Thanh toán thành công

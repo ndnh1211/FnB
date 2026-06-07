@@ -1,0 +1,109 @@
+{
+  "productCreationReport": {
+    "totalFoodProducts": 6,
+    "totalDrinkProducts": 4,
+    "totalSourceProducts": 10,
+    "totalErpSellableProducts": 10,
+    "missingProductsFound": [],
+    "missingDrinkProductsFound": [],
+    "missingProductsCreated": [
+      "AL001",
+      "AL002",
+      "AL003",
+      "AL004"
+    ],
+    "finalReconciliationStatus": "MATCH"
+  },
+  "updatedProducts": [
+    {
+      "code": "AL001",
+      "from": "",
+      "to": ""
+    },
+    {
+      "code": "AL002",
+      "from": "",
+      "to": ""
+    },
+    {
+      "code": "AL003",
+      "from": "",
+      "to": ""
+    },
+    {
+      "code": "AL004",
+      "from": "",
+      "to": ""
+    },
+    {
+      "code": "BTP00116",
+      "from": "",
+      "to": ""
+    },
+    {
+      "code": "SP01001",
+      "from": "",
+      "to": ""
+    },
+    {
+      "code": "SP02001",
+      "from": "",
+      "to": ""
+    },
+    {
+      "code": "SP02003",
+      "from": "",
+      "to": ""
+    },
+    {
+      "code": "SP08004",
+      "from": "",
+      "to": ""
+    },
+    {
+      "code": "SP09006",
+      "from": "",
+      "to": ""
+    },
+    {
+      "code": "SP11001",
+      "from": "",
+      "to": ""
+    },
+    {
+      "code": "AL001",
+      "from": "",
+      "to": ""
+    },
+    {
+      "code": "AL002",
+      "from": "",
+      "to": ""
+    },
+    {
+      "code": "AL003",
+      "from": "",
+      "to": ""
+    },
+    {
+      "code": "AL004",
+      "from": "",
+      "to": ""
+    }
+  ],
+  "uomAuditSummary": {
+    "total": 87,
+    "mismatches": 67,
+    "fixed": 0,
+    "sourceGap": 20
+  },
+  "bomValidationSummary": {
+    "total": 89,
+    "mismatches": 27
+  },
+  "manufacturingSummary": {
+    "total": 16,
+    "failingUom": 0,
+    "failingCost": 16
+  }
+}

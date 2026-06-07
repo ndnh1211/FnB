@@ -1,0 +1,47 @@
+Tất cả chi nhánh
+CRM
+Sản phẩm
+Đơn hàng
+Đơn mua hàng
+F&B
+POS
+Kho hàng
+Sản xuất
+Khách hàng
+Tài chính
+Phê duyệt
+Toggle Sidebar
+Sản xuất
+Định mức nguyên vật liệu
+Chi tiết định mức
+F
+Chi tiết định mức
+#BOM00000004
+Mặc định
+Hoạt động
+Tên định mức:
+—
+Biến thể:
+BTP_Má heo nướng
+Đơn vị:
+—
+Loại sản phẩm:
+Bán thành phẩm
+Phiên bản định mức:
+4
+Ghi chú:
+
+—
+
+Ngày áp dụng:
+03/06/2026
+Danh sách nguyên liệu
+Tiến độ sản xuất
+Nguyên liệu	Đơn vị	Tỷ lệ hao hụt	Số lượng	Giá vốn	Tổng cộng	Yêu cầu đủ
+
+Nọng Heo/Má Heo
+SKU: NL040001
+	—	0%	500	$260,134.58	$130,067,288.47	
+Ngừng kích hoạt
+Tạo lệnh sản xuất
+Sửa

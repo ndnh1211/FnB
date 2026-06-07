@@ -1,0 +1,57 @@
+F&B POS
+POS
+Bàn
+Đơn hàng
+Bếp
+Khách hàng
+Đặt bàn
+Báo cáo
+Cài đặt
+Tải lại trang
+Thông báo
+Đăng xuất
+Lịch sử đơn
+#SOO00000170
+Mang đi
+
+14m
+
+Chờ đóng gói
+Chưa thanh toán
+Danh sách món
+1.0×
+Chả giò Hải sản - Sầu riêng
+156.022 đ
+VAT 8% · 12.482 đ
+168.504 đ
+1.0×
+Heineken
+38.270 đ
+VAT 10% · 3.827 đ
+42.097 đ
+1.0×
+Heineken
+38.270 đ
+VAT 10% · 3.827 đ
+42.097 đ
+1.0×
+Heineken
+38.270 đ
+VAT 10% · 3.827 đ
+42.097 đ
+1.0×
+Heineken
+38.270 đ
+VAT 10% · 3.827 đ
+42.097 đ
+1.0×
+Lẩu Tomyum Hải Sản
+214.899 đ
+VAT 8% · 17.192 đ
+232.091 đ
+Giảm đơn hàng
+-10.000 đ
+Tổng cộng
+568.982 đ
+Gửi bếp
+6
